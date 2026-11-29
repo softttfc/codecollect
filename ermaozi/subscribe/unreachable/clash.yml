@@ -38,102 +38,101 @@ dns:
   - https://1.1.1.1/dns-query
   - https://1.0.0.1/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1616...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 57.129.83.85
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 79.127.139.242
-  type: ss
-- cipher: aes-256-gcm
-  name: '🏳[www.v2nodes.com] ss- #13'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.235.182.183
-  type: ss
-- cipher: aes-256-gcm
-  name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 15.235.164.133
-  type: ss
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵 日本 | JPN 3
-  port: 21585
-  server: 2kgw7p9-g05.jp03-j7-vm0.entry.fr0528.art
-  skip-cert-verify: true
+- client-fingerprint: chrome
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  port: 443
+  server: free-server.techsonic.dev
+  servername: aka.ms
   tls: true
-  type: vmess
+  type: vless
+  uuid: 9afdc92d-4e88-4787-8d75-c95f7685d294
+- client-fingerprint: chrome
+  name: 🇳🇱[www.v2nodes.com] vless-NL-1...
+  port: 443
+  server: free-server.techsonic.dev
+  servername: tech-sonic.webex.com
+  tls: true
+  type: vless
+  uuid: 90711def-edd4-42da-ba1d-b2046b86b50a
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_2|1008KB/s
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 13.40.26.209
+  type: ss
   udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
-  cipher: auto
-  name: 🇯🇵 日本 | JPN 4
-  port: 448
-  server: l32fw4z-g05.jp04-1d-vm0.entry.fr0528.art
-  skip-cert-verify: true
-  tls: false
-  type: vmess
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_3|2.6MB/s
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 35.177.3.53
+  type: ss
   udp: true
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
 - cipher: chacha20-ietf-poly1305
   name: '🇰🇷 韩国 | KOR #2'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
-  server: 3.35.174.64
+  server: 13.125.176.174
   type: ss
   udp: true
-- alterId: 1
-  cipher: auto
-  name: '🇯🇵 日本 | JPN #3'
-  network: tcp
-  port: 21585
-  server: 2kgw7p9-g05.jp03-j7-vm0.entry.fr0528.art
-  tls: true
-  type: vmess
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
-- alterId: 1
-  cipher: auto
-  name: '🇯🇵 日本 | JPN #4'
-  network: tcp
-  port: 448
-  server: l32fw4z-g05.jp04-1d-vm0.entry.fr0528.art
+- cipher: chacha20-ietf-poly1305
+  name: '🇸🇬 新加坡 | SGP #3'
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  port: 8443
+  server: 47.131.229.91
+  type: ss
+  udp: true
+- name: '🇺🇸 美国 | USA #4'
+  network: ws
+  port: 15555
+  server: 176.122.176.214
   tls: false
-  type: vmess
-  uuid: 8ba17b4b-600f-34d1-b082-548a7bc05d1e
+  type: vless
+  udp: true
+  uuid: 0fcced9f-7436-48e1-b268-f837be824506
+  ws-opts:
+    path: /ws
+- name: 🇪🇸 西班牙 | ESP
+  server: 194.58.60.228
+  port: 443
+  type: vless
+  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+  tls: true
+  reality-opts:
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: c5548af15927b698
+  servername: node43.lmdscdn.ru
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: livestreamcontent
+  udp: true
 proxy-groups:
 - name: ermao.net | 🚀 节点选择
   type: select
   proxies:
   - ermao.net | ♻️ 自动选择
   - DIRECT
-  - 🇩🇪[www.v2nodes.com] ss-DE-1616...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1615...
-  - '🏳[www.v2nodes.com] ss- #13'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪DE_2|1008KB/s
+  - 🇩🇪DE_3|2.6MB/s
   - '🇰🇷 韩国 | KOR #2'
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #4'
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🇺🇸 美国 | USA #4'
+  - 🇪🇸 西班牙 | ESP
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇩🇪[www.v2nodes.com] ss-DE-1616...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1615...
-  - '🏳[www.v2nodes.com] ss- #13'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪DE_2|1008KB/s
+  - 🇩🇪DE_3|2.6MB/s
   - '🇰🇷 韩国 | KOR #2'
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #4'
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🇺🇸 美国 | USA #4'
+  - 🇪🇸 西班牙 | ESP
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -143,57 +142,53 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - ermao.net | ♻️ 自动选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] ss-DE-1616...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1615...
-  - '🏳[www.v2nodes.com] ss- #13'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪DE_2|1008KB/s
+  - 🇩🇪DE_3|2.6MB/s
   - '🇰🇷 韩国 | KOR #2'
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #4'
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🇺🇸 美国 | USA #4'
+  - 🇪🇸 西班牙 | ESP
 - name: 📲 电报信息
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] ss-DE-1616...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1615...
-  - '🏳[www.v2nodes.com] ss- #13'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪DE_2|1008KB/s
+  - 🇩🇪DE_3|2.6MB/s
   - '🇰🇷 韩国 | KOR #2'
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #4'
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🇺🇸 美国 | USA #4'
+  - 🇪🇸 西班牙 | ESP
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - ermao.net | 🚀 节点选择
-  - 🇩🇪[www.v2nodes.com] ss-DE-1616...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1615...
-  - '🏳[www.v2nodes.com] ss- #13'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪DE_2|1008KB/s
+  - 🇩🇪DE_3|2.6MB/s
   - '🇰🇷 韩国 | KOR #2'
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #4'
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🇺🇸 美国 | USA #4'
+  - 🇪🇸 西班牙 | ESP
 - name: 🍎 苹果服务
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] ss-DE-1616...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1615...
-  - '🏳[www.v2nodes.com] ss- #13'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪DE_2|1008KB/s
+  - 🇩🇪DE_3|2.6MB/s
   - '🇰🇷 韩国 | KOR #2'
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #4'
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🇺🇸 美国 | USA #4'
+  - 🇪🇸 西班牙 | ESP
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -216,15 +211,14 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
   - ermao.net | ♻️ 自动选择
-  - 🇩🇪[www.v2nodes.com] ss-DE-1616...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1615...
-  - '🏳[www.v2nodes.com] ss- #13'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇯🇵 日本 | JPN 3
-  - 🇯🇵 日本 | JPN 4
+  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪DE_2|1008KB/s
+  - 🇩🇪DE_3|2.6MB/s
   - '🇰🇷 韩国 | KOR #2'
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #4'
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🇺🇸 美国 | USA #4'
+  - 🇪🇸 西班牙 | ESP
 rule-providers:
   LocalAreaNetwork:
     type: http
