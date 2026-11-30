@@ -1,14 +1,4 @@
 proxies:
-- name: 🇺🇸 24@exclavevpn
-  obfs: salamander
-  obfs-password: re61ep4ancwplwh8
-  password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  port: 40055
-  server: 154.40.49.216
-  skip-cert-verify: true
-  sni: psstatic.cdn.bcebos.com
-  tls: false
-  type: hysteria2
 - name: 🇺🇸 27@exclavevpn
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
@@ -16,12 +6,10 @@ proxies:
   sni: de1-balance.rezproffx.ru
   tls: false
   type: hysteria2
-- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  name: '🇩🇪 德国 | DEU #1'
+- name: 📲10@oneclickvpnkeys
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
   server: 135.126.21.107
-  skip-cert-verify: true
   sni: de2-balance.rezproffx.ru
   tls: false
   type: hysteria2
@@ -33,14 +21,12 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  name: 🇺🇸233334 | ⚡️Telegram = t.me/L...
-  password: 656cbecc-762f-406d-ae0d-847dae18f67a
-  port: 26003
-  server: 154.31.157.67
+- name: 🇺🇸US-🚀@VPNine1
+  password: bwh-hy2-9f4a7c2e8b1d6053
+  port: 443
+  server: 176.122.147.114
   skip-cert-verify: true
-  sni: www.bing.com
+  sni: mingabc.duckdns.org
   tls: false
   type: hysteria2
 - name: 🇺🇸[www.v2nodes.com] vless-US-1...
@@ -96,19 +82,6 @@ proxies:
     path: t.me/TEAMNETGRATISCOL
 - client-fingerprint: chrome
   name: '🇺🇸[www.v2nodes.com] vless-US-1... #4'
-  network: ws
-  port: 443
-  server: h3.1free.us.ci
-  servername: h3.1free.us.ci
-  tls: true
-  type: vless
-  uuid: 2377a148-5e9b-431f-93f4-a1bbaa3dabe9
-  ws-opts:
-    headers:
-      Host: h3.1free.us.ci
-    path: /57252d2116d6439f
-- client-fingerprint: chrome
-  name: '🇺🇸[www.v2nodes.com] vless-US-1... #5'
   network: ws
   port: 443
   server: xray-b8ct4r2f-sahdon-hosaindoost.cloady.io
@@ -184,212 +157,419 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: firefox
+- client-fingerprint: chrome
   grpc-opts:
     grpc-mode: gun
-    grpc-service-name: mobile.api.Event
+    grpc-service-name: v-bebebebe-globalinetforallalwaysandneverbanyoubelieveme-com
   name: 🇷🇺 俄罗斯 | RUS
   network: grpc
   port: 443
-  server: 201.24.116.192
-  servername: vps3.nemnogogo.com
+  server: 194.156.117.6
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
   tls: true
   type: vless
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇺 俄罗斯 | RUS 2
-  network: grpc
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #1'
+  network: xhttp
   port: 443
-  server: 201.51.12.98
-  servername: vps3.nemnogogo.com
+  server: qqqqqqq.3hi.ccwu.cc
+  servername: qqqqqqq.3hi.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: qqqqqqq.3hi.ccwu.cc
+    mode: auto
+    path: /EvWssEcPbZoQUZQQrOeEycl
 - alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: glush.de6.v1
-  name: 🇷🇺 俄罗斯 | RUS 3
-  network: grpc
-  port: 443
-  server: sandstone.gerqix.online
-  servername: sandstone.gerqix.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇺 俄罗斯 | RUS 4
-  network: grpc
-  port: 443
-  server: vps3.nemnogogo.com
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: mobile.api.Event
-  name: 🇷🇺 俄罗斯 | RUS 5
-  network: grpc
-  port: 443
-  server: leviko-ru0640.shopingggg.ir
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- alpn:
-  - h3
-  auth: 216c50f9-37dc-457d-b3f5-90732791d10d
-  down: 200
-  name: 🇺🇸 美国 | USA
-  password: 216c50f9-37dc-457d-b3f5-90732791d10d
-  port: 443
-  server: 45.86.74.193
-  skip-cert-verify: true
-  sni: media.embrofree.org
-  type: hysteria2
-  udp: true
-  up: 100
-- alpn:
-  - h2
-  client-fingerprint: chrome
+  - http/1.1
+  client-fingerprint: android
   name: '🇺🇸 美国 | USA #2'
   network: xhttp
   port: 443
-  server: 109.172.87.68
-  servername: rusamicro67.richhoodfoc.com
+  server: x.bb9.ccwu.cc
+  servername: x.bb9.ccwu.cc
   tls: true
   type: vless
   udp: true
-  uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
   xhttp-opts:
-    host: rusamicro67.richhoodfoc.com
+    host: x.bb9.ccwu.cc
     mode: auto
-    path: /api/v2/telemetry/c3a474d77a
-- name: '🇺🇸 美国 | USA #4'
-  network: ws
-  port: 15555
-  server: 176.122.176.214
-  tls: false
+    path: /HbYppJt0BUbLuQWGChJwJ
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #3'
+  network: xhttp
+  port: 443
+  server: eeee.oooo-2.ccwu.cc
+  servername: eeee.oooo-2.ccwu.cc
+  tls: true
   type: vless
   udp: true
-  uuid: 0fcced9f-7436-48e1-b268-f837be824506
-  ws-opts:
-    path: /ws
-- alterId: 0
-  cipher: auto
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: eeee.oooo-2.ccwu.cc
+    mode: auto
+    path: /EvWssEcPbZoQUZQQrOeEycl
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #4'
+  network: xhttp
+  port: 443
+  server: xxxxxxxx.bb9.ccwu.cc
+  servername: xxxxxxxx.bb9.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: xxxxxxxx.bb9.ccwu.cc
+    mode: auto
+    path: /HbYppJt0BUbLuQWGChJwJ
+- alpn:
+  - http/1.1
+  client-fingerprint: android
   name: '🇺🇸 美国 | USA #5'
-  network: ws
-  port: 16648
-  server: fctwi.xiaoyan.io
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 967fbc94-fccd-46c2-9241-be92d4906186
-  ws-opts:
-    headers:
-      Host: 86714acc4cc5924e812db1c117db832f.mobgslb.tbcache.com
-    path: /
-- name: 🇺🇸 美国 | USA 6
-  password: e747a3a6-1759-4211-a759-75e0ef2ea52b
+  network: xhttp
   port: 443
-  server: signal.lovehk.xyz
+  server: r.r0-4.cc.cd
+  servername: r.r0-4.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: r.r0-4.cc.cd
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #6'
+  network: xhttp
+  port: 443
+  server: sssssss.22299999.xyz
+  servername: sssssss.22299999.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: sssssss.22299999.xyz
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #7'
+  network: xhttp
+  port: 443
+  server: sssss.22299999.xyz
+  servername: sssss.22299999.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: sssss.22299999.xyz
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #8'
+  network: xhttp
+  port: 443
+  server: eeeee.oooo-2.ccwu.cc
+  servername: eeeee.oooo-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: eeeee.oooo-2.ccwu.cc
+    mode: auto
+    path: /EvWssEcPbZoQUZQQrOeEycl
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #9'
+  network: xhttp
+  port: 443
+  server: bbbbbb.1111-08.ccwu.cc
+  servername: bbbbbb.1111-08.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xhttp-opts:
+    host: bbbbbb.1111-08.ccwu.cc
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #10'
+  network: xhttp
+  port: 443
+  server: xx.bb9.ccwu.cc
+  servername: xx.bb9.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: xx.bb9.ccwu.cc
+    mode: auto
+    path: /HbYppJt0BUbLuQWGChJwJ
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #11'
+  network: xhttp
+  port: 443
+  server: xxxxxxx.bb9.ccwu.cc
+  servername: xxxxxxx.bb9.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: xxxxxxx.bb9.ccwu.cc
+    mode: auto
+    path: /HbYppJt0BUbLuQWGChJwJ
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #12'
+  network: xhttp
+  port: 443
+  server: dddddddd.as2-0.kdns.fr
+  servername: dddddddd.as2-0.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: dddddddd.as2-0.kdns.fr
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #13'
+  network: xhttp
+  port: 443
+  server: qqq.99944444.xyz
+  servername: qqq.99944444.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  xhttp-opts:
+    host: qqq.99944444.xyz
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #14'
+  network: xhttp
+  port: 443
+  server: bbbbbbb.1x7.ccwu.cc
+  servername: bbbbbbb.1x7.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: bbbbbbb.1x7.ccwu.cc
+    mode: auto
+    path: /EvWssEcPbZoQUZQQrOeEycl
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #15'
+  network: xhttp
+  port: 443
+  server: ss.22299999.xyz
+  servername: ss.22299999.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: ss.22299999.xyz
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #16'
+  network: xhttp
+  port: 443
+  server: qqq.3hi.ccwu.cc
+  servername: qqq.3hi.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: qqq.3hi.ccwu.cc
+    mode: auto
+    path: /EvWssEcPbZoQUZQQrOeEycl
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #17'
+  network: xhttp
+  port: 443
+  server: dd.r0-6.cc.cd
+  servername: dd.r0-6.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: dd.r0-6.cc.cd
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #18'
+  network: xhttp
+  port: 443
+  server: ee.oooo-2.ccwu.cc
+  servername: ee.oooo-2.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: ee.oooo-2.ccwu.cc
+    mode: auto
+    path: /EvWssEcPbZoQUZQQrOeEycl
+- name: 🇺🇸 美国 | USA 19
+  password: a6b0621c-92e2-4146-866a-8d59e419c494
+  port: 8443
+  server: gg.hua74.ggff.net
   skip-cert-verify: true
-  sni: signal.lovehk.xyz
+  sni: gg.hua74.ggff.net
   type: anytls
   udp: true
-- name: 🇺🇸 美国 | USA 7
-  password: 934f37d8-efdc-4bb2-9cd3-d55ae5de6213
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #19'
+  network: xhttp
   port: 443
-  server: signal.lovehk.xyz
-  skip-cert-verify: true
-  sni: signal.lovehk.xyz
-  type: anytls
+  server: bb.1111-08.ccwu.cc
+  servername: bb.1111-08.ccwu.cc
+  tls: true
+  type: vless
   udp: true
-- client-fingerprint: firefox
+  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
+  xhttp-opts:
+    host: bb.1111-08.ccwu.cc
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #21'
+  network: xhttp
+  port: 443
+  server: ssssssss.444411111.xyz
+  servername: ssssssss.444411111.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  xhttp-opts:
+    host: ssssssss.444411111.xyz
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #22'
+  network: xhttp
+  port: 443
+  server: xxxxx.bb9.ccwu.cc
+  servername: xxxxx.bb9.ccwu.cc
+  tls: true
+  type: vless
+  udp: true
+  uuid: ec7b8366-7003-4363-802a-9a08494ffc40
+  xhttp-opts:
+    host: xxxxx.bb9.ccwu.cc
+    mode: auto
+    path: /HbYppJt0BUbLuQWGChJwJ
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #23'
+  network: xhttp
+  port: 443
+  server: dddddd.as2-0.kdns.fr
+  servername: dddddd.as2-0.kdns.fr
+  tls: true
+  type: vless
+  udp: true
+  uuid: da988d4c-540f-4719-896e-a878812bad69
+  xhttp-opts:
+    host: dddddd.as2-0.kdns.fr
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #24'
+  network: xhttp
+  port: 443
+  server: ssssss.444411111.xyz
+  servername: ssssss.444411111.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  xhttp-opts:
+    host: ssssss.444411111.xyz
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- alpn:
+  - http/1.1
+  client-fingerprint: android
+  name: '🇺🇸 美国 | USA #25'
+  network: xhttp
+  port: 443
+  server: q.99944444.xyz
+  servername: q.99944444.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2f2639b-ff62-4553-abce-d75e231b300c
+  xhttp-opts:
+    host: q.99944444.xyz
+    mode: auto
+    path: /NgInAz8EvgxBHueA9ne8tqLzLX
+- client-fingerprint: chrome
   grpc-opts:
     grpc-service-name: ''
   name: '🇷🇺 俄罗斯 | RUS #1'
   network: grpc
   port: 443
-  server: 201.24.116.192
-  servername: vps3.nemnogogo.com
+  server: 194.156.117.6
+  servername: v.bebebebe.globalinetforallalwaysandneverbanyoubelieveme.com
   tls: true
   type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇷🇺 俄罗斯 | RUS #2'
-  network: grpc
-  port: 443
-  server: 201.51.12.98
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇷🇺 俄罗斯 | RUS #3'
-  network: grpc
-  port: 443
-  server: sandstone.gerqix.online
-  servername: sandstone.gerqix.online
-  tls: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇷🇺 俄罗斯 | RUS #4'
-  network: grpc
-  port: 443
-  server: vps3.nemnogogo.com
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- alpn:
-  - h2
-  client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
-  name: '🇷🇺 俄罗斯 | RUS #5'
-  network: grpc
-  port: 443
-  server: leviko-ru0640.shopingggg.ir
-  servername: vps3.nemnogogo.com
-  tls: true
-  type: vless
-  uuid: 38308ff1-5aa9-494f-a25a-0f2870d56b3e
-- name: '🇺🇸 美国 | USA #1'
-  password: 216c50f9-37dc-457d-b3f5-90732791d10d
-  port: 443
-  server: 45.86.74.193
-  skip-cert-verify: true
-  sni: media.embrofree.org
-  tls: false
-  type: hysteria2
+  uuid: 5c22376c-beb2-441d-a5b6-cc91e996af49

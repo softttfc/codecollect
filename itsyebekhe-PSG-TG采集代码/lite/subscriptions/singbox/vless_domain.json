@@ -55,11 +55,12 @@
         "KingRezaPahlavi",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
+        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
-        "🇮🇳 IN | VLESS | @mt_proxy #1 [medium]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
+        "🇩🇪 DE | VLESS | @mt_proxy #1 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
@@ -67,7 +68,6 @@
         "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #2 [fast]",
-        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #2 [fast]",
         "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
@@ -104,11 +104,12 @@
         "KingRezaPahlavi",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
+        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
-        "🇮🇳 IN | VLESS | @mt_proxy #1 [medium]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
+        "🇩🇪 DE | VLESS | @mt_proxy #1 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
@@ -116,7 +117,6 @@
         "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #2 [fast]",
-        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #2 [fast]",
         "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
@@ -212,6 +212,15 @@
     },
     {
       "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
+      "server": "snapp.ir",
+      "server_port": 2052,
+      "uuid": "7b81a350-89c3-47da-a3a9-5f2b65313d03",
+      "network": "httpupgrade",
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
       "tag": "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
       "server": "codepen.io",
       "server_port": 443,
@@ -268,19 +277,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 IN | VLESS | @mt_proxy #1 [medium]",
-      "server": "kuruish.org",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
       "server": "norman.ns.cloudflare.com",
       "server_port": 443,
@@ -294,6 +290,19 @@
       "transport": {
         "type": "ws",
         "path": "/yhowcws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 DE | VLESS | @mt_proxy #1 [fast]",
+      "server": "kuruish.org",
+      "server_port": 443,
+      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "kuruish.org"
       }
     },
     {
@@ -417,15 +426,6 @@
       "server": "ger.huge-b.com",
       "server_port": 8880,
       "uuid": "7b5ee755-9856-49aa-ab17-b3905bfecdfc",
-      "network": "httpupgrade",
-      "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
-      "server": "snapp.ir",
-      "server_port": 2052,
-      "uuid": "7b81a350-89c3-47da-a3a9-5f2b65313d03",
       "network": "httpupgrade",
       "packet_encoding": "xudp"
     },

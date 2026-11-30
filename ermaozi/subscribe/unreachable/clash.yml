@@ -38,22 +38,19 @@ dns:
   - https://1.1.1.1/dns-query
   - https://1.0.0.1/dns-query
 proxies:
-- client-fingerprint: chrome
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+- cipher: aes-256-gcm
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1621...
+  password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
+  port: 8388
+  server: 209.248.57.105
+  type: ss
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪DE_1|2.5MB/s
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
   port: 443
-  server: free-server.techsonic.dev
-  servername: aka.ms
-  tls: true
-  type: vless
-  uuid: 9afdc92d-4e88-4787-8d75-c95f7685d294
-- client-fingerprint: chrome
-  name: 🇳🇱[www.v2nodes.com] vless-NL-1...
-  port: 443
-  server: free-server.techsonic.dev
-  servername: tech-sonic.webex.com
-  tls: true
-  type: vless
-  uuid: 90711def-edd4-42da-ba1d-b2046b86b50a
+  server: 18.193.102.118
+  type: ss
+  udp: true
 - cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪DE_2|1008KB/s
   password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
@@ -69,70 +66,45 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: '🇰🇷 韩国 | KOR #2'
+  name: '🇰🇷 韩国 | KOR #1'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 8443
-  server: 13.125.176.174
+  server: 3.35.19.113
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '🇸🇬 新加坡 | SGP #3'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 8443
-  server: 47.131.229.91
-  type: ss
-  udp: true
-- name: '🇺🇸 美国 | USA #4'
+- client-fingerprint: firefox
+  name: '🇷🇸 塞尔维亚 | SRB #1'
   network: ws
-  port: 15555
-  server: 176.122.176.214
-  tls: false
-  type: vless
-  udp: true
-  uuid: 0fcced9f-7436-48e1-b268-f837be824506
-  ws-opts:
-    path: /ws
-- name: 🇪🇸 西班牙 | ESP
-  server: 194.58.60.228
   port: 443
-  type: vless
-  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
+  server: 136.234.179.41
+  servername: v9.timama.globalinetforallalwaysandneverbanyoubelieveme.com
   tls: true
-  reality-opts:
-    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
-    short-id: c5548af15927b698
-  servername: node43.lmdscdn.ru
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: livestreamcontent
+  type: vless
   udp: true
+  uuid: af74ebba-45ac-42de-93ad-795239baa870
+  ws-opts:
+    path: /v9-timama-globalinetforallalwaysandneverbanyoubelieveme-com-ws
 proxy-groups:
 - name: ermao.net | 🚀 节点选择
   type: select
   proxies:
   - ermao.net | ♻️ 自动选择
   - DIRECT
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
+  - 🇩🇪DE_1|2.5MB/s
   - 🇩🇪DE_2|1008KB/s
   - 🇩🇪DE_3|2.6MB/s
-  - '🇰🇷 韩国 | KOR #2'
-  - '🇸🇬 新加坡 | SGP #3'
-  - '🇺🇸 美国 | USA #4'
-  - 🇪🇸 西班牙 | ESP
+  - '🇰🇷 韩国 | KOR #1'
+  - '🇷🇸 塞尔维亚 | SRB #1'
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
+  - 🇩🇪DE_1|2.5MB/s
   - 🇩🇪DE_2|1008KB/s
   - 🇩🇪DE_3|2.6MB/s
-  - '🇰🇷 韩国 | KOR #2'
-  - '🇸🇬 新加坡 | SGP #3'
-  - '🇺🇸 美国 | USA #4'
-  - 🇪🇸 西班牙 | ESP
+  - '🇰🇷 韩国 | KOR #1'
+  - '🇷🇸 塞尔维亚 | SRB #1'
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -142,53 +114,45 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - ermao.net | ♻️ 自动选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
+  - 🇩🇪DE_1|2.5MB/s
   - 🇩🇪DE_2|1008KB/s
   - 🇩🇪DE_3|2.6MB/s
-  - '🇰🇷 韩国 | KOR #2'
-  - '🇸🇬 新加坡 | SGP #3'
-  - '🇺🇸 美国 | USA #4'
-  - 🇪🇸 西班牙 | ESP
+  - '🇰🇷 韩国 | KOR #1'
+  - '🇷🇸 塞尔维亚 | SRB #1'
 - name: 📲 电报信息
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
+  - 🇩🇪DE_1|2.5MB/s
   - 🇩🇪DE_2|1008KB/s
   - 🇩🇪DE_3|2.6MB/s
-  - '🇰🇷 韩国 | KOR #2'
-  - '🇸🇬 新加坡 | SGP #3'
-  - '🇺🇸 美国 | USA #4'
-  - 🇪🇸 西班牙 | ESP
+  - '🇰🇷 韩国 | KOR #1'
+  - '🇷🇸 塞尔维亚 | SRB #1'
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - ermao.net | 🚀 节点选择
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
+  - 🇩🇪DE_1|2.5MB/s
   - 🇩🇪DE_2|1008KB/s
   - 🇩🇪DE_3|2.6MB/s
-  - '🇰🇷 韩国 | KOR #2'
-  - '🇸🇬 新加坡 | SGP #3'
-  - '🇺🇸 美国 | USA #4'
-  - 🇪🇸 西班牙 | ESP
+  - '🇰🇷 韩国 | KOR #1'
+  - '🇷🇸 塞尔维亚 | SRB #1'
 - name: 🍎 苹果服务
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
+  - 🇩🇪DE_1|2.5MB/s
   - 🇩🇪DE_2|1008KB/s
   - 🇩🇪DE_3|2.6MB/s
-  - '🇰🇷 韩国 | KOR #2'
-  - '🇸🇬 新加坡 | SGP #3'
-  - '🇺🇸 美国 | USA #4'
-  - 🇪🇸 西班牙 | ESP
+  - '🇰🇷 韩国 | KOR #1'
+  - '🇷🇸 塞尔维亚 | SRB #1'
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -211,14 +175,12 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
   - ermao.net | ♻️ 自动选择
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
+  - 🇩🇪DE_1|2.5MB/s
   - 🇩🇪DE_2|1008KB/s
   - 🇩🇪DE_3|2.6MB/s
-  - '🇰🇷 韩国 | KOR #2'
-  - '🇸🇬 新加坡 | SGP #3'
-  - '🇺🇸 美国 | USA #4'
-  - 🇪🇸 西班牙 | ESP
+  - '🇰🇷 韩国 | KOR #1'
+  - '🇷🇸 塞尔维亚 | SRB #1'
 rule-providers:
   LocalAreaNetwork:
     type: http

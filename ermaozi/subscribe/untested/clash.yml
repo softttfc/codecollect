@@ -128,15 +128,6 @@ proxies:
   up: '11'
   down: '55'
   auth-str: dongtaiwang.com
-- type: hysteria2
-  name: 🇺🇸_US_美国_IPV4 (6)
-  server: starlink-ft.251313.xyz
-  port: 443
-  password: https://xship.2fa.cat
-  tls: true
-  servername: xship.top
-  sni: xship.top
-  skip-cert-verify: true
 - alterId: 0
   cipher: auto
   name: 防范境外势力渗透
@@ -259,14 +250,20 @@ proxies:
   sni: www.microsoft.com
   type: hysteria2
   udp: true
-- name: 🇺🇸 24@exclavevpn
-  obfs: salamander
-  obfs-password: re61ep4ancwplwh8
-  password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  port: 40055
-  server: 154.40.49.216
+- name: 🇸🇪29@exclavevpn
+  password: 6345ee32-7b62-4584-902d-07cfe588a02e
+  port: 8443
+  server: 213.165.32.210
   skip-cert-verify: true
-  sni: psstatic.cdn.bcebos.com
+  sni: se-213-165-32-210.sslip.io
+  tls: false
+  type: hysteria2
+- name: 🇩🇪  29@exclavevpn
+  password: 6345ee32-7b62-4584-902d-07cfe588a02e
+  port: 25232
+  server: es2b.h1cloud.club
+  skip-cert-verify: true
+  sni: 03e488t.es9.h1clayd.click
   tls: false
   type: hysteria2
 - name: 🇺🇸 27@exclavevpn
@@ -276,21 +273,18 @@ proxies:
   sni: de1-balance.rezproffx.ru
   tls: false
   type: hysteria2
-- auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  name: '🇩🇪 德国 | DEU #1'
+- name: 📲10@oneclickvpnkeys
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   port: 443
   server: 135.126.21.107
-  skip-cert-verify: true
   sni: de2-balance.rezproffx.ru
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #5'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.57
-  skip-cert-verify: true
-  sni: mother-earth.fyi
+- name: '@VPsave'
+  password: Cqx5aT9Zux
+  port: 54706
+  server: 185.200.199.179
+  sni: 185.200.199.179
   tls: false
   type: hysteria2
 - name: 🇮🇷28@exclavevpn
@@ -309,30 +303,29 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #1'
+- name: '@meliproxyy'
+  obfs: salamander
+  obfs-password: 3vyzxpppehyn814c
+  password: 321nvgmzfacmersy
+  port: 2083
+  server: 81.12.32.46
+  skip-cert-verify: false
+  sni: 136.148.64.82
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey'
   password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   port: 443
   server: 212.34.137.105
-  skip-cert-verify: false
   sni: shorts.blog-forme.ru
   tls: false
   type: hysteria2
-- client-fingerprint: chrome
-  name: '@OutlineReleasedKey #2'
+- name: '@OutlineReleasedKey #1'
   password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
   port: 24403
   server: 94.183.164.119
-  sni: docs.blog-forme.ru
-  tls: false
-  type: hysteria2
-- name: 🇭🇰233150 | ⚡️Telegram = t.me/L...
-  obfs: salamander
-  obfs-password: fcfqz5o4znnjqtrp
-  password: 57beeeb0-03fc-4fc9-94da-7604488a7134
-  port: 443
-  server: hkzfsg2.mateflora.com
   skip-cert-verify: false
-  sni: hkzfsg2.mateflora.com
+  sni: docs.blog-forme.ru
   tls: false
   type: hysteria2
 - name: '@B2Hub'
@@ -377,16 +370,6 @@ proxies:
   sni: 216.73.157.142
   tls: false
   type: hysteria2
-- auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  name: '🇰🇷 韩国 | KOR #1'
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  port: 443
-  server: 13.125.176.174
-  skip-cert-verify: true
-  sni: www.bing.com
-  tls: false
-  type: hysteria2
 - name: 🇸🇬214601 | ⚡️Telegram = t.me/v...
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
@@ -396,16 +379,24 @@ proxies:
   tls: false
   type: hysteria2
 - auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: C1:FD:40:94:1F:91:9B:5C:78:96:24:40:97:F2:2D:9D:95:8E:62:5C:D9:58:B7:5F:34:CC:FA:42:18:1F:50:B2
-  name: '🇸🇬 新加坡 | SGP #1'
+  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
+  name: '🇰🇷 韩国 | KOR #3'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   port: 443
-  server: 47.131.229.91
+  server: 3.35.19.113
   skip-cert-verify: true
   sni: www.bing.com
   tls: false
   type: hysteria2
-- name: '@VPsave'
+- name: '@OutlineReleasedKey #2'
+  password: 7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8
+  port: 443
+  server: der.substituteme.space
+  skip-cert-verify: false
+  sni: der.substituteme.space
+  tls: false
+  type: hysteria2
+- name: '@VPsave #1'
   password: 81f705b5-9039-4adf-8671-783095bba0e8
   port: 443
   server: nl1.nuvoryxdata.com
@@ -427,10 +418,10 @@ proxies:
   sni: mother-earth.fyi#
   tls: false
   type: hysteria2
-- name: 🔷7@oneclickvpnkeys
+- name: 📲4@oneclickvpnkeys
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
-  server: 128.254.186.190
+  server: 128.254.186.163
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
@@ -441,7 +432,44 @@ proxies:
   sni: mother-earth.fyi#
   tls: false
   type: hysteria2
-- name: '🇬🇧 英国 | GBR #2'
+- name: 📲9@oneclickvpnkeys
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.213
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '@VPsave #2'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.222
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: 📲13@oneclickvpnkeys
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.38
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: '@OutlineReleasedKey #5'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.57
+  sni: mother-earth.fyi
+  tls: false
+  type: hysteria2
+- name: 📲12@oneclickvpnkeys
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
+- auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: '🇬🇧 英国 | GBR #1'
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   port: 13337
   server: uk-tube-01.stre4m.net
@@ -449,7 +477,7 @@ proxies:
   sni: mother-earth.fyi
   tls: false
   type: hysteria2
-- name: 🏴‍☠️@FreakConfig
+- name: kurdconfig
   obfs: salamander
   obfs-password: 5wnhum8v8a5f8m9z
   password: AIbXqmbagi8c_pPQF8UkyQRgAlGbk5aT
@@ -459,36 +487,21 @@ proxies:
   sni: donige.grandserver8.ir
   tls: false
   type: hysteria2
-- name: 🔷14@oneclickvpnkeys
+- name: '@OutlineReleasedKey #7'
   password: Cqx5aT9Zux
   port: 54706
   server: 185.200.199.179
-  sni: 185.200.199.179
-  tls: false
-  type: hysteria2
-- name: 🇫🇷24@exclavevpn
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 13.36.234.11
   skip-cert-verify: true
-  sni: vpn-fr-001.fastervpn.world
   tls: false
   type: hysteria2
-- name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 3.16.50.88
-  sni: vpn-us-004.fastervpn.world
-  tls: false
-  type: hysteria2
-- name: ️⃣65@oneclickvpnkeys
+- name: 📲34@oneclickvpnkeys
   obfs: salamander
   obfs-password: HysteriaHowdy
   password: HowdyHysteria2023w0W
   port: 8443
   server: hysteria.udpgw.com
   skip-cert-verify: true
-  sni: sni-here.com#
+  sni: hysteria.udpgw.com
   tls: false
   type: hysteria2
 - name: 🩵+@Azarakhsh_Proxy+🩷
@@ -501,13 +514,12 @@ proxies:
   sni: 179.61.132.96
   tls: false
   type: hysteria2
-- name: ️⃣6@ConfigV2RayNG
+- name: ️⃣6@oneclickvpnkeys
   obfs: salamander
   obfs-password: SalamanderNL2026
   password: NL2026hy
   port: 8443
   server: 147.45.149.88
-  skip-cert-verify: false
   sni: nl.nobelchat.ru#
   tls: false
   type: hysteria2
@@ -601,7 +613,7 @@ proxies:
   sni: de2.jey.cc.cd
   tls: false
   type: hysteria2
-- name: '@OutlineReleasedKey #7'
+- name: '@OutlineReleasedKey #8'
   password: a35c508f-4d5d-4531-842e-6e9d43c762c0
   port: 4444
   server: 179.254.191.251
@@ -628,47 +640,16 @@ proxies:
   sni: api.kermanshahi.org
   tls: false
   type: hysteria2
-- name: 🇳🇱24@exclavevpn
-  password: d4ca9415f0eac7897472e1e5b86d2e96
+- auth: bwh-hy2-9f4a7c2e8b1d6053
+  name: '🇺🇸 美国 | USA #1'
+  password: bwh-hy2-9f4a7c2e8b1d6053
   port: 443
-  server: 50.7.38.243
+  server: 176.122.147.114
   skip-cert-verify: true
-  sni: promo.betust.net
+  sni: mingabc.duckdns.org
   tls: false
   type: hysteria2
-- name: 🔷15@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 443
-  server: 2001:bc8:32d7:17b::10
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
-- name: 🔷11@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 443
-  server: 2001:bc8:32d7:17b::12
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
-- name: ️⃣4@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 443
-  server: 2001:bc8:32d7:17b::13
-  skip-cert-verify: true
-  sni: www.microsoft.com#
-  tls: false
-  type: hysteria2
-- name: 🔷12@oneclickvpnkeys
-  password: dongtaiwang.com
-  port: 443
-  server: 2001:bc8:32d7:17b::14
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  tls: false
-  type: hysteria2
-- name: 🇭🇰233189 | ⚡️Telegram = t.me/L...
+- name: Tel-@ProxyMtAlpha🐻 8
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -676,6 +657,14 @@ proxies:
   server: 152.32.254.68
   skip-cert-verify: false
   sni: nas.aizhzo.com
+  tls: false
+  type: hysteria2
+- name: 未命名
+  password: https
+  port: 443
+  server: starlink-ft.251313.xyz
+  skip-cert-verify: true
+  sni: xship.top
   tls: false
   type: hysteria2
 - alpn:
@@ -692,18 +681,12 @@ proxies:
   type: hysteria2
 - alpn:
   - h3
-  name: '@OutlineReleasedKey #8'
+  name: '@OutlineReleasedKey #9'
   password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf
   port: 443
   server: n42.neproxy.net
   skip-cert-verify: false
   sni: n34.neproxy.net
-  tls: false
-  type: hysteria2
-- name: ️⃣34@oneclickvpnkeys
-  password: lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46facf
-  port: 443
-  server: n49.neproxy.net
   tls: false
   type: hysteria2
 - name: '@confiig_hub #1'
@@ -749,7 +732,7 @@ proxies:
 - name: 'Telegram@vpnjey #11'
   obfs: salamander
   obfs-password: Telegram@vpnjey
-  password: vpnJey
+  password: vpNJey
   port: 36264
   server: 179.61.138.145
   skip-cert-verify: true
@@ -757,6 +740,26 @@ proxies:
   tls: false
   type: hysteria2
 - name: 'Telegram@vpnjey #12'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpNJey
+  port: 5707
+  server: 2a0f:5707:aaf1:11a6::1
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #13'
+  obfs: salamander
+  obfs-password: Telegram@vpnjey
+  password: vpnJey
+  port: 36264
+  server: 179.61.138.145
+  skip-cert-verify: true
+  sni: de2.jey.cc.cd
+  tls: false
+  type: hysteria2
+- name: 'Telegram@vpnjey #14'
   obfs: salamander
   obfs-password: Telegram@vpnjey
   password: vpnjey
@@ -814,83 +817,17 @@ proxies:
   wnoisecount: '15'
   wnoisedelay: 1-2
   wpayloadsize: 5-10
-- auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '🇬🇧 英国 | GBR #1'
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: 128.254.186.163
+- auth: d088405a-7e24-48c7-851d-5a4b48aa9e2e
+  name: '🇺🇸 美国 | USA #8'
+  password: d088405a-7e24-48c7-851d-5a4b48aa9e2e
+  port: 34473
+  server: asb.arlozhang.qzz.io
   skip-cert-verify: true
-  sni: mother-earth.fyi
+  sni: asb.arlozhang.qzz.io
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: 🇬🇧 英国 | GBR 2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  port: 13337
-  server: uk-tube-01.stre4m.net
-  skip-cert-verify: true
-  sni: mother-earth.fyi
-  type: hysteria2
-- auth: 967fbc94-fccd-46c2-9241-be92d4906186
-  name: '🇸🇬 新加坡 | SGP #2'
-  password: 967fbc94-fccd-46c2-9241-be92d4906186
-  port: 1443
-  server: 7sdhc.mjhy2.com
-  skip-cert-verify: true
-  sni: sg.mjhy2.com
-  tls: false
-  type: hysteria2
-  udp: true
-- alpn:
-  - h3
-  auth: 216c50f9-37dc-457d-b3f5-90732791d10d
-  down: 200
-  name: 🇺🇸 美国 | USA
-  password: 216c50f9-37dc-457d-b3f5-90732791d10d
-  port: 443
-  server: 45.86.74.193
-  skip-cert-verify: true
-  sni: media.embrofree.org
-  type: hysteria2
-  udp: true
-  up: 100
-- name: '🇺🇸 美国 | USA #1'
-  password: 216c50f9-37dc-457d-b3f5-90732791d10d
-  port: 443
-  server: 45.86.74.193
-  skip-cert-verify: true
-  sni: media.embrofree.org
-  tls: false
-  type: hysteria2
-- name: 🇩🇪 德国 | DEU 5
-  server: 135.126.21.106
-  port: 443
-  type: hysteria2
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  sni: de1-balance.rezproffx.ru
-  skip-cert-verify: true
-- name: 🇩🇪 德国 | DEU 19
-  server: 135.126.21.107
-  port: 443
-  type: hysteria2
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  auth: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  sni: de2-balance.rezproffx.ru
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 | KOR
-  server: 3.38.117.53
-  port: 443
-  type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  auth: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  fingerprint: 89:61:86:FE:B2:0C:B7:40:31:87:A4:5F:F3:BD:5D:DC:8B:FB:DD:41:9D:77:9D:55:D7:86:18:9D:36:73:1A:69
-  sni: www.bing.com
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 | SGP 2
-  server: 54.179.237.144
+- name: 🇸🇬 新加坡 | SGP 3
+  server: 56.10.145.63
   port: 443
   type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -911,7 +848,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -925,35 +861,39 @@ proxy-groups:
   - 🇫🇷FR_1|1.7MB/s
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - 🇺🇸 24@exclavevpn
+  - 🇸🇪29@exclavevpn
+  - 🇩🇪  29@exclavevpn
   - 🇺🇸 27@exclavevpn
-  - '🇩🇪 德国 | DEU #1'
-  - '@OutlineReleasedKey #5'
+  - 📲10@oneclickvpnkeys
+  - '@VPsave'
   - 🇮🇷28@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
-  - 🇭🇰233150 | ⚡️Telegram = t.me/L...
   - '@B2Hub'
   - Telegram:@v2rayng3
   - '@mehrosaboran'
   - TEHRANARGO🇩🇪@
-  - '🇰🇷 韩国 | KOR #1'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '🇸🇬 新加坡 | SGP #1'
-  - '@VPsave'
+  - '🇰🇷 韩国 | KOR #3'
+  - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #4'
   - ️⃣11@oneclickvpnkeys
-  - 🔷7@oneclickvpnkeys
+  - 📲4@oneclickvpnkeys
   - ️⃣3@oneclickvpnkeys
-  - '🇬🇧 英国 | GBR #2'
-  - 🏴‍☠️@FreakConfig
-  - 🔷14@oneclickvpnkeys
-  - 🇫🇷24@exclavevpn
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  - ️⃣65@oneclickvpnkeys
+  - 📲9@oneclickvpnkeys
+  - '@VPsave #2'
+  - 📲13@oneclickvpnkeys
+  - '@OutlineReleasedKey #5'
+  - 📲12@oneclickvpnkeys
+  - '🇬🇧 英国 | GBR #1'
+  - kurdconfig
+  - '@OutlineReleasedKey #7'
+  - 📲34@oneclickvpnkeys
   - 🩵+@Azarakhsh_Proxy+🩷
-  - ️⃣6@ConfigV2RayNG
+  - ️⃣6@oneclickvpnkeys
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - 'Telegram@vpnjey #2'
@@ -963,36 +903,27 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@OutlineReleasedKey #7'
+  - '@OutlineReleasedKey #8'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 🇳🇱24@exclavevpn
-  - 🔷15@oneclickvpnkeys
-  - 🔷11@oneclickvpnkeys
-  - ️⃣4@oneclickvpnkeys
-  - 🔷12@oneclickvpnkeys
-  - 🇭🇰233189 | ⚡️Telegram = t.me/L...
+  - '🇺🇸 美国 | USA #1'
+  - Tel-@ProxyMtAlpha🐻 8
+  - 未命名
   - '@MigMigVPNSHOP'
-  - '@OutlineReleasedKey #8'
-  - ️⃣34@oneclickvpnkeys
+  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
   - ️⃣31@oneclickvpnkeys
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
   - 'Telegram@vpnjey #12'
+  - 'Telegram@vpnjey #13'
+  - 'Telegram@vpnjey #14'
   - 🇨🇳CN_1|1.8MB/s
   - 🇨🇳CN_2|2.5MB/s
   - 🇨🇳CN_3|1.9MB/s
-  - '🇬🇧 英国 | GBR #1'
-  - 🇬🇧 英国 | GBR 2
-  - '🇸🇬 新加坡 | SGP #2'
-  - 🇺🇸 美国 | USA
-  - '🇺🇸 美国 | USA #1'
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 19
-  - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP 2
+  - '🇺🇸 美国 | USA #8'
+  - 🇸🇬 新加坡 | SGP 3
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
@@ -1003,7 +934,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1017,35 +947,39 @@ proxy-groups:
   - 🇫🇷FR_1|1.7MB/s
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - 🇺🇸 24@exclavevpn
+  - 🇸🇪29@exclavevpn
+  - 🇩🇪  29@exclavevpn
   - 🇺🇸 27@exclavevpn
-  - '🇩🇪 德国 | DEU #1'
-  - '@OutlineReleasedKey #5'
+  - 📲10@oneclickvpnkeys
+  - '@VPsave'
   - 🇮🇷28@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
-  - 🇭🇰233150 | ⚡️Telegram = t.me/L...
   - '@B2Hub'
   - Telegram:@v2rayng3
   - '@mehrosaboran'
   - TEHRANARGO🇩🇪@
-  - '🇰🇷 韩国 | KOR #1'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '🇸🇬 新加坡 | SGP #1'
-  - '@VPsave'
+  - '🇰🇷 韩国 | KOR #3'
+  - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #4'
   - ️⃣11@oneclickvpnkeys
-  - 🔷7@oneclickvpnkeys
+  - 📲4@oneclickvpnkeys
   - ️⃣3@oneclickvpnkeys
-  - '🇬🇧 英国 | GBR #2'
-  - 🏴‍☠️@FreakConfig
-  - 🔷14@oneclickvpnkeys
-  - 🇫🇷24@exclavevpn
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  - ️⃣65@oneclickvpnkeys
+  - 📲9@oneclickvpnkeys
+  - '@VPsave #2'
+  - 📲13@oneclickvpnkeys
+  - '@OutlineReleasedKey #5'
+  - 📲12@oneclickvpnkeys
+  - '🇬🇧 英国 | GBR #1'
+  - kurdconfig
+  - '@OutlineReleasedKey #7'
+  - 📲34@oneclickvpnkeys
   - 🩵+@Azarakhsh_Proxy+🩷
-  - ️⃣6@ConfigV2RayNG
+  - ️⃣6@oneclickvpnkeys
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - 'Telegram@vpnjey #2'
@@ -1055,36 +989,27 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@OutlineReleasedKey #7'
+  - '@OutlineReleasedKey #8'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 🇳🇱24@exclavevpn
-  - 🔷15@oneclickvpnkeys
-  - 🔷11@oneclickvpnkeys
-  - ️⃣4@oneclickvpnkeys
-  - 🔷12@oneclickvpnkeys
-  - 🇭🇰233189 | ⚡️Telegram = t.me/L...
+  - '🇺🇸 美国 | USA #1'
+  - Tel-@ProxyMtAlpha🐻 8
+  - 未命名
   - '@MigMigVPNSHOP'
-  - '@OutlineReleasedKey #8'
-  - ️⃣34@oneclickvpnkeys
+  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
   - ️⃣31@oneclickvpnkeys
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
   - 'Telegram@vpnjey #12'
+  - 'Telegram@vpnjey #13'
+  - 'Telegram@vpnjey #14'
   - 🇨🇳CN_1|1.8MB/s
   - 🇨🇳CN_2|2.5MB/s
   - 🇨🇳CN_3|1.9MB/s
-  - '🇬🇧 英国 | GBR #1'
-  - 🇬🇧 英国 | GBR 2
-  - '🇸🇬 新加坡 | SGP #2'
-  - 🇺🇸 美国 | USA
-  - '🇺🇸 美国 | USA #1'
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 19
-  - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP 2
+  - '🇺🇸 美国 | USA #8'
+  - 🇸🇬 新加坡 | SGP 3
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -1101,7 +1026,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1115,35 +1039,39 @@ proxy-groups:
   - 🇫🇷FR_1|1.7MB/s
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - 🇺🇸 24@exclavevpn
+  - 🇸🇪29@exclavevpn
+  - 🇩🇪  29@exclavevpn
   - 🇺🇸 27@exclavevpn
-  - '🇩🇪 德国 | DEU #1'
-  - '@OutlineReleasedKey #5'
+  - 📲10@oneclickvpnkeys
+  - '@VPsave'
   - 🇮🇷28@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
-  - 🇭🇰233150 | ⚡️Telegram = t.me/L...
   - '@B2Hub'
   - Telegram:@v2rayng3
   - '@mehrosaboran'
   - TEHRANARGO🇩🇪@
-  - '🇰🇷 韩国 | KOR #1'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '🇸🇬 新加坡 | SGP #1'
-  - '@VPsave'
+  - '🇰🇷 韩国 | KOR #3'
+  - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #4'
   - ️⃣11@oneclickvpnkeys
-  - 🔷7@oneclickvpnkeys
+  - 📲4@oneclickvpnkeys
   - ️⃣3@oneclickvpnkeys
-  - '🇬🇧 英国 | GBR #2'
-  - 🏴‍☠️@FreakConfig
-  - 🔷14@oneclickvpnkeys
-  - 🇫🇷24@exclavevpn
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  - ️⃣65@oneclickvpnkeys
+  - 📲9@oneclickvpnkeys
+  - '@VPsave #2'
+  - 📲13@oneclickvpnkeys
+  - '@OutlineReleasedKey #5'
+  - 📲12@oneclickvpnkeys
+  - '🇬🇧 英国 | GBR #1'
+  - kurdconfig
+  - '@OutlineReleasedKey #7'
+  - 📲34@oneclickvpnkeys
   - 🩵+@Azarakhsh_Proxy+🩷
-  - ️⃣6@ConfigV2RayNG
+  - ️⃣6@oneclickvpnkeys
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - 'Telegram@vpnjey #2'
@@ -1153,36 +1081,27 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@OutlineReleasedKey #7'
+  - '@OutlineReleasedKey #8'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 🇳🇱24@exclavevpn
-  - 🔷15@oneclickvpnkeys
-  - 🔷11@oneclickvpnkeys
-  - ️⃣4@oneclickvpnkeys
-  - 🔷12@oneclickvpnkeys
-  - 🇭🇰233189 | ⚡️Telegram = t.me/L...
+  - '🇺🇸 美国 | USA #1'
+  - Tel-@ProxyMtAlpha🐻 8
+  - 未命名
   - '@MigMigVPNSHOP'
-  - '@OutlineReleasedKey #8'
-  - ️⃣34@oneclickvpnkeys
+  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
   - ️⃣31@oneclickvpnkeys
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
   - 'Telegram@vpnjey #12'
+  - 'Telegram@vpnjey #13'
+  - 'Telegram@vpnjey #14'
   - 🇨🇳CN_1|1.8MB/s
   - 🇨🇳CN_2|2.5MB/s
   - 🇨🇳CN_3|1.9MB/s
-  - '🇬🇧 英国 | GBR #1'
-  - 🇬🇧 英国 | GBR 2
-  - '🇸🇬 新加坡 | SGP #2'
-  - 🇺🇸 美国 | USA
-  - '🇺🇸 美国 | USA #1'
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 19
-  - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP 2
+  - '🇺🇸 美国 | USA #8'
+  - 🇸🇬 新加坡 | SGP 3
 - name: 📲 电报信息
   type: select
   proxies:
@@ -1195,7 +1114,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1209,35 +1127,39 @@ proxy-groups:
   - 🇫🇷FR_1|1.7MB/s
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - 🇺🇸 24@exclavevpn
+  - 🇸🇪29@exclavevpn
+  - 🇩🇪  29@exclavevpn
   - 🇺🇸 27@exclavevpn
-  - '🇩🇪 德国 | DEU #1'
-  - '@OutlineReleasedKey #5'
+  - 📲10@oneclickvpnkeys
+  - '@VPsave'
   - 🇮🇷28@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
-  - 🇭🇰233150 | ⚡️Telegram = t.me/L...
   - '@B2Hub'
   - Telegram:@v2rayng3
   - '@mehrosaboran'
   - TEHRANARGO🇩🇪@
-  - '🇰🇷 韩国 | KOR #1'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '🇸🇬 新加坡 | SGP #1'
-  - '@VPsave'
+  - '🇰🇷 韩国 | KOR #3'
+  - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #4'
   - ️⃣11@oneclickvpnkeys
-  - 🔷7@oneclickvpnkeys
+  - 📲4@oneclickvpnkeys
   - ️⃣3@oneclickvpnkeys
-  - '🇬🇧 英国 | GBR #2'
-  - 🏴‍☠️@FreakConfig
-  - 🔷14@oneclickvpnkeys
-  - 🇫🇷24@exclavevpn
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  - ️⃣65@oneclickvpnkeys
+  - 📲9@oneclickvpnkeys
+  - '@VPsave #2'
+  - 📲13@oneclickvpnkeys
+  - '@OutlineReleasedKey #5'
+  - 📲12@oneclickvpnkeys
+  - '🇬🇧 英国 | GBR #1'
+  - kurdconfig
+  - '@OutlineReleasedKey #7'
+  - 📲34@oneclickvpnkeys
   - 🩵+@Azarakhsh_Proxy+🩷
-  - ️⃣6@ConfigV2RayNG
+  - ️⃣6@oneclickvpnkeys
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - 'Telegram@vpnjey #2'
@@ -1247,36 +1169,27 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@OutlineReleasedKey #7'
+  - '@OutlineReleasedKey #8'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 🇳🇱24@exclavevpn
-  - 🔷15@oneclickvpnkeys
-  - 🔷11@oneclickvpnkeys
-  - ️⃣4@oneclickvpnkeys
-  - 🔷12@oneclickvpnkeys
-  - 🇭🇰233189 | ⚡️Telegram = t.me/L...
+  - '🇺🇸 美国 | USA #1'
+  - Tel-@ProxyMtAlpha🐻 8
+  - 未命名
   - '@MigMigVPNSHOP'
-  - '@OutlineReleasedKey #8'
-  - ️⃣34@oneclickvpnkeys
+  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
   - ️⃣31@oneclickvpnkeys
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
   - 'Telegram@vpnjey #12'
+  - 'Telegram@vpnjey #13'
+  - 'Telegram@vpnjey #14'
   - 🇨🇳CN_1|1.8MB/s
   - 🇨🇳CN_2|2.5MB/s
   - 🇨🇳CN_3|1.9MB/s
-  - '🇬🇧 英国 | GBR #1'
-  - 🇬🇧 英国 | GBR 2
-  - '🇸🇬 新加坡 | SGP #2'
-  - 🇺🇸 美国 | USA
-  - '🇺🇸 美国 | USA #1'
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 19
-  - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP 2
+  - '🇺🇸 美国 | USA #8'
+  - 🇸🇬 新加坡 | SGP 3
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
@@ -1289,7 +1202,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1303,35 +1215,39 @@ proxy-groups:
   - 🇫🇷FR_1|1.7MB/s
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - 🇺🇸 24@exclavevpn
+  - 🇸🇪29@exclavevpn
+  - 🇩🇪  29@exclavevpn
   - 🇺🇸 27@exclavevpn
-  - '🇩🇪 德国 | DEU #1'
-  - '@OutlineReleasedKey #5'
+  - 📲10@oneclickvpnkeys
+  - '@VPsave'
   - 🇮🇷28@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
-  - 🇭🇰233150 | ⚡️Telegram = t.me/L...
   - '@B2Hub'
   - Telegram:@v2rayng3
   - '@mehrosaboran'
   - TEHRANARGO🇩🇪@
-  - '🇰🇷 韩国 | KOR #1'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '🇸🇬 新加坡 | SGP #1'
-  - '@VPsave'
+  - '🇰🇷 韩国 | KOR #3'
+  - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #4'
   - ️⃣11@oneclickvpnkeys
-  - 🔷7@oneclickvpnkeys
+  - 📲4@oneclickvpnkeys
   - ️⃣3@oneclickvpnkeys
-  - '🇬🇧 英国 | GBR #2'
-  - 🏴‍☠️@FreakConfig
-  - 🔷14@oneclickvpnkeys
-  - 🇫🇷24@exclavevpn
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  - ️⃣65@oneclickvpnkeys
+  - 📲9@oneclickvpnkeys
+  - '@VPsave #2'
+  - 📲13@oneclickvpnkeys
+  - '@OutlineReleasedKey #5'
+  - 📲12@oneclickvpnkeys
+  - '🇬🇧 英国 | GBR #1'
+  - kurdconfig
+  - '@OutlineReleasedKey #7'
+  - 📲34@oneclickvpnkeys
   - 🩵+@Azarakhsh_Proxy+🩷
-  - ️⃣6@ConfigV2RayNG
+  - ️⃣6@oneclickvpnkeys
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - 'Telegram@vpnjey #2'
@@ -1341,36 +1257,27 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@OutlineReleasedKey #7'
+  - '@OutlineReleasedKey #8'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 🇳🇱24@exclavevpn
-  - 🔷15@oneclickvpnkeys
-  - 🔷11@oneclickvpnkeys
-  - ️⃣4@oneclickvpnkeys
-  - 🔷12@oneclickvpnkeys
-  - 🇭🇰233189 | ⚡️Telegram = t.me/L...
+  - '🇺🇸 美国 | USA #1'
+  - Tel-@ProxyMtAlpha🐻 8
+  - 未命名
   - '@MigMigVPNSHOP'
-  - '@OutlineReleasedKey #8'
-  - ️⃣34@oneclickvpnkeys
+  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
   - ️⃣31@oneclickvpnkeys
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
   - 'Telegram@vpnjey #12'
+  - 'Telegram@vpnjey #13'
+  - 'Telegram@vpnjey #14'
   - 🇨🇳CN_1|1.8MB/s
   - 🇨🇳CN_2|2.5MB/s
   - 🇨🇳CN_3|1.9MB/s
-  - '🇬🇧 英国 | GBR #1'
-  - 🇬🇧 英国 | GBR 2
-  - '🇸🇬 新加坡 | SGP #2'
-  - 🇺🇸 美国 | USA
-  - '🇺🇸 美国 | USA #1'
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 19
-  - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP 2
+  - '🇺🇸 美国 | USA #8'
+  - 🇸🇬 新加坡 | SGP 3
 - name: 🍎 苹果服务
   type: select
   proxies:
@@ -1383,7 +1290,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1397,35 +1303,39 @@ proxy-groups:
   - 🇫🇷FR_1|1.7MB/s
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - 🇺🇸 24@exclavevpn
+  - 🇸🇪29@exclavevpn
+  - 🇩🇪  29@exclavevpn
   - 🇺🇸 27@exclavevpn
-  - '🇩🇪 德国 | DEU #1'
-  - '@OutlineReleasedKey #5'
+  - 📲10@oneclickvpnkeys
+  - '@VPsave'
   - 🇮🇷28@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
-  - 🇭🇰233150 | ⚡️Telegram = t.me/L...
   - '@B2Hub'
   - Telegram:@v2rayng3
   - '@mehrosaboran'
   - TEHRANARGO🇩🇪@
-  - '🇰🇷 韩国 | KOR #1'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '🇸🇬 新加坡 | SGP #1'
-  - '@VPsave'
+  - '🇰🇷 韩国 | KOR #3'
+  - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #4'
   - ️⃣11@oneclickvpnkeys
-  - 🔷7@oneclickvpnkeys
+  - 📲4@oneclickvpnkeys
   - ️⃣3@oneclickvpnkeys
-  - '🇬🇧 英国 | GBR #2'
-  - 🏴‍☠️@FreakConfig
-  - 🔷14@oneclickvpnkeys
-  - 🇫🇷24@exclavevpn
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  - ️⃣65@oneclickvpnkeys
+  - 📲9@oneclickvpnkeys
+  - '@VPsave #2'
+  - 📲13@oneclickvpnkeys
+  - '@OutlineReleasedKey #5'
+  - 📲12@oneclickvpnkeys
+  - '🇬🇧 英国 | GBR #1'
+  - kurdconfig
+  - '@OutlineReleasedKey #7'
+  - 📲34@oneclickvpnkeys
   - 🩵+@Azarakhsh_Proxy+🩷
-  - ️⃣6@ConfigV2RayNG
+  - ️⃣6@oneclickvpnkeys
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - 'Telegram@vpnjey #2'
@@ -1435,36 +1345,27 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@OutlineReleasedKey #7'
+  - '@OutlineReleasedKey #8'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 🇳🇱24@exclavevpn
-  - 🔷15@oneclickvpnkeys
-  - 🔷11@oneclickvpnkeys
-  - ️⃣4@oneclickvpnkeys
-  - 🔷12@oneclickvpnkeys
-  - 🇭🇰233189 | ⚡️Telegram = t.me/L...
+  - '🇺🇸 美国 | USA #1'
+  - Tel-@ProxyMtAlpha🐻 8
+  - 未命名
   - '@MigMigVPNSHOP'
-  - '@OutlineReleasedKey #8'
-  - ️⃣34@oneclickvpnkeys
+  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
   - ️⃣31@oneclickvpnkeys
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
   - 'Telegram@vpnjey #12'
+  - 'Telegram@vpnjey #13'
+  - 'Telegram@vpnjey #14'
   - 🇨🇳CN_1|1.8MB/s
   - 🇨🇳CN_2|2.5MB/s
   - 🇨🇳CN_3|1.9MB/s
-  - '🇬🇧 英国 | GBR #1'
-  - 🇬🇧 英国 | GBR 2
-  - '🇸🇬 新加坡 | SGP #2'
-  - 🇺🇸 美国 | USA
-  - '🇺🇸 美国 | USA #1'
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 19
-  - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP 2
+  - '🇺🇸 美国 | USA #8'
+  - 🇸🇬 新加坡 | SGP 3
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -1494,7 +1395,6 @@ proxy-groups:
   - 🇺🇸_US_美国_IPV4 (3)
   - 🇺🇸_US_美国_IPV4 (4)
   - 🇫🇷_FR_法国_IPV4
-  - 🇺🇸_US_美国_IPV4 (6)
   - 防范境外势力渗透
   - '防范境外势力渗透 #1'
   - '防范境外势力渗透 #2'
@@ -1508,35 +1408,39 @@ proxy-groups:
   - 🇫🇷FR_1|1.7MB/s
   - 'https://alvin9999.com #1'
   - 'https://alvin9999.com #2'
-  - 🇺🇸 24@exclavevpn
+  - 🇸🇪29@exclavevpn
+  - 🇩🇪  29@exclavevpn
   - 🇺🇸 27@exclavevpn
-  - '🇩🇪 德国 | DEU #1'
-  - '@OutlineReleasedKey #5'
+  - 📲10@oneclickvpnkeys
+  - '@VPsave'
   - 🇮🇷28@exclavevpn
   - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@meliproxyy'
+  - '@OutlineReleasedKey'
   - '@OutlineReleasedKey #1'
-  - '@OutlineReleasedKey #2'
-  - 🇭🇰233150 | ⚡️Telegram = t.me/L...
   - '@B2Hub'
   - Telegram:@v2rayng3
   - '@mehrosaboran'
   - TEHRANARGO🇩🇪@
-  - '🇰🇷 韩国 | KOR #1'
   - 🇸🇬214601 | ⚡️Telegram = t.me/v...
-  - '🇸🇬 新加坡 | SGP #1'
-  - '@VPsave'
+  - '🇰🇷 韩国 | KOR #3'
+  - '@OutlineReleasedKey #2'
+  - '@VPsave #1'
   - '@OutlineReleasedKey #4'
   - ️⃣11@oneclickvpnkeys
-  - 🔷7@oneclickvpnkeys
+  - 📲4@oneclickvpnkeys
   - ️⃣3@oneclickvpnkeys
-  - '🇬🇧 英国 | GBR #2'
-  - 🏴‍☠️@FreakConfig
-  - 🔷14@oneclickvpnkeys
-  - 🇫🇷24@exclavevpn
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🐞
-  - ️⃣65@oneclickvpnkeys
+  - 📲9@oneclickvpnkeys
+  - '@VPsave #2'
+  - 📲13@oneclickvpnkeys
+  - '@OutlineReleasedKey #5'
+  - 📲12@oneclickvpnkeys
+  - '🇬🇧 英国 | GBR #1'
+  - kurdconfig
+  - '@OutlineReleasedKey #7'
+  - 📲34@oneclickvpnkeys
   - 🩵+@Azarakhsh_Proxy+🩷
-  - ️⃣6@ConfigV2RayNG
+  - ️⃣6@oneclickvpnkeys
   - Telegram@vpnjey
   - 'Telegram@vpnjey #1'
   - 'Telegram@vpnjey #2'
@@ -1546,36 +1450,27 @@ proxy-groups:
   - 'Telegram@vpnjey #6'
   - 'Telegram@vpnjey #7'
   - 'Telegram@vpnjey #8'
-  - '@OutlineReleasedKey #7'
+  - '@OutlineReleasedKey #8'
   - '@KAFING_2'
   - '@KAFING_2 #2'
-  - 🇳🇱24@exclavevpn
-  - 🔷15@oneclickvpnkeys
-  - 🔷11@oneclickvpnkeys
-  - ️⃣4@oneclickvpnkeys
-  - 🔷12@oneclickvpnkeys
-  - 🇭🇰233189 | ⚡️Telegram = t.me/L...
+  - '🇺🇸 美国 | USA #1'
+  - Tel-@ProxyMtAlpha🐻 8
+  - 未命名
   - '@MigMigVPNSHOP'
-  - '@OutlineReleasedKey #8'
-  - ️⃣34@oneclickvpnkeys
+  - '@OutlineReleasedKey #9'
   - '@confiig_hub #1'
   - ️⃣31@oneclickvpnkeys
   - 'Telegram@vpnjey #9'
   - 'Telegram@vpnjey #10'
   - 'Telegram@vpnjey #11'
   - 'Telegram@vpnjey #12'
+  - 'Telegram@vpnjey #13'
+  - 'Telegram@vpnjey #14'
   - 🇨🇳CN_1|1.8MB/s
   - 🇨🇳CN_2|2.5MB/s
   - 🇨🇳CN_3|1.9MB/s
-  - '🇬🇧 英国 | GBR #1'
-  - 🇬🇧 英国 | GBR 2
-  - '🇸🇬 新加坡 | SGP #2'
-  - 🇺🇸 美国 | USA
-  - '🇺🇸 美国 | USA #1'
-  - 🇩🇪 德国 | DEU 5
-  - 🇩🇪 德国 | DEU 19
-  - 🇰🇷 韩国 | KOR
-  - 🇸🇬 新加坡 | SGP 2
+  - '🇺🇸 美国 | USA #8'
+  - 🇸🇬 新加坡 | SGP 3
 rule-providers:
   LocalAreaNetwork:
     type: http
