@@ -55,12 +55,12 @@
         "KingRezaPahlavi",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
+        "🇱🇹 LT | VLESS | @outlinereleasedkey #1 [fast]",
         "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
-        "🇩🇪 DE | VLESS | @mt_proxy #1 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
@@ -104,12 +104,12 @@
         "KingRezaPahlavi",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
+        "🇱🇹 LT | VLESS | @outlinereleasedkey #1 [fast]",
         "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
-        "🇩🇪 DE | VLESS | @mt_proxy #1 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
@@ -212,6 +212,29 @@
     },
     {
       "type": "vless",
+      "tag": "🇱🇹 LT | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "lt.memepn.com",
+      "server_port": 443,
+      "uuid": "f69e272f-e0e5-4e9d-b180-5be63930cde9",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "lt.memepn.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "drl7nndYdfzZY1aQ0eUAWmNV0nsHig2uDnu9siy9biQ",
+          "short_id": "868419504747f6de"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
       "server": "snapp.ir",
       "server_port": 2052,
@@ -294,19 +317,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @mt_proxy #1 [fast]",
-      "server": "kuruish.org",
-      "server_port": 443,
-      "uuid": "03fcc618-b93d-6796-6aed-8a38c975d581",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "kuruish.org"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
       "server": "sub.shadowsokstes.workers.dev",
       "server_port": 2096,
@@ -360,12 +370,19 @@
       "tag": "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
       "server": "ipfast.kingmna.com",
       "server_port": 443,
-      "uuid": "6080a0e6-591e-4e8b-8bab-cd3e03e3e4d1",
-      "network": "xhttp",
+      "uuid": "68d5ac08-6010-4808-ac19-cb93b592d22b",
+      "network": "ws",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
         "server_name": "cdn.akamai.steamstatic.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "nazunidi375.global.ssl.fastly.net."
+        }
       }
     },
     {
@@ -384,7 +401,7 @@
         "type": "ws",
         "path": "/",
         "headers": {
-          "Host": "nazunidi375.global.ssl.fastly.net."
+          "Host": "radeki415.global.ssl.fastly.net."
         }
       }
     },
