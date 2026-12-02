@@ -37,6 +37,7 @@ https://blog.ermao.net/sub/v2ray/ermao.net
 - 📱 [Android](https://blog.ermao.net/article/eh8f4n86/)
 - 🖥 [Windows](https://blog.ermao.net/article/0gematwc/)
 - 🍎 [iOS](https://blog.ermao.net/article/z747kgjd/)
+- 💻 [macOS：Clash Verge Rev 下载与订阅配置](https://afqkit.com/tools/clash-verge-rev/)
 
 ## 常见问题（FAQ）
 
@@ -53,6 +54,8 @@ https://blog.ermao.net/sub/v2ray/ermao.net
 我搜罗的一些比较便宜好用的机场，觉得免费订阅不好使的朋友们可以在这里面找找。
 
 [https://blog.ermao.net/posts/vpn](https://blog.ermao.net/posts/vpn)
+
+想横向比较月付、年付和不限时流量包，可以看 [Pyjichang 机场套餐对比](https://www.pyjichang.com/vpnrecs/)。
 
 ## 连通性分类
 
