@@ -2,7 +2,7 @@ proxies:
 - client-fingerprint: random
   grpc-opts:
     grpc-service-name: grpc-ru
-  name: '🇷🇺[www.v2nodes.com] vless-RU-1... #1'
+  name: 🇷🇺[www.v2nodes.com] vless-RU-1...
   network: grpc
   port: 443
   server: xssite.webredirect.org
@@ -19,11 +19,27 @@ proxies:
 - alpn:
   - h2
   client-fingerprint: chrome
-  encryption: none
-  name: 🇷🇺RU_1|3.3MB/s
+  name: 🇷🇺RU_1|3.5MB/s
   network: xhttp
   port: 443
   server: ru1.meowcat.me
+  servername: ru1.meowcat.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
+  xhttp-opts:
+    host: ru1.meowcat.me
+    mode: auto
+    path: /3d1dff6cb6b2
+- alpn:
+  - h2
+  client-fingerprint: chrome
+  encryption: none
+  name: 🇷🇺RU_2|2.4MB/s
+  network: xhttp
+  port: 443
+  server: 48.102.213.255
   servername: ru1.meowcat.me
   tls: true
   type: vless
