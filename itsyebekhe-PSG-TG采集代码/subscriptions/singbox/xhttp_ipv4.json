@@ -53,10 +53,9 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
-        "🇧🇬 BG | VLESS | @nofiltering2 #1 [fast]",
-        "🇨🇿 CZ | VLESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
@@ -66,7 +65,8 @@
         "🇽🇽 XX | VLESS | @proxie #4 [fast]",
         "🇽🇽 XX | VLESS | @proxie #5 [fast]",
         "🇽🇽 XX | VLESS | @proxie #6 [fast]",
-        "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #2 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]",
         "direct"
@@ -80,10 +80,9 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
-        "🇧🇬 BG | VLESS | @nofiltering2 #1 [fast]",
-        "🇨🇿 CZ | VLESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
@@ -93,7 +92,8 @@
         "🇽🇽 XX | VLESS | @proxie #4 [fast]",
         "🇽🇽 XX | VLESS | @proxie #5 [fast]",
         "🇽🇽 XX | VLESS | @proxie #6 [fast]",
-        "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #2 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]"
       ],
@@ -143,6 +143,28 @@
     },
     {
       "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
+      "server": "155.117.13.144",
+      "server_port": 24151,
+      "uuid": "83853b20-ac56-4bd1-8552-0143ce4b8889",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "z-dDTuMMLpR7eEdnOzDEA0mDarn_WsRT474cUD2V_Q0",
+          "short_id": "76f7a672c49f5538"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
       "server": "167.82.64.7",
       "server_port": 443,
@@ -165,36 +187,6 @@
       "tls": {
         "enabled": true,
         "server_name": "cdn.akamai.steamstatic.com"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇧🇬 BG | VLESS | @nofiltering2 #1 [fast]",
-      "server": "87.120.92.186",
-      "server_port": 2087,
-      "uuid": "549766c3-fa5f-471e-8031-ffc1f8d5064f",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇨🇿 CZ | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "67.159.18.8",
-      "server_port": 8443,
-      "uuid": "b58564f3-bcc4-4af9-8a47-7ad8039cba93",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.novinky.cz",
-        "reality": {
-          "enabled": true,
-          "public_key": "T1ox3NAq2XpBQWzzHfro5L1ltDC6bv7ouFOYceuPmWQ",
-          "short_id": "27f8050c"
-        }
       }
     },
     {
@@ -374,23 +366,37 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "31.207.7.181",
-      "server_port": 8443,
-      "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
+      "tag": "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]",
+      "server": "72.57.78.170",
+      "server_port": 443,
+      "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "se2.setlocation.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
+        "server_name": "www.samsung.com",
         "reality": {
           "enabled": true,
-          "public_key": "lya2dqMRkfYPsewu8xXFBIa9t8bbAcOKbHOcvZekpVw",
-          "short_id": "8d26268c8aae812c"
+          "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+          "short_id": "fced7dc1d1f38b1e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @NamiraConfigs #2 [fast]",
+      "server": "72.57.78.170",
+      "server_port": 443,
+      "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+          "short_id": "fced7dc1d1f38b1e"
         }
       }
     },

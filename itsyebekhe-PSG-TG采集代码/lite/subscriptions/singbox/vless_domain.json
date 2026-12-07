@@ -53,6 +53,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
         "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
@@ -64,7 +65,6 @@
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
@@ -82,6 +82,7 @@
         "🇽🇽 XX | VLESS | @diamondproxytm #1 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #1 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
+        "🇫🇷 FR | VLESS | @mainmat #1 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #1 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #2 [fast]",
         "🇽🇽 XX | VLESS | @freev2flyng #2 [fast]",
@@ -102,6 +103,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
         "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
@@ -113,7 +115,6 @@
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
@@ -131,6 +132,7 @@
         "🇽🇽 XX | VLESS | @diamondproxytm #1 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #1 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
+        "🇫🇷 FR | VLESS | @mainmat #1 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #1 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #2 [fast]",
         "🇽🇽 XX | VLESS | @freev2flyng #2 [fast]",
@@ -183,6 +185,28 @@
       "transport": {
         "type": "ws",
         "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
+      "server": "g2de.velnix-services.ir",
+      "server_port": 1080,
+      "uuid": "250865f0-4a0f-4e2e-8d14-4c39a25d0bef",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www6.gameservice-iramn3.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI",
+          "short_id": "307eb35dbf3a5385"
+        }
       }
     },
     {
@@ -358,27 +382,6 @@
       "transport": {
         "type": "ws",
         "path": "/yhowcws"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [fast]",
-      "server": "op.morafest.com",
-      "server_port": 2087,
-      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "op.morafest.com",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
       }
     },
     {
@@ -696,6 +699,30 @@
           "enabled": true,
           "fingerprint": "chrome"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 FR | VLESS | @mainmat #1 [fast]",
+      "server": "cf2.serikadeh.ir",
+      "server_port": 443,
+      "uuid": "26a271cd-9d3b-4620-8897-b4addd05b8a9",
+      "network": "grpc",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "cf2.serikadeh.ir",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "Abwej4jM02M9eAJlL3G"
       }
     },
     {

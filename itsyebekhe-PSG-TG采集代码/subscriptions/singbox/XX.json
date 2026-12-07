@@ -51,10 +51,6 @@
       "outbounds": [
         "auto",
         "🇽🇽 XX | VLESS | @mehrosaboran #1 [fast]",
-        "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]",
-        "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]",
-        "🇽🇽 XX | VLESS | @prrofile_purple #3 [fast]",
-        "🇽🇽 XX | VLESS | @prrofile_purple #4 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #1 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #2 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #3 [fast]",
@@ -93,6 +89,7 @@
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #2 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
+        "🇽🇽 XX | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇽🇽 XX | VLESS | @Proxymelimon #1 [fast]",
         "🇽🇽 XX | VLESS | @iran_access #1 [fast]",
         "🇽🇽 XX | VLESS | @iran_access #2 [fast]",
@@ -114,7 +111,6 @@
         "🇽🇽 XX | VLESS | @proxie #4 [fast]",
         "🇽🇽 XX | VLESS | @proxie #5 [fast]",
         "🇽🇽 XX | VLESS | @proxie #6 [fast]",
-        "🇽🇽 XX | VLESS | @NamiraConfigs #1 [fast]",
         "🇽🇽 XX | VLESS | @customizev2ray #1 [fast]",
         "🇽🇽 XX | VLESS | @customizev2ray #2 [fast]",
         "🇽🇽 XX | VLESS | @customizev2ray #3 [fast]",
@@ -180,10 +176,6 @@
       "tag": "auto",
       "outbounds": [
         "🇽🇽 XX | VLESS | @mehrosaboran #1 [fast]",
-        "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]",
-        "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]",
-        "🇽🇽 XX | VLESS | @prrofile_purple #3 [fast]",
-        "🇽🇽 XX | VLESS | @prrofile_purple #4 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #1 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #2 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #3 [fast]",
@@ -222,6 +214,7 @@
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #2 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
+        "🇽🇽 XX | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇽🇽 XX | VLESS | @Proxymelimon #1 [fast]",
         "🇽🇽 XX | VLESS | @iran_access #1 [fast]",
         "🇽🇽 XX | VLESS | @iran_access #2 [fast]",
@@ -243,7 +236,6 @@
         "🇽🇽 XX | VLESS | @proxie #4 [fast]",
         "🇽🇽 XX | VLESS | @proxie #5 [fast]",
         "🇽🇽 XX | VLESS | @proxie #6 [fast]",
-        "🇽🇽 XX | VLESS | @NamiraConfigs #1 [fast]",
         "🇽🇽 XX | VLESS | @customizev2ray #1 [fast]",
         "🇽🇽 XX | VLESS | @customizev2ray #2 [fast]",
         "🇽🇽 XX | VLESS | @customizev2ray #3 [fast]",
@@ -323,98 +315,6 @@
         "path": "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome?ed#Telegram---mehrosaboran",
         "headers": {
           "Host": "freeceshi6.frii.site"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "uuid": "03790b11-e3d9-4966-859b-4e524bb04645",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev",
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl/DfvlLmSkjWX3nTYInEaKodZ33E4cvX?ed=2560",
-        "headers": {
-          "Host": "vfuhf4iqn9b0-pyqr62d.qfem579emmb5z6ne0ejfcb.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "uuid": "41750e18-7143-49a3-bdac-4edcb3c8b8f3",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "h3hadzojqmjxwseayj0dwe4o0.ade-1018.workers.dev",
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl/ml3Epzqnzr8r2cTPtolbD5lTi1GWsZOP?ed=2560",
-        "headers": {
-          "Host": "h3hadzojqmjxwseayj0dwe4o0.ade-1018.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #3 [fast]",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "uuid": "26168a04-a91c-48fc-b8d0-3ba5a4e719c4",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "2yijonkovdic86iq5ebnd1moqqf.yyuz0mhr4awg8vw-wwycuu4.workers.dev",
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/vl/17NBgz64AfwQ4Dd6qdNR?ed=2560",
-        "headers": {
-          "Host": "2yijonkovdic86iq5ebnd1moqqf.yyuz0mhr4awg8vw-wwycuu4.workers.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @prrofile_purple #4 [fast]",
-      "server": "188.114.97.6",
-      "server_port": 443,
-      "uuid": "06278d74-9385-42e8-be1b-49c78ebc49ea",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "snapp.matialz.ir",
-        "alpn": [
-          "http/1.1"
-        ]
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pgcfws-d7k",
-        "headers": {
-          "Host": "snapp.matialz.ir"
         }
       }
     },
@@ -1144,6 +1044,22 @@
     },
     {
       "type": "vless",
+      "tag": "🇽🇽 XX | VLESS | @mtproxy22_v2ray #1 [fast]",
+      "server": "172.67.68.157",
+      "server_port": 8080,
+      "uuid": "990bf436-f1b9-4e7f-857d-14378acc4ae5",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "free.nadun.store"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇽🇽 XX | VLESS | @Proxymelimon #1 [fast]",
       "server": "172.64.154.113",
       "server_port": 8443,
@@ -1539,33 +1455,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "randomized"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "188.114.98.0",
-      "server_port": 443,
-      "uuid": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "farsnewsir.pages.dev",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "unsafe"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/?Telegram",
-        "headers": {
-          "Host": "farsnewsir.pages.dev"
         }
       }
     },

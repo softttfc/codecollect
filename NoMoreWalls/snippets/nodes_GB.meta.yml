@@ -1,11 +1,4 @@
 proxies:
-- name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  port: 8443
-  server: node-uk.connectsuite.org
-  servername: node-uk.connectsuite.org
-  tls: true
-  type: vless
-  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
 - cipher: aes-256-gcm
   name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -66,6 +59,44 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
     path: /images
+- client-fingerprint: chrome
+  name: 🇬🇧GB_1|1.2MB/s
+  password: 5GLNLmNZFM
+  port: 2095
+  server: 159.194.246.98
+  skip-cert-verify: false
+  sni: 159.194.246.98
+  type: trojan
+  udp: true
+- name: 🇬🇧GB_2|2.4MB/s
+  port: 443
+  server: 37.120.233.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇬🇧GB_3|2.0MB/s
+  port: 443
+  server: 212.102.63.61
+  skip-cert-verify: true
+  tls: true
+  type: http
+- auth: GINMlzqF714JjlUQCjeh1i4i
+  name: '🇬🇧 英国 | GBR #1'
+  password: GINMlzqF714JjlUQCjeh1i4i
+  port: 62315
+  server: 87.86.94.121
+  skip-cert-verify: true
+  tls: false
+  type: hysteria2
+- auth: V_PzBLuAVI339iLj3pn7Opbd
+  name: '🇬🇧 英国 | GBR #2'
+  password: V_PzBLuAVI339iLj3pn7Opbd
+  port: 443
+  server: starlink-uk.251313.xyz
+  skip-cert-verify: true
+  sni: www.cloudflare.com
+  tls: false
+  type: hysteria2
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31
@@ -73,20 +104,3 @@ proxies:
   tls: true
   type: http
   udp: true
-- alpn:
-  - h2
-  name: 🇬🇧 英国 | GBR
-  password: 5GLNLmNZFM
-  port: 2095
-  server: 159.194.246.98
-  skip-cert-verify: true
-  sni: 159.194.246.98
-  type: trojan
-  udp: true
-- name: '🇬🇧 英国 | GBR #1'
-  password: 5GLNLmNZFM
-  port: 2095
-  server: 159.194.246.98
-  skip-cert-verify: true
-  sni: 159.194.246.98
-  type: trojan

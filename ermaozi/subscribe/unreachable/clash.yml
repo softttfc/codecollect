@@ -38,49 +38,23 @@ dns:
   - https://1.1.1.1/dns-query
   - https://1.0.0.1/dns-query
 proxies:
-- cipher: aes-256-gcm
-  name: 🇪🇬[www.v2nodes.com] ss-EG-1599...
-  password: pKEW8JPByTVTLtM
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
   port: 443
-  server: 38.54.59.102
+  server: 89.127.4.161
   type: ss
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers: {}
-    path:
-    - /api/v1/stream
-  name: 🇩🇪DE_4|3.0MB/s
-  network: http
-  port: 80
-  server: 91.98.104.85
-  type: vless
-  udp: true
-  uuid: f3702abe-bf68-4e6f-b9b8-9f109d111a9a
-  xudp: true
-- client-fingerprint: firefox
-  name: '🇳🇱 荷兰 | NLD #3'
-  network: xhttp
-  port: 443
-  server: 81.17.154.38
-  servername: ru-nltw1.wemakecode.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
-  xhttp-opts:
-    host: ru-nltw1.wemakecode.ru
-    mode: auto
-    path: /api/v2/nl-xhttp/
-- name: '🇺🇸 美国 | USA #5'
-  network: tcp
-  port: 35546
-  server: 104.194.132.107
-  tls: false
-  type: vless
-  udp: true
-  uuid: 9cb270cb-c2c2-4a1b-bd89-6da68541f51f
-  ws-opts:
-    path: /
+- cipher: aes-256-gcm
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  password: qpowi_vip_tunnel_2026_secure
+  port: 8388
+  server: 211.233.33.228
+  type: ss
+- name: ❓Other_2|1.6MB/s
+  port: 8080
+  server: 103.156.233.33
+  skip-cert-verify: true
+  type: http
 - name: NN_speednode_0023
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
@@ -89,35 +63,17 @@ proxies:
   type: http
   udp: true
   username: mrwdfNTD8M79LCukCieldrqZWqs=
-- name: 🇳🇱 荷兰 | NLD 2
-  server: dsafdsdfg.whitenw.net
-  port: 12349
-  type: vless
-  uuid: de587e69-c294-4c6f-b529-0f40607b8838
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: mt7XdGPn1lYjNFEgI70w2ojlqYtCUuBiPchraqmeh3s
-    short-id: c9f29eea
-  servername: ligastavok.ru
-  client-fingerprint: safari
-  network: tcp
-  udp: true
-- name: 🇵🇱 波兰 | POL
-  server: 194.55.239.121
+- name: 🇳🇱 荷兰 | NLD 7
+  server: 201.34.142.108
   port: 443
   type: vless
-  uuid: 702d73b6-db80-436b-bd7f-69c820b24089
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: it.amplik.net
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: grpc
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    mode: auto
   udp: true
 proxy-groups:
 - name: ermao.net | 🚀 节点选择
@@ -125,23 +81,19 @@ proxy-groups:
   proxies:
   - ermao.net | ♻️ 自动选择
   - DIRECT
-  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
-  - 🇩🇪DE_4|3.0MB/s
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #5'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - ❓Other_2|1.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 7
 - name: ermao.net | ♻️ 自动选择
   type: url-test
   proxies:
-  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
-  - 🇩🇪DE_4|3.0MB/s
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #5'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - ❓Other_2|1.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 7
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
@@ -151,49 +103,41 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - ermao.net | ♻️ 自动选择
   - 🎯 全球直连
-  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
-  - 🇩🇪DE_4|3.0MB/s
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #5'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - ❓Other_2|1.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 7
 - name: 📲 电报信息
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
-  - 🇩🇪DE_4|3.0MB/s
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #5'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - ❓Other_2|1.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 7
 - name: Ⓜ️ 微软服务
   type: select
   proxies:
   - 🎯 全球直连
   - ermao.net | 🚀 节点选择
-  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
-  - 🇩🇪DE_4|3.0MB/s
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #5'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - ❓Other_2|1.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 7
 - name: 🍎 苹果服务
   type: select
   proxies:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
-  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
-  - 🇩🇪DE_4|3.0MB/s
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #5'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - ❓Other_2|1.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 7
 - name: 🎯 全球直连
   type: select
   proxies:
@@ -216,13 +160,11 @@ proxy-groups:
   - ermao.net | 🚀 节点选择
   - 🎯 全球直连
   - ermao.net | ♻️ 自动选择
-  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
-  - 🇩🇪DE_4|3.0MB/s
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #5'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - ❓Other_2|1.6MB/s
   - NN_speednode_0023
-  - 🇳🇱 荷兰 | NLD 2
-  - 🇵🇱 波兰 | POL
+  - 🇳🇱 荷兰 | NLD 7
 rule-providers:
   LocalAreaNetwork:
     type: http
