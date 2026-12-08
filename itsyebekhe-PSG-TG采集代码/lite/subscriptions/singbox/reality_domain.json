@@ -54,9 +54,9 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
-        "🇩🇪 DE | VLESS | @bored_vpn #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -69,9 +69,9 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
-        "🇩🇪 DE | VLESS | @bored_vpn #1 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
-        "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]"
+        "🇨🇭 CH | VLESS | @filtershekan_channel #1 [fast]",
+        "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -141,29 +141,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @bored_vpn #1 [fast]",
-      "server": "rial-ge4.torshikhoone.ir",
-      "server_port": 443,
-      "uuid": "7c89d64c-5e6d-4c25-ba54-97ae754ebb33",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "tgju.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "eCt1lJtFXHID16IAEA4nw3xFcMejrnauZqIE_Jf5qEw",
-          "short_id": "b1c9c3d3cc3b662b"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
       "server": "p11real3.greewebservices.ir",
       "server_port": 1040,
@@ -204,6 +181,24 @@
           "enabled": true,
           "public_key": "1vSZjvhZO01oAEH3b7eebR1qF5dLU1Dq2E7xu8pwGSs",
           "short_id": "428ef87fd47a3a32"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @NamiraConfigs #1 [fast]",
+      "server": "leviko-nl2019.shopingggg.ir",
+      "server_port": 443,
+      "uuid": "30371d35-af2a-4ed4-a7c7-d45a03a37a4d",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com",
+        "reality": {
+          "enabled": true,
+          "public_key": "AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y",
+          "short_id": "fced7dc1d1f38b1e"
         }
       }
     },
