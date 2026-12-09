@@ -51,14 +51,10 @@
       "outbounds": [
         "auto",
         "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
-        "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #2 [fast]",
-        "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-        "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
@@ -109,14 +105,10 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
-        "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #2 [fast]",
-        "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-        "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
@@ -188,19 +180,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
-      "server": "167.82.64.7",
-      "server_port": 443,
-      "uuid": "XpnTeam-5",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.akamai.steamstatic.com"
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
       "server": "199.232.8.223",
       "server_port": 443,
@@ -216,26 +195,6 @@
         "path": "/",
         "headers": {
           "Host": "sevenfeshab.global.ssl.fastly.net."
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
-      "server": "199.232.78.159",
-      "server_port": 443,
-      "uuid": "ab788ec0-aabd-45e7-a7f1-1a22330908a9",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "contriol.fastly.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "swedwneeji.global.ssl.fastly.net."
         }
       }
     },
@@ -292,43 +251,6 @@
         "path": "/download",
         "headers": {
           "Host": "sabzb2.global.ssl.fastly.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-      "server": "ipfast.kingmna.com",
-      "server_port": 443,
-      "uuid": "a1d69878-0827-46e4-8b6f-fe6b6bfb82d4",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.akamai.steamstatic.com"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @bored_vpn #2 [fast]",
-      "server": "ipfast.kingmna.com",
-      "server_port": 443,
-      "uuid": "0b7f8d97-44ed-403b-a8f6-39f49a6160ed",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.akamai.steamstatic.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "finalnsdger.global.ssl.fastly.net."
         }
       }
     },
