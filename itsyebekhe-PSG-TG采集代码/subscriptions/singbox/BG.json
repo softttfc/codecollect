@@ -51,7 +51,8 @@
       "outbounds": [
         "auto",
         "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]",
-        "🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]",
+        "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]",
         "direct"
       ],
@@ -62,7 +63,8 @@
       "tag": "auto",
       "outbounds": [
         "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]",
-        "🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]",
+        "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]",
         "🇧🇬 BG | VLESS | @hope_net #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -94,24 +96,45 @@
     },
     {
       "type": "vless",
-      "tag": "🇧🇬 BG | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "195.123.226.21",
-      "server_port": 443,
-      "uuid": "6589c320-db68-43cd-a273-b46299bab355",
-      "flow": "xtls-rprx-vision",
+      "tag": "🇧🇬 BG | VLESS | @prrofile_purple #1 [fast]",
+      "server": "p1real4.greewebservices.ir",
+      "server_port": 1260,
+      "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "gateway.icloud.com",
+        "server_name": "play.googleapis.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "ios"
         },
         "reality": {
           "enabled": true,
-          "public_key": "rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo",
-          "short_id": "77bb0d07bddbc832"
+          "public_key": "xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8",
+          "short_id": "9b60d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇬 BG | VLESS | @prrofile_purple #2 [fast]",
+      "server": "p11real1.greewebservices.ir",
+      "server_port": 1020,
+      "uuid": "56795a1d-0ffd-464f-86fb-c5eddd3ecce0",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.googleapis.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "GzjL8Jq6iNwatTxuqL9gXElWIUgtOfbbCDaZ_wHG5SY",
+          "short_id": "9b60d3"
         }
       }
     },

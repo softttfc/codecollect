@@ -52,10 +52,12 @@
         "auto",
         "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
+        "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #2 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
+        "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
         "🇺🇸 US | VLESS | @beshkan #1 [fast]",
@@ -106,10 +108,12 @@
       "outbounds": [
         "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
+        "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #1 [fast]",
         "🇺🇸 US | VLESS | @kafing_2 #2 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
+        "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
         "🇺🇸 US | VLESS | @beshkan #1 [fast]",
@@ -200,6 +204,26 @@
     },
     {
       "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
+      "server": "199.232.78.159",
+      "server_port": 443,
+      "uuid": "ab788ec0-aabd-45e7-a7f1-1a22330908a9",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "contriol.fastly.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "swedwneeji.global.ssl.fastly.net."
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
       "server": "69.46.46.71",
       "server_port": 443,
@@ -273,6 +297,30 @@
       "transport": {
         "type": "ws",
         "path": "/f40a8d65"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
+      "server": "xcf037.facai2024.com",
+      "server_port": 443,
+      "uuid": "d9863037-0463-4615-e972-36ba9662d1e9",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "ws",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "xcf037.facai2024.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/d9863037",
+        "headers": {
+          "Host": "xcf037.facai2024.com"
+        }
       }
     },
     {
@@ -381,23 +429,27 @@
     {
       "type": "vless",
       "tag": "🇺🇸 US | VLESS | @mtproxy22_v2ray #1 [fast]",
-      "server": "185.121.179.122",
-      "server_port": 443,
-      "uuid": "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
+      "server": "216.9.226.74",
+      "server_port": 2087,
+      "uuid": "a12875f4-5f79-463c-8f16-6b4099ccb24c",
+      "network": "ws",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "de.stream-node6.com",
+        "server_name": "216.9.226.74",
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg",
-          "short_id": "98753667b2406829"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/yt-950c3a3b",
+        "headers": {
+          "Host": "216.9.226.74"
         }
       }
     },
