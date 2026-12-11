@@ -28,6 +28,12 @@ proxies:
   name: 🇬🇧[www.v2nodes.com] ss-GB-1615...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 142.202.51.22
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 38.114.120.221
   type: ss
 - cipher: aes-256-gcm
@@ -43,27 +49,17 @@ proxies:
   server: 94.156.250.148
   type: ss
 - cipher: aes-128-gcm
+  name: 🇬🇧[www.v2nodes.com] ss-GB-9184...
+  password: shadowsocks
+  port: 443
+  server: 141.98.101.181
+  type: ss
+- cipher: aes-128-gcm
   name: 🇬🇧[www.v2nodes.com] ss-GB-8004...
   password: shadowsocks
   port: 443
   server: 141.98.101.178
   type: ss
-- name: 🇬🇧GB_1|2.2MB/s|R002-260618
-  port: 9443
-  server: 84.17.50.214
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇬🇧GB_2|1.2MB/s
-  password: x
-  port: 7149
-  server: by-us-fmt-5-edge-7.bringyour.com
-  tls: true
-  type: http
-  username: 06H2VJUU1I4I0PPGGQSJHQD80TTRVJ4OREUVIFQBT64F4RERTBL1A805C8
 - name: GB_speednode_0008
   port: 443
   server: 212.102.63.31
@@ -71,3 +67,12 @@ proxies:
   tls: true
   type: http
   udp: true
+- auth: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: '🇬🇧 英国 | GBR #1'
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  port: 13337
+  server: 128.254.186.82
+  skip-cert-verify: true
+  sni: 127.0.0.1
+  tls: false
+  type: hysteria2
