@@ -1,46 +1,40 @@
 proxies:
-- alpn:
-  - http/1.1
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
-  network: ws
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #1'
+  password: 0xJ5rAQVkpnQxcwec26DWh
   port: 443
-  server: 18.173.205.64
-  servername: d2xs59pu74epaq.cloudfront.net
-  tls: true
-  type: vless
-  uuid: 656823aa-f266-4698-b462-1c7d68076d14
-  ws-opts:
-    headers:
-      Host: d2xs59pu74epaq.cloudfront.net
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//fp=chrome
-- client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  network: ws
-  port: 443
-  server: 164.92.228.56
-  servername: senflarelink-node-pjmtc3.pages.dev
-  tls: true
-  type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  ws-opts:
-    headers:
-      Host: senflarelink-node-pjmtc3.pages.dev
-    path: /
+  server: 188.225.83.219
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+  udp: true
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   network: grpc
   port: 443
-  server: 179.254.166.6
-  servername: voucherportal.cleanfoodshop.org
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
   tls: true
   type: vless
-  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  network: grpc
+  port: 443
+  server: 179.254.166.7
+  servername: slotsecondary.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   network: grpc
   port: 443
   server: 179.254.166.8
@@ -48,14 +42,14 @@ proxies:
   tls: true
   type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
+- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
   port: 49313
   server: 159.195.207.238
   tls: false
   type: vless
   uuid: 855c7aaa-e7d6-463e-971e-d36032744428
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
   network: ws
   port: 2096
   server: 104.18.40.114
@@ -68,7 +62,7 @@ proxies:
       Host: iok990.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
   port: 443
   server: 216.106.187.170
   servername: kuruish.org
@@ -93,18 +87,6 @@ proxies:
   server: 136.176.66.193
   type: ss
 - cipher: 2022-blake3-chacha20-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 54.247.235.173
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  port: 443
-  server: 34.245.102.218
-  type: ss
-- cipher: 2022-blake3-chacha20-poly1305
   name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   port: 443
@@ -115,12 +97,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  port: 8388
-  server: 57.129.113.16
   type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
@@ -147,62 +123,20 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-mode: gun
-    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  name: 🇩🇪 德国 | DEU 2
-  network: grpc
-  port: 443
-  server: 179.254.166.3
-  servername: graphregion.cleanfoodshop.org
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
-  http-opts:
-    headers:
-      Host:
-      - ajax.googleapis.com
-    method: GET
-    path:
-    - /
-  name: '🇩🇪 德国 | DEU #5'
-  network: http
-  port: 8880
-  server: swe4.mlbaz.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '🇩🇪 德国 | DEU #6'
-  network: ws
-  port: 443
-  server: d2l5x8n8kpppv.cloudfront.net
-  servername: d2l5x8n8kpppv.cloudfront.net
-  tls: true
-  type: vless
-  udp: true
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
-  ws-opts:
-    headers:
-      Host: d2l5x8n8kpppv.cloudfront.net
-    path: /
-- client-fingerprint: firefox
-  grpc-opts:
-    grpc-service-name: ''
+- cipher: chacha20-ietf-poly1305
   name: '🇩🇪 德国 | DEU #2'
-  network: grpc
-  port: 443
-  server: 179.254.166.3
-  servername: graphregion.cleanfoodshop.org
-  tls: true
-  type: vless
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+  password: eCUs1n3b2Fh9b6WATvkNILLBzYbruQ_X
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '🇩🇪 德国 | DEU #4'
+  password: PY_FJeygHOGpr_8C-F1gjGLjGJYAiDoL
+  port: 154
+  server: uk.fusetea.ir
+  type: ss
+  udp: true
 - name: DE_speednode_0003
   password: None
   port: 443
