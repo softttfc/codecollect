@@ -50,6 +50,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]",
+        "🇸🇪 SE | VLESS | @bored_vpn #1 [fast]",
+        "🇸🇪 SE | VLESS | @Proxymelimon #1 [fast]",
         "🇸🇪 SE | VLESS | @minovpnch #1 [fast]",
         "🇸🇪 SE | VLESS | @deli_servers #1 [fast]",
         "🇸🇪 SE | VLESS | @kurd_v2ray #1 [fast]",
@@ -75,6 +78,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]",
+        "🇸🇪 SE | VLESS | @bored_vpn #1 [fast]",
+        "🇸🇪 SE | VLESS | @Proxymelimon #1 [fast]",
         "🇸🇪 SE | VLESS | @minovpnch #1 [fast]",
         "🇸🇪 SE | VLESS | @deli_servers #1 [fast]",
         "🇸🇪 SE | VLESS | @kurd_v2ray #1 [fast]",
@@ -97,6 +103,69 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]",
+      "server": "62.93.166.184",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 SE | VLESS | @bored_vpn #1 [fast]",
+      "server": "seq2.sublinkplas.ir",
+      "server_port": 64361,
+      "uuid": "bf517e0f-29ae-487a-8c66-4067b9c72840",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "BY0QfaqwH2Kv1WUU584R7NHcm4Z1Praq5YuYGrJ1BkM",
+          "short_id": "3e5cba1bd6eb6221"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 SE | VLESS | @Proxymelimon #1 [fast]",
+      "server": "62.93.166.155",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
     },
     {
       "type": "vless",

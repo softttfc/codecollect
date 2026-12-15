@@ -50,9 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 IE | SS | @outline_ir #1 [fast]",
-        "🇮🇪 IE | SS | @mehrosaboran #1 [fast]",
         "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]",
+        "🇮🇪 IE | SS | @bored_vpn #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -61,38 +60,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 IE | SS | @outline_ir #1 [fast]",
-        "🇮🇪 IE | SS | @mehrosaboran #1 [fast]",
-        "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]"
+        "🇮🇪 IE | VLESS | @nofiltering2 #1 [fast]",
+        "🇮🇪 IE | SS | @bored_vpn #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇪 IE | SS | @outline_ir #1 [fast]",
-      "server": "34.245.179.150",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇪 IE | SS | @mehrosaboran #1 [fast]",
-      "server": "54.194.37.36",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
     },
     {
       "type": "vless",
@@ -115,6 +89,18 @@
           "public_key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA",
           "short_id": "d9a2600fdecd7be2"
         }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇪 IE | SS | @bored_vpn #1 [medium]",
+      "server": "34.253.233.209",
+      "server_port": 443,
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
       }
     },
     {

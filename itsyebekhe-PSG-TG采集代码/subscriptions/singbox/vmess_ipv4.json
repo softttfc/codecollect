@@ -53,8 +53,8 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇩🇪 DE | VMESS | @mtproxy22_v2ray #1 [fast]",
-        "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
+        "🇹🇷 TR | VMESS | @orange_vpns #1 [medium]",
+        "🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #3 [fast]",
@@ -70,8 +70,8 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇩🇪 DE | VMESS | @mtproxy22_v2ray #1 [fast]",
-        "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
+        "🇹🇷 TR | VMESS | @orange_vpns #1 [medium]",
+        "🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #3 [fast]",
@@ -123,20 +123,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇩🇪 DE | VMESS | @mtproxy22_v2ray #1 [fast]",
-      "server": "62.60.217.179",
-      "server_port": 8888,
-      "uuid": "27848739-7e62-4138-9fd3-938a63964b6b",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "tcp",
-      "packet_encoding": ""
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
+      "tag": "🇹🇷 TR | VMESS | @orange_vpns #1 [medium]",
       "server": "155.103.70.195",
       "server_port": 26779,
       "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
@@ -146,6 +133,23 @@
       "authenticated_length": true,
       "network": "tcp",
       "packet_encoding": ""
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇪 SE | VMESS | @outlinereleasedkey #1 [fast]",
+      "server": "62.93.166.184",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
     },
     {
       "type": "vmess",

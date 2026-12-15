@@ -53,7 +53,9 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
+        "🇹🇷 TR | VLESS | @bored_vpn #1 [medium]",
+        "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
         "direct"
       ],
@@ -66,7 +68,9 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
+        "🇹🇷 TR | VLESS | @bored_vpn #1 [medium]",
+        "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -115,22 +119,62 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [fast]",
-      "server": "op.morafest.com",
+      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
+      "server": "sos.zompen.ir",
       "server_port": 2087,
-      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
+      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "op.morafest.com",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "sos.zompen.ir",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 TR | VLESS | @bored_vpn #1 [medium]",
+      "server": "pl9.h1cloud.net",
+      "server_port": 25945,
+      "uuid": "eb49d7c0-b97f-470a-86eb-323587467980",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn-pl.floweb.club",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KYtJJ_vpgfSod4XHA1vFE4_xe5nABx5_jel5P-asd2U",
+          "short_id": "022706ea9525069e"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
+      "server": "ak.kimzo.tr",
+      "server_port": 443,
+      "uuid": "ca95eba9-dada-42cc-8003-d7ed511975dd",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fQ_zCets9c1pUoEehwPhtJkYgPlR3Qlv_nV9v8IPlW4",
+          "short_id": "6f2ffa4eef"
         }
       }
     },

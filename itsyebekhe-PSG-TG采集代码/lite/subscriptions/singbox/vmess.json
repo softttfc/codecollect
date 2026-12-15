@@ -53,6 +53,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
         "🇽🇽 XX | VMESS | @iranvpnet #1 [fast]",
@@ -62,7 +63,6 @@
         "🇽🇽 XX | VMESS | @manstervpn #1 [fast]",
         "🇧🇾 BY | VMESS | @ir_netproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @ir_netproxy #1 [fast]",
-        "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
         "direct"
@@ -76,6 +76,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #2 [fast]",
         "🇽🇽 XX | VMESS | @iranvpnet #1 [fast]",
@@ -85,7 +86,6 @@
         "🇽🇽 XX | VMESS | @manstervpn #1 [fast]",
         "🇧🇾 BY | VMESS | @ir_netproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @ir_netproxy #1 [fast]",
-        "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]"
       ],
@@ -131,6 +131,30 @@
       "transport": {
         "type": "ws",
         "path": "/"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇺🇸 US | VMESS | @outlinereleasedkey #1 [fast]",
+      "server": "uk01a.anyco.vip",
+      "server_port": 443,
+      "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "ws",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "uk01a.anyco.vip"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ccLS/fsldse_192.m3u8",
+        "headers": {
+          "Host": "www.bing.com"
+        }
       }
     },
     {
@@ -330,19 +354,6 @@
           "Host": "ophelia.mom"
         }
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇹🇷 TR | VMESS | @Proxymelimon #1 [fast]",
-      "server": "155.103.70.195",
-      "server_port": 26779,
-      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "tcp",
-      "packet_encoding": ""
     },
     {
       "type": "vmess",
