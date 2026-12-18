@@ -55,12 +55,10 @@
         "KingRezaPahlavi",
         "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
         "🇽🇽 XX | VLESS | @kafing_2 #3 [fast]",
-        "🇫🇮 FI | VLESS | @kafing_2 #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]",
+        "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
+        "🇮🇷 IR | VLESS | @nofiltering2 #2 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
-        "🇺🇸 US | VLESS | @prrofile_purple #3 [fast]",
         "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
@@ -86,12 +84,10 @@
         "KingRezaPahlavi",
         "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
         "🇽🇽 XX | VLESS | @kafing_2 #3 [fast]",
-        "🇫🇮 FI | VLESS | @kafing_2 #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]",
+        "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
+        "🇮🇷 IR | VLESS | @nofiltering2 #2 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
-        "🇺🇸 US | VLESS | @prrofile_purple #3 [fast]",
         "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇸🇨 SC | VLESS | @ai_duet #1 [fast]",
@@ -193,7 +189,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 FI | VLESS | @kafing_2 #1 [fast]",
+      "tag": "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
       "server": "www.tgju.org",
       "server_port": 443,
       "uuid": "f4e1ae51-3b3d-48b5-ae26-dd71bd4af38a",
@@ -214,7 +210,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
+      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
       "server": "sos.zompen.ir",
       "server_port": 2087,
       "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
@@ -231,7 +227,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
+      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #2 [medium]",
       "server": "sos.zompen.ir",
       "server_port": 2087,
       "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
@@ -240,28 +236,6 @@
       "tls": {
         "enabled": true,
         "server_name": "sos.zompen.ir"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "afshin.daltoonserver.ir",
-      "server_port": 8989,
-      "uuid": "478f644b-445b-4044-a6a4-abae6355c4c6",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "s6-sms-cdn.ecom-stg.samsung.con",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5DVeaUVfUfD6bRT6pMDiRa70i6m1NrNp8tFNS9xf4yo",
-          "short_id": "7c42b13e98"
-        }
       }
     },
     {
@@ -287,39 +261,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @prrofile_purple #3 [fast]",
-      "server": "199.232.78.143",
-      "server_port": 443,
-      "uuid": "854860c4-b5e8-453c-a047-90d451fe9c58",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "default.ssl.fastly.net",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "31.76.30.253",
+      "server": "31.76.30.224",
       "server_port": 8010,
       "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "fi2.detectivegame.world",
+        "server_name": "fi1.detectivegame.world",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       }
     },

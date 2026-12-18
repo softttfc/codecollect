@@ -53,10 +53,10 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
         "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]",
-        "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
         "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]",
+        "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -68,10 +68,10 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
         "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]",
-        "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
         "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]",
-        "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]"
+        "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -119,6 +119,32 @@
     },
     {
       "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
+      "server": "asau-nl.happy-cozy.com",
+      "server_port": 443,
+      "uuid": "b8eeb3e8-0049-5247-e2d1-cc1f3bb81928",
+      "network": "grpc",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "ufw.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "g3fuagsKfzDx9Y6DE5MOJgGBUKHgw-2dKt4H6l1adSM",
+          "short_id": "692e043e7788"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "api"
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇧🇬 BG | VLESS | @mehrosaboran #1 [fast]",
       "server": "areal1.greewebservices.ir",
       "server_port": 2425,
@@ -136,28 +162,6 @@
           "enabled": true,
           "public_key": "MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o",
           "short_id": "9b60d3"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇷🇺 RU | VLESS | @prrofile_purple #1 [fast]",
-      "server": "g2de.velnix-services.ir",
-      "server_port": 1080,
-      "uuid": "250865f0-4a0f-4e2e-8d14-4c39a25d0bef",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www6.gameservice-iramn3.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qmCIBP5Y6Pu7oxY--0sOXglNvHV9byxo2cyVsfAqUiI",
-          "short_id": "307eb35dbf3a5385"
         }
       }
     },
@@ -186,23 +190,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "afshin.daltoonserver.ir",
-      "server_port": 8989,
-      "uuid": "478f644b-445b-4044-a6a4-abae6355c4c6",
-      "network": "xhttp",
+      "tag": "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
+      "server": "beta.altheora.ir",
+      "server_port": 42188,
+      "uuid": "bc0965a7-f3a2-41e7-a93e-6e8de5853d0c",
+      "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "s6-sms-cdn.ecom-stg.samsung.con",
+        "server_name": "aparat.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "5DVeaUVfUfD6bRT6pMDiRa70i6m1NrNp8tFNS9xf4yo",
-          "short_id": "7c42b13e98"
+          "public_key": "wFi-Pb4HQp1yClv7T0rl50lcywB5WBu9qU8YEUA7ZHI",
+          "short_id": "913ba29b511713ad"
         }
       }
     },
