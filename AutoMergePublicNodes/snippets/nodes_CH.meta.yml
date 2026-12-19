@@ -1,4 +1,22 @@
 proxies:
+- name: '🇨🇭[www.v2nodes.com] vless-CH-1... #1'
+  port: 52014
+  server: 178.83.209.106
+  tls: false
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- cipher: aes-256-gcm
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.94.213.18
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.171
+  type: ss
 - cipher: aes-256-gcm
   name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -42,6 +60,18 @@ proxies:
   server: 82.153.233.45
   type: ss
 - cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #7'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.207
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #8'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.75
+  type: ss
+- cipher: aes-256-gcm
   name: 🇨🇭[www.v2nodes.com] ss-CH-1616...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
@@ -66,7 +96,7 @@ proxies:
   cipher: auto
   name: 🇨🇭 瑞士 | CHE
   port: 11371
-  server: 178.83.209.42
+  server: 178.83.209.123
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -76,7 +106,7 @@ proxies:
   cipher: auto
   name: 🇨🇭 瑞士 | CHE 2
   port: 1270
-  server: 23.166.88.7
+  server: 186.190.215.194
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -85,8 +115,8 @@ proxies:
 - alterId: 0
   cipher: auto
   name: 🇨🇭 瑞士 | CHE 3
-  port: 1270
-  server: 23.166.88.92
+  port: 11371
+  server: 178.83.209.114
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -94,9 +124,29 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇨🇭 瑞士 | CHE 4
-  port: 1270
-  server: 186.190.215.240
+  name: 🇨🇭 瑞士 | CHE 5
+  port: 11371
+  server: 82.153.233.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | CHE 6
+  port: 11371
+  server: 178.83.209.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇨🇭 瑞士 | CHE 7
+  port: 11371
+  server: 82.153.233.51
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -107,7 +157,7 @@ proxies:
   name: '🇨🇭 瑞士 | CHE #1'
   network: tcp
   port: 11371
-  server: 178.83.209.42
+  server: 178.83.209.123
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -116,7 +166,7 @@ proxies:
   name: '🇨🇭 瑞士 | CHE #2'
   network: tcp
   port: 1270
-  server: 23.166.88.7
+  server: 186.190.215.194
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -124,17 +174,35 @@ proxies:
   cipher: auto
   name: '🇨🇭 瑞士 | CHE #3'
   network: tcp
-  port: 1270
-  server: 23.166.88.92
+  port: 11371
+  server: 178.83.209.114
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇨🇭 瑞士 | CHE #4'
+  name: '🇨🇭 瑞士 | CHE #5'
   network: tcp
-  port: 1270
-  server: 186.190.215.240
+  port: 11371
+  server: 82.153.233.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇭 瑞士 | CHE #6'
+  network: tcp
+  port: 11371
+  server: 178.83.209.33
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '🇨🇭 瑞士 | CHE #7'
+  network: tcp
+  port: 11371
+  server: 82.153.233.51
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

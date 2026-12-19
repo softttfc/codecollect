@@ -34,25 +34,19 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   type: trojan
   udp: true
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: 🇹🇼 台湾4|@ripaojiedian
-  port: 1270
-  server: 136.176.200.8
-  servername: xmfhlpy.com
+- name: 🇹🇼 🇨🇳 台湾 | TWN
+  password: c06066fd-e1d4-4bbc-9b7d-b8933d7476c5
+  port: 55005
+  server: h1.woyaosongwaimai.top
   skip-cert-verify: true
-  tls: true
-  type: vmess
+  sni: tw2.jueduibupao.top
+  type: anytls
+- multiplexing: MULTIPLEXING_LOW
+  name: 🇹🇼 🇨🇳 台湾 | TWN 2
+  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+  port: 25105
+  server: mklds1.pmxu.net
+  transport: TCP
+  type: mieru
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: 台湾4|@ripaojiedian
-  network: tcp
-  port: 1270
-  server: 136.176.200.8
-  servername: xmfhlpy.com
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
