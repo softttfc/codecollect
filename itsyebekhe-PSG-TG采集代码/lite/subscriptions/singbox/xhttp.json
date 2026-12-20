@@ -53,9 +53,9 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
+        "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #2 [fast]",
@@ -73,9 +73,9 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
+        "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
+        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
-        "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #2 [fast]",
@@ -129,7 +129,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
       "server": "mych.lostgaming.ir",
       "server_port": 2626,
       "uuid": "adb6dbbd-b9bb-4ba9-bf4c-474f58b049db",
@@ -151,6 +151,27 @@
     },
     {
       "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
+      "server": "op.morafest.com",
+      "server_port": 2087,
+      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "op.morafest.com",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
       "server": "securitytrails.com",
       "server_port": 443,
@@ -164,23 +185,6 @@
           "h2",
           "http/1.1"
         ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 FI | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "31.76.30.224",
-      "server_port": 8010,
-      "uuid": "43875cea-4940-4e9c-8362-b3858171968f",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "fi1.detectivegame.world",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"

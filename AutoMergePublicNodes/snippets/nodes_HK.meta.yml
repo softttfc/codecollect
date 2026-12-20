@@ -26,24 +26,9 @@ proxies:
   sni: images.ctfassets.net
   type: anytls
   udp: true
-- name: '🇭🇰 香港 | HKG #1'
-  network: ws
-  port: 2052
-  server: 104.21.55.229
-  tls: false
-  type: vless
-  udp: true
-  uuid: 96ad8fa3-d944-46f9-a401-b29704b11cdd
-  ws-opts:
-    headers:
-      Host: edge-f0d2fde4f046b781c954fb51.baoard-92f1c8acee5c31383fc0.workers.dev
-    path: /vless
-- multiplexing: MULTIPLEXING_LOW
-  name: 🇭🇰 香港 | HKG 2
-  password: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
-  port: 13716
-  server: hcuvjkl.pmxu.net
-  transport: TCP
-  type: mieru
-  udp: true
-  username: 0b638098-601e-4cd5-96d9-b1eceeae4fcf
+- name: 🇭🇰HK_1|1.1MB/s
+  password: pLBgZ2mOWDopvTI6CUWu5ZkI
+  port: 31003
+  server: 2.26.204.46
+  type: socks5
+  username: socks

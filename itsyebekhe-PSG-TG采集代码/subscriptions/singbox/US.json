@@ -51,7 +51,6 @@
       "outbounds": [
         "auto",
         "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇺🇸 US | VMESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VMESS | @free1_vpn #1 [fast]",
@@ -65,7 +64,6 @@
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #2 [fast]",
-        "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #1 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #2 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #3 [fast]",
@@ -86,8 +84,8 @@
         "🇺🇸 US | VLESS | @deli_servers #1 [fast]",
         "🇺🇸 US | VLESS | @public504 #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]",
-        "🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast]",
         "🇺🇸 US | VMESS | @proxy48 #1 [fast]",
+        "🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #1 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #2 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #3 [fast]",
@@ -107,7 +105,6 @@
       "tag": "auto",
       "outbounds": [
         "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇺🇸 US | VMESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VMESS | @free1_vpn #1 [fast]",
@@ -121,7 +118,6 @@
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #2 [fast]",
-        "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #1 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #2 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #3 [fast]",
@@ -142,8 +138,8 @@
         "🇺🇸 US | VLESS | @deli_servers #1 [fast]",
         "🇺🇸 US | VLESS | @public504 #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]",
-        "🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast]",
         "🇺🇸 US | VMESS | @proxy48 #1 [fast]",
+        "🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #1 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #2 [fast]",
         "🇺🇸 US | VLESS | @mrvpn1403 #3 [fast]",
@@ -182,19 +178,6 @@
           "short_id": "9b4f3c3936a17085"
         }
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇺🇸 US | VMESS | @orange_vpns #1 [fast]",
-      "server": "107.172.18.132",
-      "server_port": 52080,
-      "uuid": "2ceddc69-0f1a-44b2-b7b3-fd6674c3fc59",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "tcp",
-      "packet_encoding": ""
     },
     {
       "type": "vless",
@@ -426,33 +409,6 @@
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
-      "server": "aizen-panel-production-e4903cbd.up.railway.app",
-      "server_port": 443,
-      "uuid": "ee86f4d8-eabf-4922-92ed-0f4305e31915",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "aizen-panel-production-e4903cbd.up.railway.app",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/api/v2/telemetry/stream/1bff1ac6-8e68-40d2-b7c3-202c5570e617?ed=2560",
-        "headers": {
-          "Host": "aizen-panel-production-e4903cbd.up.railway.app"
-        }
       }
     },
     {
@@ -876,23 +832,6 @@
       "packet_encoding": "xudp"
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast]",
-      "server": "104.31.16.65",
-      "server_port": 2096,
-      "uuid": "281a5a7c-6530-4cd6-b0f2-a2666e6c3b36",
-      "network": "grpc",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "tel.v-2rayngvpn.sbs"
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
       "type": "vmess",
       "tag": "🇺🇸 US | VMESS | @proxy48 #1 [fast]",
       "server": "188.114.97.3",
@@ -914,6 +853,23 @@
         "headers": {
           "Host": "afrhms16v.bestxray.buzz"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @mastervpnshop1 #1 [fast]",
+      "server": "104.31.16.65",
+      "server_port": 2096,
+      "uuid": "281a5a7c-6530-4cd6-b0f2-a2666e6c3b36",
+      "network": "grpc",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "tel.v-2rayngvpn.sbs"
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
