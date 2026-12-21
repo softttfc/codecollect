@@ -50,8 +50,8 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
         "🇫🇮 FI | SS | @mtproxy22_v2ray #1 [fast]",
-        "🇫🇮 FI | VLESS | @red2ray #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,13 +60,30 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇮 FI | SS | @mtproxy22_v2ray #1 [fast]",
-        "🇫🇮 FI | VLESS | @red2ray #1 [fast]"
+        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+        "🇫🇮 FI | SS | @mtproxy22_v2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy.cksurge.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      }
     },
     {
       "type": "shadowsocks",
@@ -78,24 +95,6 @@
       "network": "tcp",
       "tls": {
         "enabled": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 FI | VLESS | @red2ray #1 [fast]",
-      "server": "109.122.195.183",
-      "server_port": 25565,
-      "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.pinterest.com",
-        "reality": {
-          "enabled": true,
-          "public_key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo",
-          "short_id": "fdf99d671c6af0"
-        }
       }
     },
     {

@@ -50,9 +50,6 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇫🇷 FR | SS | @mehrosaboran #1 [fast]",
-        "🇫🇷 FR | SS | @bored_vpn #1 [fast]",
-        "🇫🇷 FR | SS | @bored_vpn #2 [fast]",
         "🇫🇷 FR | VLESS | @mpproxy #1 [fast]",
         "🇫🇷 FR | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇫🇷 FR | VLESS | @privatevpns #1 [fast]",
@@ -71,9 +68,6 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇫🇷 FR | SS | @mehrosaboran #1 [fast]",
-        "🇫🇷 FR | SS | @bored_vpn #1 [fast]",
-        "🇫🇷 FR | SS | @bored_vpn #2 [fast]",
         "🇫🇷 FR | VLESS | @mpproxy #1 [fast]",
         "🇫🇷 FR | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇫🇷 FR | VLESS | @privatevpns #1 [fast]",
@@ -89,42 +83,6 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 FR | SS | @mehrosaboran #1 [fast]",
-      "server": "35.180.57.195",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 FR | SS | @bored_vpn #1 [fast]",
-      "server": "35.181.171.140",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇫🇷 FR | SS | @bored_vpn #2 [fast]",
-      "server": "51.44.167.32",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "+Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
     },
     {
       "type": "vless",
@@ -173,7 +131,7 @@
     {
       "type": "vless",
       "tag": "🇫🇷 FR | VLESS | @privatevpns #1 [fast]",
-      "server": "15.188.163.195",
+      "server": "13.39.201.65",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",
@@ -182,7 +140,7 @@
     {
       "type": "vless",
       "tag": "🇫🇷 FR | VLESS | @privatevpns #2 [fast]",
-      "server": "15.237.9.255",
+      "server": "13.39.43.128",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",

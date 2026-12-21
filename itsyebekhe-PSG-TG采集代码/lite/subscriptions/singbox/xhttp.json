@@ -53,6 +53,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
         "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
@@ -73,6 +74,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
+        "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
         "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
@@ -125,6 +127,23 @@
       "transport": {
         "type": "ws",
         "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
+      "server": "sos.zompen.ir",
+      "server_port": 2087,
+      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "sos.zompen.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {

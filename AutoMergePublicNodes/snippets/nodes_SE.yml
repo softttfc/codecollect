@@ -1,15 +1,15 @@
 proxies:
 - cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
+  name: 🇸🇪SE_3|1.0MB/s
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.88.27
+  server: 151.247.88.9
   type: ss
 - cipher: aes-256-gcm
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 151.247.88.45
+  server: 151.247.88.27
   type: ss
 - cipher: aes-256-gcm
   name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
@@ -25,10 +25,10 @@ proxies:
   type: ss
 - alterId: '0'
   cipher: auto
-  name: 🇸🇪SE_1|3.7MB/s
+  name: 🇸🇪SE_1|1.1MB/s
   network: tcp
-  port: 11371
-  server: 151.247.88.33
+  port: 1270
+  server: 151.247.88.62
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -38,27 +38,45 @@ proxies:
   xudp: true
 - alterId: 0
   cipher: auto
-  name: 🇸🇪SE_2|2.2MB/s
-  port: 1270
-  server: 151.247.88.53
+  name: 🇸🇪SE_2|2.6MB/s
+  network: tcp
+  port: 11371
+  server: 151.247.88.78
   servername: xmfhlpy.com
-  skip-cert-verify: true
+  skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '🇸🇪 瑞典 | SWE #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 151.247.88.81
-  type: ss
+  xudp: true
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪SE_4|1.3MB/s
+  network: tcp
+  port: 1270
+  server: 151.247.88.26
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🇸🇪SE_5|2.3MB/s
+  network: tcp
+  port: 11371
+  server: 151.247.88.42
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
   udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
 - alterId: 0
   cipher: auto
   name: 🇸🇪 瑞典 | SWE 2
-  port: 1270
-  server: 151.247.88.35
+  port: 11371
+  server: 151.247.88.51
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -68,8 +86,8 @@ proxies:
   cipher: auto
   name: '🇸🇪 瑞典 | SWE #2'
   network: tcp
-  port: 1270
-  server: 151.247.88.35
+  port: 11371
+  server: 151.247.88.51
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

@@ -50,18 +50,17 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
+        "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
+        "🇺🇸 US | VMESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
-        "🇺🇸 US | VMESS | @free1_vpn #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
         "🇺🇸 US | VMESS | @beshkan #1 [fast]",
-        "🇺🇸 US | VMESS | @beshkan #2 [fast]",
         "🇺🇸 US | VLESS | @beshkan #1 [fast]",
         "🇺🇸 US | VLESS | @novinology #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
+        "🇺🇸 US | SS | @mtproxy22_v2ray #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #2 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #1 [fast]",
@@ -104,18 +103,17 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
+        "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
+        "🇺🇸 US | VMESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
-        "🇺🇸 US | VMESS | @free1_vpn #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
         "🇺🇸 US | VMESS | @beshkan #1 [fast]",
-        "🇺🇸 US | VMESS | @beshkan #2 [fast]",
         "🇺🇸 US | VLESS | @beshkan #1 [fast]",
         "🇺🇸 US | VLESS | @novinology #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
+        "🇺🇸 US | SS | @mtproxy22_v2ray #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #2 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #1 [fast]",
@@ -158,49 +156,36 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-      "server": "216.219.92.181",
-      "server_port": 25323,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
+      "tag": "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
+      "server": "167.82.66.30",
+      "server_port": 443,
+      "uuid": "0315ec31-b79d-4142-8e9b-d31471152e56",
+      "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "cdn-usa.peregrine-sub.net",
+        "server_name": "cdn.akamai.steamstatic.com",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4",
-          "short_id": "9b4f3c3936a17085"
+          "fingerprint": "ios"
         }
       }
     },
     {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
-      "server": "185.121.179.122",
-      "server_port": 443,
-      "uuid": "63c5f8b3-3d3d-46a9-ae1f-58635cdaf891",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇺🇸 US | VMESS | @orange_vpns #1 [fast]",
+      "server": "169.197.142.22",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
       "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "de.stream-node6.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg",
-          "short_id": "98753667b2406829"
-        }
-      }
+      "packet_encoding": ""
     },
     {
       "type": "vless",
@@ -228,19 +213,6 @@
           "Host": "core-166442-d9f37e-production.up.railway.app"
         }
       }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇺🇸 US | VMESS | @free1_vpn #1 [fast]",
-      "server": "84.17.41.2",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "tcp",
-      "packet_encoding": ""
     },
     {
       "type": "vmess",
@@ -301,30 +273,6 @@
     {
       "type": "vmess",
       "tag": "🇺🇸 US | VMESS | @beshkan #1 [fast]",
-      "server": "uk01a.anyco.vip",
-      "server_port": 443,
-      "uuid": "9242ddb3-4b5c-451e-890a-7d7294a28f8f",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "ws",
-      "packet_encoding": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "uk01a.anyco.vip"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/ccLS/fsldse_192.m3u8",
-        "headers": {
-          "Host": "www.bing.com"
-        }
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇺🇸 US | VMESS | @beshkan #2 [fast]",
       "server": "157.254.251.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -386,6 +334,18 @@
       "uuid": "02d87d00-c769-48d8-91cb-bd05e2f62790",
       "network": "xhttp",
       "packet_encoding": "xudp"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 US | SS | @mtproxy22_v2ray #1 [fast]",
+      "server": "152.233.17.98",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
     },
     {
       "type": "vless",

@@ -3,17 +3,17 @@ allow-lan: false
 mode: rule
 log-level: info
 proxies:
-  - {"name": "🇫🇮 FI | VLESS | @red2ray #1 [fast]", "server": "109.122.195.183", "port": 25565, "type": "vless", "skip-cert-verify": true, "uuid": "06fcc3c9-1853-4eaa-8ba4-de6b9a798939", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "www.pinterest.com", "reality-opts": {"public-key": "SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo", "short-id": "fdf99d671c6af0"}}
+  - {"name": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]", "server": "static.237.152.62.46.clients.your-server.de", "port": 8009, "type": "vless", "skip-cert-verify": true, "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "edge", "servername": "hy.cksurge.ir"}
 proxy-groups:
   - name: "PROXY"
     type: select
     proxies:
-      - '🇫🇮 FI | VLESS | @red2ray #1 [fast]'
+      - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
       - DIRECT
   - name: "Auto"
     type: url-test
     proxies:
-      - '🇫🇮 FI | VLESS | @red2ray #1 [fast]'
+      - '🇫🇮 FI | VLESS | @outline_ir #1 [fast]'
 rules:
   - GEOIP,IR,DIRECT
   - MATCH,PROXY

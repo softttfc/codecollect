@@ -50,7 +50,6 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇽🇽 XX | VLESS | @outline_ir #1 [fast]",
         "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]",
         "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]",
         "🇽🇽 XX | VLESS | @prrofile_purple #3 [fast]",
@@ -88,7 +87,6 @@
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #2 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
-        "🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]",
         "🇽🇽 XX | VMESS | @iranvpnet #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #2 [fast]",
@@ -113,6 +111,7 @@
         "🇽🇽 XX | VLESS | @iran_access #4 [fast]",
         "🇽🇽 XX | VLESS | @iran_access #5 [fast]",
         "🇽🇽 XX | VLESS | @iran_access #6 [fast]",
+        "🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
         "🇽🇽 XX | VLESS | @customizev2ray #1 [fast]",
@@ -162,12 +161,12 @@
         "🇽🇽 XX | VLESS | @nepo_v2ray #4 [fast]",
         "🇽🇽 XX | VLESS | @nepo_v2ray #5 [fast]",
         "🇽🇽 XX | VLESS | @buffalo_vpn #1 [fast]",
-        "🇽🇽 XX | VLESS | @merdesert #1 [fast]",
         "🇽🇽 XX | VMESS | @manstervpn #1 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #1 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #2 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #3 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #4 [fast]",
+        "🇽🇽 XX | VLESS | @merdesert #1 [fast]",
         "🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast]",
         "🇽🇽 XX | VLESS | @goldenshiinevpn #2 [fast]",
         "🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast]",
@@ -179,7 +178,6 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇽🇽 XX | VLESS | @outline_ir #1 [fast]",
         "🇽🇽 XX | VLESS | @prrofile_purple #1 [fast]",
         "🇽🇽 XX | VLESS | @prrofile_purple #2 [fast]",
         "🇽🇽 XX | VLESS | @prrofile_purple #3 [fast]",
@@ -217,7 +215,6 @@
         "🇽🇽 XX | VLESS | @free4allvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @free4allvpn #2 [fast]",
         "🇽🇽 XX | VLESS | @shadowsocksshop #1 [fast]",
-        "🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]",
         "🇽🇽 XX | VMESS | @iranvpnet #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #2 [fast]",
@@ -242,6 +239,7 @@
         "🇽🇽 XX | VLESS | @iran_access #4 [fast]",
         "🇽🇽 XX | VLESS | @iran_access #5 [fast]",
         "🇽🇽 XX | VLESS | @iran_access #6 [fast]",
+        "🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
         "🇽🇽 XX | VLESS | @customizev2ray #1 [fast]",
@@ -291,12 +289,12 @@
         "🇽🇽 XX | VLESS | @nepo_v2ray #4 [fast]",
         "🇽🇽 XX | VLESS | @nepo_v2ray #5 [fast]",
         "🇽🇽 XX | VLESS | @buffalo_vpn #1 [fast]",
-        "🇽🇽 XX | VLESS | @merdesert #1 [fast]",
         "🇽🇽 XX | VMESS | @manstervpn #1 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #1 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #2 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #3 [fast]",
         "🇽🇽 XX | VLESS | @manstervpn #4 [fast]",
+        "🇽🇽 XX | VLESS | @merdesert #1 [fast]",
         "🇽🇽 XX | VLESS | @goldenshiinevpn #1 [fast]",
         "🇽🇽 XX | VLESS | @goldenshiinevpn #2 [fast]",
         "🇽🇽 XX | VLESS | @lemonshopvpn #1 [fast]"
@@ -305,15 +303,6 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
-    },
-    {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @outline_ir #1 [fast]",
-      "server": "104.19.229.21",
-      "server_port": 2095,
-      "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f",
-      "network": "httpupgrade",
-      "packet_encoding": "xudp"
     },
     {
       "type": "vless",
@@ -1015,27 +1004,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]",
-      "server": "104.16.7.70",
-      "server_port": 2096,
-      "uuid": "6202b230-417c-4d8e-b624-0f71afa9c75d",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "sni.jpmj.dev",
-        "insecure": true
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "sni.jpmj.dev"
-        }
-      }
-    },
-    {
       "type": "vmess",
       "tag": "🇽🇽 XX | VMESS | @iranvpnet #1 [fast]",
       "server": "mute-math-d64e.0e503992ad7026.WOrKERs.deV",
@@ -1511,6 +1479,27 @@
         "path": "/3ixeZxIuzmrYVV6J?ed=2560",
         "headers": {
           "Host": "iRaNSofTwAre85985611.PaGes.Dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]",
+      "server": "104.16.7.70",
+      "server_port": 2096,
+      "uuid": "6202b230-417c-4d8e-b624-0f71afa9c75d",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "sni.jpmj.dev",
+        "insecure": true
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "sni.jpmj.dev"
         }
       }
     },
@@ -2463,26 +2452,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @merdesert #1 [fast]",
-      "server": "104.21.60.171",
-      "server_port": 443,
-      "uuid": "11e5b771-1d4d-4362-b4b5-e39e75981f01",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "3e8B07A5.PUb000bpB.PAGes.Dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "3e8B07A5.PUb000bpB.PAGes.Dev"
-        }
-      }
-    },
-    {
       "type": "vmess",
       "tag": "🇽🇽 XX | VMESS | @manstervpn #1 [fast]",
       "server": "104.16.60.8",
@@ -2564,6 +2533,26 @@
         "path": "/current_time",
         "headers": {
           "Host": "ahmedquran19.xyz"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇽🇽 XX | VLESS | @merdesert #1 [fast]",
+      "server": "104.21.60.171",
+      "server_port": 443,
+      "uuid": "11e5b771-1d4d-4362-b4b5-e39e75981f01",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "3e8B07A5.PUb000bpB.PAGes.Dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "3e8B07A5.PUb000bpB.PAGes.Dev"
         }
       }
     },
