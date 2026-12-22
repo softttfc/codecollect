@@ -51,8 +51,8 @@
       "outbounds": [
         "auto",
         "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
-        "🇸🇨 SC | VLESS | @outlinereleasedkey #1 [fast]",
         "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
+        "🇸🇨 SC | VLESS | @beshkan #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -62,8 +62,8 @@
       "tag": "auto",
       "outbounds": [
         "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
-        "🇸🇨 SC | VLESS | @outlinereleasedkey #1 [fast]",
-        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]"
+        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
+        "🇸🇨 SC | VLESS | @beshkan #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -73,30 +73,21 @@
     {
       "type": "vless",
       "tag": "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]",
-      "server": "45.130.125.160",
-      "server_port": 2095,
-      "uuid": "dca945d2-6d9b-434f-8754-3626a6a75e21",
-      "network": "httpupgrade",
-      "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC | VLESS | @outlinereleasedkey #1 [fast]",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "network": "grpc",
+      "server": "45.130.125.76",
+      "server_port": 8443,
+      "uuid": "b37be529-83c9-4851-a3cf-73d7d05bf308",
+      "network": "ws",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "45.145.56.78",
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "drrfddgbv.turbooserver.net.tr"
       },
       "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "drrfddgbv.turbooserver.net.tr"
+        }
       }
     },
     {
@@ -117,6 +108,28 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 SC | VLESS | @beshkan #1 [fast]",
+      "server": "196.196.148.85",
+      "server_port": 443,
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "5d0319t.nl7.h1clayd.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "l-GzBDuNuhnjxoRlZqKvT7jAt_sbVAxhGFsAttO5kXs",
+          "short_id": "361d0dd59c70516f"
         }
       }
     },

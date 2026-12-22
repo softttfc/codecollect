@@ -54,8 +54,7 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
-        "🇽🇽 XX | VLESS | @kafing_2 #3 [fast]",
+        "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
@@ -63,6 +62,7 @@
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
         "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
+        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #2 [fast]",
@@ -70,7 +70,6 @@
         "🇽🇽 XX | VLESS | @proxie #4 [fast]",
         "🇽🇽 XX | VLESS | @proxie #5 [fast]",
         "🇽🇽 XX | VLESS | @proxie #6 [fast]",
-        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]",
         "direct"
@@ -85,8 +84,7 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
-        "🇽🇽 XX | VLESS | @kafing_2 #3 [fast]",
+        "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
@@ -94,6 +92,7 @@
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
         "🇺🇸 US | VLESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
+        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #1 [fast]",
         "🇽🇽 XX | VLESS | @proxie #2 [fast]",
@@ -101,7 +100,6 @@
         "🇽🇽 XX | VLESS | @proxie #4 [fast]",
         "🇽🇽 XX | VLESS | @proxie #5 [fast]",
         "🇽🇽 XX | VLESS | @proxie #6 [fast]",
-        "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇺🇸 US | VLESS | @qeshmserver #1 [fast]"
       ],
@@ -168,29 +166,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
-      "server": "mych.lostgaming.ir",
-      "server_port": 2626,
-      "uuid": "adb6dbbd-b9bb-4ba9-bf4c-474f58b049db",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "Aparat.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU",
-          "short_id": "d730b1113d638b44"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇽🇽 XX | VLESS | @kafing_2 #3 [fast]",
+      "tag": "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
       "server": "www.speedtest.net",
       "server_port": 443,
       "uuid": "cbc5b8c8-69a3-4c09-bd8a-6b19592877d6",
@@ -329,6 +305,27 @@
       "uuid": "b742d8e7-ed7d-4f7d-bb16-bf49bdb4cb44",
       "network": "xhttp",
       "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
+      "server": "45.130.125.160",
+      "server_port": 443,
+      "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "de.lezzatzone.ir",
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "type": "vless",
@@ -472,27 +469,6 @@
         "utls": {
           "enabled": true,
           "fingerprint": "randomized"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 SC | VLESS | @tanhanet #1 [fast]",
-      "server": "45.130.125.160",
-      "server_port": 443,
-      "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "de.lezzatzone.ir",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
         }
       }
     },

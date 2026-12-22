@@ -53,16 +53,15 @@
         "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #2 [fast]",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
-        "🇮🇷 IR | VLESS | @flyv2ray #1 [fast]",
         "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @netmellianti #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
+        "🇮🇷 IR | SS | @tanhanet #1 [fast]",
         "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
-        "🇮🇷 IR | SS | @tanhanet #1 [medium]",
+        "🇮🇷 IR | VLESS | @Proxymelimon #1 [fast]",
         "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
         "🇮🇷 IR | VMESS | @khoneproxy #1 [fast]",
         "🇮🇷 IR | VLESS | @nn_vpn #1 [fast]",
@@ -79,16 +78,15 @@
         "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #2 [fast]",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
-        "🇮🇷 IR | VLESS | @flyv2ray #1 [fast]",
         "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @netmellianti #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
+        "🇮🇷 IR | SS | @tanhanet #1 [fast]",
         "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
-        "🇮🇷 IR | SS | @tanhanet #1 [medium]",
+        "🇮🇷 IR | VLESS | @Proxymelimon #1 [fast]",
         "🇮🇷 IR | VLESS | @prooxyk #1 [fast]",
         "🇮🇷 IR | VMESS | @khoneproxy #1 [fast]",
         "🇮🇷 IR | VLESS | @nn_vpn #1 [fast]",
@@ -144,28 +142,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [fast]",
-      "server": "mych.lostgaming.ir",
-      "server_port": 2626,
-      "uuid": "adb6dbbd-b9bb-4ba9-bf4c-474f58b049db",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "Aparat.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3ie1FxvUVye5Vxv5dPjiGSbkVELMvUVJ_NrPdSB2SAU",
-          "short_id": "d730b1113d638b44"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
       "server": "sos.zompen.ir",
       "server_port": 2087,
@@ -192,28 +168,6 @@
       "tls": {
         "enabled": true,
         "server_name": "sos.zompen.ir"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @flyv2ray #1 [fast]",
-      "server": "176.117.107.240",
-      "server_port": 55749,
-      "uuid": "b0be9e0e-6222-4fc1-9f45-bd8ab7b5d8ce",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jGTw2A3OVtL8vxvB5knXRvB7WYyedft4K9I2wRNlHXs",
-          "short_id": "f3c0030178c382ac"
-        }
       }
     },
     {
@@ -255,6 +209,18 @@
         "headers": {
           "Host": "library.phill-up.ir"
         }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇷 IR | SS | @tanhanet #1 [fast]",
+      "server": "109.122.251.86",
+      "server_port": 20700,
+      "method": "chacha20-ietf-poly1305",
+      "password": "pLGCPnj2WgzxX1IedW8yd7trwRlXqjLa",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
       }
     },
     {
@@ -307,15 +273,27 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇷 IR | SS | @tanhanet #1 [medium]",
-      "server": "109.122.251.86",
-      "server_port": 20700,
-      "method": "chacha20-ietf-poly1305",
-      "password": "pLGCPnj2WgzxX1IedW8yd7trwRlXqjLa",
-      "network": "tcp",
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @Proxymelimon #1 [fast]",
+      "server": "lkxljwpbkn.sodogodping.ir",
+      "server_port": 5520,
+      "uuid": "abc30913-5121-4476-8d78-6fd22db49593",
+      "network": "ws",
+      "packet_encoding": "xudp",
       "tls": {
-        "enabled": true
+        "enabled": true,
+        "server_name": "tunde1.sanprime.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tunde1.sanprime.ir"
+        }
       }
     },
     {

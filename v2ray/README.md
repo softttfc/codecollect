@@ -15,9 +15,7 @@
 
 ## 便宜机场推荐（速度快价格便宜）
 
-**【飞鸟云机场】优惠码：150m0Une** [点击注册](https://fn3.170809.xyz/#/register?code=150m0Une)
-
-**【😚乌龟加速😚新上线的中转机场】优惠码：VV888** [点击注册](http://wgjsq.net/#/login?code=VYpJWjFb)
+**【飞鸟云机场/1元月】** *无需优惠码* [点击注册](https://fn3.170809.xyz/#/register?code=150m0Une)
 
 **【各种帐号购买】** [点击注册](https://wandoukj.eu.org/)
 
@@ -27,9 +25,30 @@
 
 PS:如果不能正常更新，请在外网状态下更新-(安卓版Clash请使用Clash Meta)
 
-🚀通用订阅：https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt
+🟢免费订阅收集于网络，长期更新，新手请看教程
 
-🚀Clash Meta订阅：https://ghfast.top/https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/c.yaml
+———★V2ray订阅✶———
+- https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt
+- https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub
+- https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
+- https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d
+- https://raw.githubusercontent.com/snakem982/proxypool/main/source/v2ray-2.txt
+- https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub
+- https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+- https://clashgithub.com/wp-content/uploads/rss/20261216.txt (需更改日期)
+- https://static.v2rayshare.net/2026/12/20261216.txt (需更改日期)
+- https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261216.txt (需更改日期)
+
+———★Clash Meta订阅✶———
+- https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.meta.yml
+- https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml
+- https://yivd7j.absslk.xyz/4ea5939385ac29124f1e0634f8f03c2d
+- https://raw.githubusercontent.com/snakem982/proxypool/main/source/clash-meta-2.yaml
+- https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash
+- https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+- https://clashgithub.com/wp-content/uploads/rss/20261216.yml (需更改日期)
+- https://static.v2rayshare.net/2026/12/20261216.yaml (需更改日期)
+- https://nodesub.wanzhuanmi.com/2026/12/wzjd-20261216.txt (需更改日期)
 
 **【免费白嫖-安易VPN】不限流量，赠送365天** [官网地址](https://www.anyi555.com/?mid=1033)
 
@@ -58,33 +77,19 @@ trojan://Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q@mfyousheng.nl.eu.org:443?security=tls&
 通过任何途径获取的海外共享 iOS ID 账号，请仅在 App Store 中登录使用。禁止在 iOS 系统设置和iCloud中登录此类账号！若因操作不当导致设备被锁，我们概不负责。登陆时禁止绑定自己的手机号。安装好所需软件后请退出共享账户。
 
 + https://idshare001.me/chong.html
-  
 + https://ccbaohe.com/appleID/
-
 + https://id.jincaii.com
-
 + https://idfree.top/
-
 + https://idshare001.me/goso.html
-
 + https://free.iosapp.icu
-
 + https://appleid.22ne.com/
-
 + https://ios.wwkejishe.top/ 
-
 + https://stymei.github.io/
-
 + https://id88888888.com/
-
 + https://www.lanhaiblog.com/post/3.html 
-
 + https://applc.cc/h/888 
-
 + https://vpnnew.net/article/freeAppleID/
-
 + https://www.ermao.net/blog/freeappleid 
-
 + https://free.338558.xyz/ 
 
 ====================================================
@@ -95,15 +100,11 @@ trojan://Puj01Rc8UcA9IzcFcYOs8KMOhCz6aX2Q@mfyousheng.nl.eu.org:443?security=tls&
 
 使用方法：复制到电报，点发送，再点开
 
-+ tg://proxy?server=151.242.182.218&port=41520&secret=dd094b8c446b8366507735d6416a528fbf
-
-+ tg://proxy?server=151.242.182.218&port=17170&secret=dd917cf7e559d4106b558033920db4c019
- 
-+ tg://proxy?server=151.242.182.218&port=40018&secret=dd5252926cc667b40ad2272ddd706c7b34
-
-+ tg://proxy?server=151.242.182.218&port=24272&secret=dd34fe2b5a4dfdfd9f2e5cca9bd9b9e21f
-
-+ tg://proxy?server=151.242.182.218&port=44599&secret=dd26a4980bc85d3145534341c3c76c3570 
++ tg://proxy?server=34.87.5.76&port=12345&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
++ tg://proxy?server=34.87.5.76&port=12346&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
++ tg://proxy?server=34.87.5.76&port=12347&secret=ee2b7d343c0e8e05b4f742b1aa5d8318047777772e6d6963726f736f66742e636f6d
++ tg://proxy?server=82.27.116.188&port=20007&secret=ee4378e4366ab0f75e67eac75905edef587777772e6d6963726f736f66742e636f6d
++ tg://proxy?server=82.27.116.189&port=20008&secret=eef46454375b529b922dbf13fea69aec0b7777772e6d6963726f736f66742e636f6d
 
 ====================================================
 
