@@ -54,10 +54,10 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
-        "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
-        "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
+        "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
+        "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
         "direct"
@@ -72,10 +72,10 @@
         "جاویدشاه",
         "KingRezaPahlavi",
         "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
-        "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
-        "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
+        "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
+        "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]"
       ],
@@ -126,6 +126,28 @@
     {
       "type": "vless",
       "tag": "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
+      "server": "voldemort.wingerdt.org",
+      "server_port": 15627,
+      "uuid": "304dabc0-8aa8-40f1-b484-f2763449cc28",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "radar.arvancloud.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "59Fl4mMEYwB2pOcBZzX4Bdd0OA4xG8BXjd73RtER_QQ",
+          "short_id": "16fbfc284dcf4954"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
       "server": "sos.zompen.ir",
       "server_port": 2087,
       "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
@@ -138,6 +160,19 @@
           "enabled": true,
           "fingerprint": "chrome"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
+      "server": "sos.zompen.ir",
+      "server_port": 2087,
+      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "sos.zompen.ir"
       }
     },
     {
@@ -179,36 +214,6 @@
           "enabled": true,
           "fingerprint": "chrome"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [fast]",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "sos.zompen.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #2 [fast]",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "sos.zompen.ir"
       }
     },
     {

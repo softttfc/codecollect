@@ -7,16 +7,37 @@ proxies:
   sni: vk.com
   tls: false
   type: hysteria2
-- auth: a1af96a453698e684a4837a5112cb1b2
-  name: '🇺🇸 美国 | USA #2'
-  password: a1af96a453698e684a4837a5112cb1b2
+- name: 🇺🇸249344 | ⚡️Telegram = t.me/S...
+  password: 4afd4e1b1b0edd429b10d800a1cf64a7
+  port: 8443
+  server: 47.89.232.46
+  sni: hysteria2.local,us
+  tls: false
+  type: hysteria2
+- name: 🇺🇸249181 | ⚡️Telegram = t.me/S...
+  obfs: salamander
+  obfs-password: 4c4140ccb4e89dafc64f531869838f1c
+  password: vpndanger
   port: 443
-  server: 129.153.220.80
+  server: 45.38.19.76
   skip-cert-verify: true
+  sni: dl.google.com
   tls: false
   type: hysteria2
 - cipher: aes-256-gcm
   name: 🇺🇸[www.v2nodes.com] ss-US-1626...
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.99.82.25
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #1'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.36
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇺🇸[www.v2nodes.com] ss-US-1626... #2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 76.9.109.81
@@ -25,23 +46,37 @@ proxies:
   cipher: auto
   name: 🇺🇸 美国4|@ripaojiedian
   port: 1270
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 美国5|@ripaojiedian
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.122.186.45
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 美国4|@ripaojiedian
   network: tcp
   port: 1270
-  server: 82.110.49.17
+  server: 176.116.35.17
   servername: xmfhlpy.com
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 🇺🇸US_1|2.0MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.27
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: 🇺🇸US_2|2.1MB/s
@@ -78,6 +113,12 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
+- cipher: aes-256-gcm
+  name: 🇺🇸US_5|3.6MB/s
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.18
+  type: ss
 - alterId: 0
   cipher: auto
   name: 🇺🇸US_6|1.2MB/s
@@ -187,13 +228,15 @@ proxies:
 - alpn:
   - h3
   auth-str: dongtaiwang.com
-  down: '20'
-  name: 🇺🇸US_17|1.4MB/s
+  auth_str: dongtaiwang.com
+  down: 20
+  name: 🇺🇸 美国 | USA 7
   port: 20022
   server: 137.175.82.42
   skip-cert-verify: true
+  sni: bing.com
   type: hysteria
-  up: '20'
+  up: 20
   x-toolall-mihomo: true
 - alpn:
   - http/1.1
@@ -319,58 +362,60 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   xudp: true
-- alterId: 0
-  cipher: auto
-  name: 🇺🇸 美国 | USA 4
-  port: 1270
-  server: 45.43.192.17
-  servername: xmfhlpy.com
+- name: 🇺🇸 美国 | USA 2
+  password: ba8ae6ca-a28d-422d-8887-251c132f6f6d
+  port: 10022
+  server: noded13.gykisjdcth.top
   skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  sni: noded13.gykisjdcth.top
+  type: anytls
+  udp: true
+- alpn:
+  - h3
+  auth-str: dongtaiwang.com
+  auth_str: dongtaiwang.com
+  down: 55
+  name: 🇺🇸 美国 | USA 4
+  port: 20022
+  server: 137.175.82.41
+  skip-cert-verify: true
+  sni: bing.com
+  type: hysteria
+  up: 11
 - alterId: 0
   cipher: auto
   name: 🇺🇸 美国 | USA 5
-  port: 1270
-  server: 158.173.6.208
+  port: 11371
+  server: 76.9.109.42
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
+  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国 | USA 7
-  port: 11371
-  server: 176.116.34.6
+  name: 🇺🇸 美国 | USA 6
+  port: 1270
+  server: 76.9.109.35
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - http/1.1
-  client-fingerprint: android
-  name: '🇺🇸 美国 | USA #8'
-  network: xhttp
-  port: 443
-  server: bb.1111-08.ccwu.cc
-  servername: bb.1111-08.ccwu.cc
-  tls: true
-  type: vless
+- cipher: aes-256-gcm
+  name: '🇺🇸 美国 | USA #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.36
+  type: ss
   udp: true
-  uuid: ec613575-5972-41c9-a50f-9577bcd96ce3
-  xhttp-opts:
-    host: bb.1111-08.ccwu.cc
-    mode: auto
-    path: /NgInAz8EvgxBHueA9ne8tqLzLX
 - alterId: 0
   cipher: auto
   name: 🇺🇸 美国 | USA 9
   port: 1270
-  server: 40.27.216.44
+  server: 76.9.109.80
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -379,11 +424,10 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: 🇺🇸 美国 | USA 10
+  name: '🇺🇸 美国 | USA #3'
+  network: tcp
   port: 11371
-  server: 45.43.206.159
-  servername: xmfhlpy.com
-  skip-cert-verify: true
+  server: 76.9.109.42
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -392,43 +436,16 @@ proxies:
   name: '🇺🇸 美国 | USA #4'
   network: tcp
   port: 1270
-  server: 45.43.192.17
+  server: 76.9.109.35
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '🇺🇸 美国 | USA #5'
+  name: '🇺🇸 美国 | USA #6'
   network: tcp
   port: 1270
-  server: 158.173.6.208
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #7'
-  network: tcp
-  port: 11371
-  server: 176.116.34.6
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #9'
-  network: tcp
-  port: 1270
-  server: 40.27.216.44
-  tls: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '🇺🇸 美国 | USA #10'
-  network: tcp
-  port: 11371
-  server: 45.43.206.159
+  server: 76.9.109.80
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735

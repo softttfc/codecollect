@@ -53,7 +53,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
+        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
         "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]",
         "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
         "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
@@ -61,7 +61,6 @@
         "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #2 [fast]",
-        "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
@@ -71,6 +70,7 @@
         "🇳🇱 NL | VLESS | @Proxymelimon #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #2 [fast]",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]",
         "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
@@ -107,7 +107,7 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
+        "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
         "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]",
         "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
         "🇽🇽 XX | VLESS | @kafing_2 #1 [fast]",
@@ -115,7 +115,6 @@
         "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #2 [fast]",
-        "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #2 [fast]",
@@ -125,6 +124,7 @@
         "🇳🇱 NL | VLESS | @Proxymelimon #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #1 [fast]",
         "🇽🇽 XX | VLESS | @artemis_vpn_free #2 [fast]",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]",
         "🇺🇸 US | VLESS | @NamiraConfigs #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
@@ -197,18 +197,18 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @outline_ir #1 [fast]",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
-      "network": "xhttp",
+      "tag": "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+      "server": "static.237.152.62.46.clients.your-server.de",
+      "server_port": 8009,
+      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "sos.zompen.ir",
+        "server_name": "hy.cksurge.ir",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       }
     },
@@ -322,22 +322,6 @@
       "uuid": "8a20ecfe-6a72-4e88-aa2c-65a9e43a8512",
       "network": "httpupgrade",
       "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
-      "server": "abr.superip.ir",
-      "server_port": 2052,
-      "uuid": "061da3a1-0b8a-4abe-a739-8b33ae5519c4",
-      "network": "ws",
-      "packet_encoding": "xudp",
-      "transport": {
-        "type": "ws",
-        "path": "/API/superip",
-        "headers": {
-          "Host": "library.phill-up.ir"
-        }
-      }
     },
     {
       "type": "vless",
@@ -498,6 +482,19 @@
       "uuid": "7b5ee755-9856-49aa-ab17-b3905bfecdfc",
       "network": "httpupgrade",
       "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 8443,
+      "uuid": "1f34b473-d499-486b-ab48-a8eb31c9b03f",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.googleapis.com/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI"
+      }
     },
     {
       "type": "vless",

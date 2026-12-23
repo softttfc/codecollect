@@ -6,9 +6,9 @@ proxies:
   - {"name": "همکاری_ملی", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "جاویدشاه", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
   - {"name": "KingRezaPahlavi", "server": "127.0.0.1", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-0000-0000-000000000000", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "127.0.0.1"}}}
-  - {"name": "🇩🇪 DE | VLESS | @outline_ir #2 [fast]", "server": "79.127.141.110", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "random", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
-  - {"name": "🇺🇸 US | VLESS | @orange_vpns #1 [fast]", "server": "167.82.66.30", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "0315ec31-b79d-4142-8e9b-d31471152e56", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "ios", "servername": "cdn.akamai.steamstatic.com"}
-  - {"name": "🇦🇪 AE | VLESS | @orange_vpns #1 [fast]", "server": "140.225.209.136", "port": 24443, "type": "vless", "skip-cert-verify": true, "uuid": "0d9f2665-9672-40a0-9bf8-3c7e551ffe6b", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "cdn.onecloudstream.com", "reality-opts": {"public-key": "mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU", "short-id": "630ef6ed156efe69"}}
+  - {"name": "🇩🇪 DE | VLESS | @outline_ir #1 [fast]", "server": "79.127.141.110", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "random", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
+  - {"name": "🇳🇱 NL | VLESS | @outline_ir #1 [fast]", "server": "130.12.242.106", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "bc058e69-0444-4c7b-98da-bd67f0b143da", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "deepl.com", "reality-opts": {"public-key": "vnjp7zIK2H3CGdjSis_79KXqS6IG-opmpbETPUD-EC8", "short-id": "15affa0af66dfc79"}}
+  - {"name": "🇽🇽 XX | VLESS | @outline_ir #1 [fast]", "server": "104.19.229.21", "port": 2095, "type": "vless", "skip-cert-verify": true, "uuid": "ed809ef1-338d-4355-b9e8-2de0e522202f", "network": "httpupgrade", "tls": false, "udp": true, "client-fingerprint": "chrome", "servername": "render.com"}
   - {"name": "🇪🇸 ES | VLESS | @orange_vpns #1 [fast]", "server": "80.174.120.16", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
   - {"name": "🇮🇱 IL | VLESS | @orange_vpns #1 [fast]", "server": "185.95.231.156", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "1f8cf47a-b66a-4916-979f-26edfcf44eea", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "www.apple.com", "reality-opts": {"public-key": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To", "short-id": "a3a578ab"}}
   - {"name": "🇮🇷 IR | VLESS | @config_proxy #1 [fast]", "server": "185.143.233.235", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "22109ab6-bfdd-4062-ae1c-054c74353e39", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
@@ -28,13 +28,12 @@ proxies:
   - {"name": "🇽🇽 XX | VLESS | @mester_v2ray #3 [fast]", "server": "172.66.47.130", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "e8b87dd9-cc8f-407c-a1f3-a564009fe6ee", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "dc1bf227.vf-8co.pages.dev", "ws-opts": {"path": "", "headers": {"Host": "dc1bf227.vf-8co.pages.dev"}}}
   - {"name": "🇽🇽 XX | VLESS | @mester_v2ray #4 [fast]", "server": "104.27.207.92", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "f06ac303-e626-451d-bcfc-ee825ee69398", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "randomized", "servername": "AzAdnET-SemeJ.pAGES.dev", "ws-opts": {"path": "", "headers": {"Host": "azADNet-seMEJ.pageS.DeV"}}}
   - {"name": "🇽🇽 XX | VLESS | @mester_v2ray #5 [fast]", "server": "188.114.99.91", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4f9219f6-ba56-4e5a-a676-0978d8b613e4", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "Noshteri.hooplnqpb.ir", "ws-opts": {"path": "", "headers": {"Host": "Noshteri.hooplnqpb.ir"}}}
+  - {"name": "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]", "server": "92.118.206.218", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "c53ea5e9-ed8b-4990-805d-7f1d6451426c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "dur.sky-vault.top", "reality-opts": {"public-key": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI", "short-id": "3cbc3d737fb9c4af"}}
   - {"name": "🇽🇽 XX | VLESS | @kafing_2 #2 [fast]", "server": "188.114.99.160", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "0525f54a-568b-4f0b-89e5-c2666e800d83", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "matoride.adaspoloandco.com", "ws-opts": {"path": "", "headers": {"Host": "matoride.adaspoloandco.com"}}}
   - {"name": "🇽🇽 XX | VLESS | @kafing_2 #3 [fast]", "server": "172.67.175.86", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "0d0b3fe7-cd79-4ff4-a760-aa6e5357ab41", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "ndkwiut2718.ir", "ws-opts": {"path": "", "headers": {"Host": "hs-495e987f.ndkwiut2718.ir"}}}
   - {"name": "🇺🇸 US | VLESS | @kafing_2 #1 [fast]", "server": "8.35.211.138", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "ae0dd58e-e222-40bf-84ae-365a97532737", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "pagescm.freen20.cc.cd", "ws-opts": {"path": "", "headers": {"Host": "8.35.211.138"}}}
   - {"name": "🇸🇨 SC | VLESS | @kafing_2 #1 [fast]", "server": "45.130.125.76", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "b37be529-83c9-4851-a3cf-73d7d05bf308", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "drrfddgbv.turbooserver.net.tr", "ws-opts": {"path": "", "headers": {"Host": "drrfddgbv.turbooserver.net.tr"}}}
-  - {"name": "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]", "server": "92.118.206.218", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "c53ea5e9-ed8b-4990-805d-7f1d6451426c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "dur.sky-vault.top", "reality-opts": {"public-key": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI", "short-id": "3cbc3d737fb9c4af"}}
-  - {"name": "🇱🇺 LU | VLESS | @outlinereleasedkey #1 [fast]", "server": "158.173.198.7", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "random", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
-  - {"name": "🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]", "server": "62.93.166.168", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
+  - {"name": "🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]", "server": "79.182.72.87", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "cd4d6821-8096-4f63-b853-9e587d72dadc", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "0dbe20t.pl9.pellwick.top", "reality-opts": {"public-key": "NZUxn8OHbUou4yBh1fE0XN1F2n6qjxYRh0P1AvUtDhM", "short-id": "a0b179dd8354b7b2"}}
   - {"name": "🇷🇺 RU | VLESS | @flyv2ray #1 [fast]", "server": "94.141.162.76", "port": 4443, "type": "vless", "skip-cert-verify": true, "uuid": "8182a5f5-f32c-47de-ac38-010e8681d7cb", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "api-maps.yandex.ru", "reality-opts": {"public-key": "uoFkJ8hQdQaFr2H2xyDhVwnQQrm5kEwcliY8J_IPiEE", "short-id": "3f645109a2aeec5c"}}
   - {"name": "🇳🇱 NL | VLESS | @flyv2ray #1 [fast]", "server": "185.62.58.37", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "2749132b-3eaf-4c64-8795-44596ce73782", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "cdn.bobrui.ca", "reality-opts": {"public-key": "XwaezAKw_APVi8TnZZK5awWzIQolSuXU_lChaXdY1yQ", "short-id": "fa4d4384c8965775"}}
   - {"name": "🇨🇭 CH | VLESS | @free1_vpn #1 [fast]", "server": "178.83.209.79", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "random", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
@@ -46,6 +45,7 @@ proxies:
   - {"name": "🇺🇸 US | VLESS | @netmellianti #1 [fast]", "server": "23.235.33.98", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "b742d8e7-ed7d-4f7d-bb16-bf49bdb4cb44", "network": "xhttp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇮🇷 IR | VLESS | @netmellianti #1 [fast]", "server": "185.143.234.238", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "0aa8a7cd-eb08-4fa6-a277-c9d95282d4e6", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "uu.caroptions.ir"}}}
   - {"name": "🇺🇸 US | VLESS | @netmellianti #2 [fast]", "server": "5.78.28.48", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "2be98d5e-6eed-445d-aef4-9c776fdd03af", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "5.78.159.97", "reality-opts": {"public-key": "u42o3SnK9nE0nEUNd1JREM03dsT7N_c-m2rECXFCCHg", "short-id": "ed87fb8386bbbbe5"}}
+  - {"name": "🇩🇪 DE | VLESS | @mpproxy #1 [fast]", "server": "37.114.50.157", "port": 4002, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-4000-8000-000000000000", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "sub.mot.ip-ddns.com", "ws-opts": {"path": "", "headers": {"Host": "sub.mot.ip-ddns.com"}}}
   - {"name": "🇫🇷 FR | VLESS | @mpproxy #1 [fast]", "server": "84.247.129.205", "port": 4433, "type": "vless", "skip-cert-verify": true, "uuid": "00000000-0000-4000-8000-000000000000", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "sub.mot.ip-ddns.com", "ws-opts": {"path": "", "headers": {"Host": "sub.mot.ip-ddns.com"}}}
   - {"name": "🇸🇨 SC | VLESS | @tanhanet #1 [fast]", "server": "45.130.125.160", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "406d8436-0eb9-4eb2-84fb-960e076ffba6", "network": "xhttp", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "de.lezzatzone.ir"}
   - {"name": "🇽🇽 XX | VLESS | @tanhanet #1 [fast]", "server": "104.27.66.214", "port": 8443, "type": "vless", "skip-cert-verify": true, "uuid": "be5851ff-9af5-45ea-b874-a0a035714114", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "ratatouille.adaspoloandco.com", "ws-opts": {"path": "", "headers": {"Host": "ratatouille.adaspoloandco.com"}}}
@@ -67,13 +67,20 @@ proxies:
   - {"name": "🇽🇽 XX | VLESS | @free4allvpn #2 [fast]", "server": "104.21.86.253", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "e4824193-4f54-453b-d037-88368e85ef0e", "network": "grpc", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "pqh27v1.carwashipdir.shop", "grpc-opts": {"grpc-service-name": ""}}
   - {"name": "🇺🇸 US | VLESS | @free4allvpn #1 [fast]", "server": "151.101.25.242", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "02d87d00-c769-48d8-91cb-bd05e2f62790", "network": "xhttp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇩🇪 DE | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "169.40.37.218", "port": 25330, "type": "vless", "skip-cert-verify": true, "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "35752dr.es1.hopnode.icu", "reality-opts": {"public-key": "-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8", "short-id": "d5ecb7f638c7d229"}}
+  - {"name": "🇺🇸 US | VLESS | @mtproxy22_v2ray #1 [fast]", "server": "194.77.69.247", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "d3ef4b75-1bd6-4e0f-9c85-f30acd846006", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "firefox", "flow": "xtls-rprx-vision", "servername": "de11.hagrid-connected.com"}
   - {"name": "🇸🇪 SE | VLESS | @Proxymelimon #1 [fast]", "server": "62.93.166.155", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "16.61.196.64", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]", "server": "13.42.170.196", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇫🇷 FR | VLESS | @privatevpns #1 [fast]", "server": "13.37.55.19", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
-  - {"name": "🇫🇷 FR | VLESS | @privatevpns #2 [fast]", "server": "13.37.219.168", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]", "server": "13.134.85.193", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]", "server": "18.171.30.134", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇷 FR | VLESS | @privatevpns #1 [fast]", "server": "35.181.219.149", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇫🇷 FR | VLESS | @privatevpns #2 [fast]", "server": "13.39.131.225", "port": 22222, "type": "vless", "skip-cert-verify": true, "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇺🇸 US | VLESS | @msv2raynp #1 [fast]", "server": "151.101.64.155", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "9c488e6e-932c-44cb-b488-0b27f591b034", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇺🇸 US | VLESS | @msv2raynp #2 [fast]", "server": "147.185.161.229", "port": 80, "type": "vless", "skip-cert-verify": true, "uuid": "89b3cbba-e6ac-485a-9481-976a0415eab9", "network": "tcp", "tls": false, "udp": true, "client-fingerprint": "chrome"}
+  - {"name": "🇩🇪 DE | VLESS | @red2ray #1 [fast]", "server": "191.217.215.228", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "st3b6e5.rumedia-cdn.com", "ws-opts": {"path": "", "headers": {"Host": "st3b6e5.rumedia-cdn.com"}}}
+  - {"name": "🇳🇱 NL | VLESS | @red2ray #1 [fast]", "server": "185.130.107.43", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "3dbd2e43-dd29-40ba-aead-3ed188c8406c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "developers.cloudflare.com", "reality-opts": {"public-key": "PDJpX4cEwDlPqw4IEyKT-bVs9AUniAI-HJMh-rmfKEw", "short-id": "58cac806d4753cb3"}}
+  - {"name": "🇳🇱 NL | VLESS | @red2ray #2 [fast]", "server": "216.57.105.110", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "nl2.nfnpx.online", "reality-opts": {"public-key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I", "short-id": "76fcb5564b425e62"}}
+  - {"name": "🇳🇴 NO | VLESS | @red2ray #1 [fast]", "server": "91.217.206.61", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "no2.starmy.store", "reality-opts": {"public-key": "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM", "short-id": "e956f10dc81ca4e0"}}
+  - {"name": "🇺🇸 US | VLESS | @red2ray #1 [fast]", "server": "144.31.242.217", "port": 3443, "type": "vless", "skip-cert-verify": true, "uuid": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "dan.appict.vip", "reality-opts": {"public-key": "4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg", "short-id": "419f18419de495ed"}}
+  - {"name": "🇵🇱 PL | VLESS | @red2ray #1 [fast]", "server": "144.31.4.91", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "pl2.nfnpx.online", "reality-opts": {"public-key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4", "short-id": "c47eebaddf019503"}}
   - {"name": "🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]", "server": "80.174.120.16", "port": 52014, "type": "vless", "skip-cert-verify": true, "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "cloudflare.com", "reality-opts": {"public-key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s", "short-id": "d4b7e8c1a9f2b3e5"}}
   - {"name": "🇨🇦 CA | VLESS | @jokerv2ray #1 [fast]", "server": "23.227.60.12", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "dd777f39-2996-4269-b88f-0b64436d0274", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "joinchannel.jokerv2ray.store", "ws-opts": {"path": "", "headers": {"Host": "capitalnet.jokerv2ray.store"}}}
   - {"name": "🇨🇦 CA | VLESS | @jokerv2ray #2 [fast]", "server": "23.227.60.12", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "dd777f39-2996-4269-b88f-0b64436d0274", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "firefox", "servername": "joinchannel.sameasyou.sbs", "ws-opts": {"path": "", "headers": {"Host": "capitalnet.sameasyou.sbs"}}}
@@ -94,12 +101,6 @@ proxies:
   - {"name": "🇽🇽 XX | VLESS | @iran_access #4 [fast]", "server": "104.18.59.70", "port": 2053, "type": "vless", "skip-cert-verify": true, "uuid": "89b3cbba-e6ac-485a-9481-976a0415eab9", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "randomized", "servername": "MaHdisErVEr-asl.pAGEs.DEv", "ws-opts": {"path": "", "headers": {"Host": "mAHdIserveR-asL.paGES.dEv"}}}
   - {"name": "🇽🇽 XX | VLESS | @iran_access #5 [fast]", "server": "104.18.1.125", "port": 2086, "type": "vless", "skip-cert-verify": true, "uuid": "838f5273-5d2d-4630-a0f5-9cc8e4aef4d6", "network": "httpupgrade", "tls": false, "udp": true, "client-fingerprint": "chrome"}
   - {"name": "🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]", "server": "104.16.7.70", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "6202b230-417c-4d8e-b624-0f71afa9c75d", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "sni.jpmj.dev", "ws-opts": {"path": "", "headers": {"Host": "sni.jpmj.dev"}}}
-  - {"name": "🇩🇪 DE | VLESS | @red2ray #1 [fast]", "server": "191.217.215.228", "port": 2096, "type": "vless", "skip-cert-verify": true, "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54", "network": "ws", "tls": true, "udp": true, "client-fingerprint": "chrome", "servername": "st3b6e5.rumedia-cdn.com", "ws-opts": {"path": "", "headers": {"Host": "st3b6e5.rumedia-cdn.com"}}}
-  - {"name": "🇳🇱 NL | VLESS | @red2ray #1 [fast]", "server": "185.130.107.43", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "3dbd2e43-dd29-40ba-aead-3ed188c8406c", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "developers.cloudflare.com", "reality-opts": {"public-key": "PDJpX4cEwDlPqw4IEyKT-bVs9AUniAI-HJMh-rmfKEw", "short-id": "58cac806d4753cb3"}}
-  - {"name": "🇳🇱 NL | VLESS | @red2ray #2 [fast]", "server": "216.57.105.110", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "nl2.nfnpx.online", "reality-opts": {"public-key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I", "short-id": "76fcb5564b425e62"}}
-  - {"name": "🇳🇴 NO | VLESS | @red2ray #1 [fast]", "server": "91.217.206.61", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "no2.starmy.store", "reality-opts": {"public-key": "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM", "short-id": "e956f10dc81ca4e0"}}
-  - {"name": "🇺🇸 US | VLESS | @red2ray #1 [fast]", "server": "144.31.242.217", "port": 3443, "type": "vless", "skip-cert-verify": true, "uuid": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "dan.appict.vip", "reality-opts": {"public-key": "4fD2bZLgwAjMkggeLpddM3wdlCfx3eLJghtthLOr8Vg", "short-id": "419f18419de495ed"}}
-  - {"name": "🇵🇱 PL | VLESS | @red2ray #1 [fast]", "server": "144.31.4.91", "port": 443, "type": "vless", "skip-cert-verify": true, "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11", "network": "tcp", "tls": true, "udp": true, "client-fingerprint": "chrome", "flow": "xtls-rprx-vision", "servername": "pl2.nfnpx.online", "reality-opts": {"public-key": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4", "short-id": "c47eebaddf019503"}}
   - {"name": "🇽🇽 XX | VLESS | @customizev2ray #1 [fast]", "server": "188.114.98.224", "port": 2095, "type": "vless", "skip-cert-verify": true, "uuid": "VPNCUSTOMIZE", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "V2ray-_-_-_-_-_-VPNCUSTOMIZE.keLLekcoLLection.com."}}}
   - {"name": "🇽🇽 XX | VLESS | @customizev2ray #2 [fast]", "server": "188.114.98.224", "port": 2095, "type": "vless", "skip-cert-verify": true, "uuid": "017c320f-e573-46a9-a86d-edd8f4a8cbbf", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "V2ray-_-_-_-_-_-VPNCUSTOMIZE.keLLekcoLLection.com."}}}
   - {"name": "🇽🇽 XX | VLESS | @customizev2ray #3 [fast]", "server": "188.114.98.224", "port": 2095, "type": "vless", "skip-cert-verify": true, "uuid": "-VPNCUSTOMIZE-", "network": "ws", "tls": false, "udp": true, "client-fingerprint": "chrome", "ws-opts": {"path": "", "headers": {"Host": "V2ray-_-_-_-_-_-VPNCUSTOMIZE.keLLekcoLLection.com."}}}
@@ -179,9 +180,9 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
-      - '🇩🇪 DE | VLESS | @outline_ir #2 [fast]'
-      - '🇺🇸 US | VLESS | @orange_vpns #1 [fast]'
-      - '🇦🇪 AE | VLESS | @orange_vpns #1 [fast]'
+      - '🇩🇪 DE | VLESS | @outline_ir #1 [fast]'
+      - '🇳🇱 NL | VLESS | @outline_ir #1 [fast]'
+      - '🇽🇽 XX | VLESS | @outline_ir #1 [fast]'
       - '🇪🇸 ES | VLESS | @orange_vpns #1 [fast]'
       - '🇮🇱 IL | VLESS | @orange_vpns #1 [fast]'
       - '🇮🇷 IR | VLESS | @config_proxy #1 [fast]'
@@ -201,13 +202,12 @@ proxy-groups:
       - '🇽🇽 XX | VLESS | @mester_v2ray #3 [fast]'
       - '🇽🇽 XX | VLESS | @mester_v2ray #4 [fast]'
       - '🇽🇽 XX | VLESS | @mester_v2ray #5 [fast]'
+      - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
       - '🇽🇽 XX | VLESS | @kafing_2 #2 [fast]'
       - '🇽🇽 XX | VLESS | @kafing_2 #3 [fast]'
       - '🇺🇸 US | VLESS | @kafing_2 #1 [fast]'
       - '🇸🇨 SC | VLESS | @kafing_2 #1 [fast]'
-      - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
-      - '🇱🇺 LU | VLESS | @outlinereleasedkey #1 [fast]'
-      - '🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]'
+      - '🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇷🇺 RU | VLESS | @flyv2ray #1 [fast]'
       - '🇳🇱 NL | VLESS | @flyv2ray #1 [fast]'
       - '🇨🇭 CH | VLESS | @free1_vpn #1 [fast]'
@@ -219,6 +219,7 @@ proxy-groups:
       - '🇺🇸 US | VLESS | @netmellianti #1 [fast]'
       - '🇮🇷 IR | VLESS | @netmellianti #1 [fast]'
       - '🇺🇸 US | VLESS | @netmellianti #2 [fast]'
+      - '🇩🇪 DE | VLESS | @mpproxy #1 [fast]'
       - '🇫🇷 FR | VLESS | @mpproxy #1 [fast]'
       - '🇸🇨 SC | VLESS | @tanhanet #1 [fast]'
       - '🇽🇽 XX | VLESS | @tanhanet #1 [fast]'
@@ -240,6 +241,7 @@ proxy-groups:
       - '🇽🇽 XX | VLESS | @free4allvpn #2 [fast]'
       - '🇺🇸 US | VLESS | @free4allvpn #1 [fast]'
       - '🇩🇪 DE | VLESS | @mtproxy22_v2ray #1 [fast]'
+      - '🇺🇸 US | VLESS | @mtproxy22_v2ray #1 [fast]'
       - '🇸🇪 SE | VLESS | @Proxymelimon #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
@@ -247,6 +249,12 @@ proxy-groups:
       - '🇫🇷 FR | VLESS | @privatevpns #2 [fast]'
       - '🇺🇸 US | VLESS | @msv2raynp #1 [fast]'
       - '🇺🇸 US | VLESS | @msv2raynp #2 [fast]'
+      - '🇩🇪 DE | VLESS | @red2ray #1 [fast]'
+      - '🇳🇱 NL | VLESS | @red2ray #1 [fast]'
+      - '🇳🇱 NL | VLESS | @red2ray #2 [fast]'
+      - '🇳🇴 NO | VLESS | @red2ray #1 [fast]'
+      - '🇺🇸 US | VLESS | @red2ray #1 [fast]'
+      - '🇵🇱 PL | VLESS | @red2ray #1 [fast]'
       - '🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]'
       - '🇨🇦 CA | VLESS | @jokerv2ray #1 [fast]'
       - '🇨🇦 CA | VLESS | @jokerv2ray #2 [fast]'
@@ -267,12 +275,6 @@ proxy-groups:
       - '🇽🇽 XX | VLESS | @iran_access #4 [fast]'
       - '🇽🇽 XX | VLESS | @iran_access #5 [fast]'
       - '🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]'
-      - '🇩🇪 DE | VLESS | @red2ray #1 [fast]'
-      - '🇳🇱 NL | VLESS | @red2ray #1 [fast]'
-      - '🇳🇱 NL | VLESS | @red2ray #2 [fast]'
-      - '🇳🇴 NO | VLESS | @red2ray #1 [fast]'
-      - '🇺🇸 US | VLESS | @red2ray #1 [fast]'
-      - '🇵🇱 PL | VLESS | @red2ray #1 [fast]'
       - '🇽🇽 XX | VLESS | @customizev2ray #1 [fast]'
       - '🇽🇽 XX | VLESS | @customizev2ray #2 [fast]'
       - '🇽🇽 XX | VLESS | @customizev2ray #3 [fast]'
@@ -352,9 +354,9 @@ proxy-groups:
       - 'همکاری_ملی'
       - 'جاویدشاه'
       - 'KingRezaPahlavi'
-      - '🇩🇪 DE | VLESS | @outline_ir #2 [fast]'
-      - '🇺🇸 US | VLESS | @orange_vpns #1 [fast]'
-      - '🇦🇪 AE | VLESS | @orange_vpns #1 [fast]'
+      - '🇩🇪 DE | VLESS | @outline_ir #1 [fast]'
+      - '🇳🇱 NL | VLESS | @outline_ir #1 [fast]'
+      - '🇽🇽 XX | VLESS | @outline_ir #1 [fast]'
       - '🇪🇸 ES | VLESS | @orange_vpns #1 [fast]'
       - '🇮🇱 IL | VLESS | @orange_vpns #1 [fast]'
       - '🇮🇷 IR | VLESS | @config_proxy #1 [fast]'
@@ -374,13 +376,12 @@ proxy-groups:
       - '🇽🇽 XX | VLESS | @mester_v2ray #3 [fast]'
       - '🇽🇽 XX | VLESS | @mester_v2ray #4 [fast]'
       - '🇽🇽 XX | VLESS | @mester_v2ray #5 [fast]'
+      - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
       - '🇽🇽 XX | VLESS | @kafing_2 #2 [fast]'
       - '🇽🇽 XX | VLESS | @kafing_2 #3 [fast]'
       - '🇺🇸 US | VLESS | @kafing_2 #1 [fast]'
       - '🇸🇨 SC | VLESS | @kafing_2 #1 [fast]'
-      - '🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]'
-      - '🇱🇺 LU | VLESS | @outlinereleasedkey #1 [fast]'
-      - '🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]'
+      - '🇪🇪 EE | VLESS | @outlinereleasedkey #1 [fast]'
       - '🇷🇺 RU | VLESS | @flyv2ray #1 [fast]'
       - '🇳🇱 NL | VLESS | @flyv2ray #1 [fast]'
       - '🇨🇭 CH | VLESS | @free1_vpn #1 [fast]'
@@ -392,6 +393,7 @@ proxy-groups:
       - '🇺🇸 US | VLESS | @netmellianti #1 [fast]'
       - '🇮🇷 IR | VLESS | @netmellianti #1 [fast]'
       - '🇺🇸 US | VLESS | @netmellianti #2 [fast]'
+      - '🇩🇪 DE | VLESS | @mpproxy #1 [fast]'
       - '🇫🇷 FR | VLESS | @mpproxy #1 [fast]'
       - '🇸🇨 SC | VLESS | @tanhanet #1 [fast]'
       - '🇽🇽 XX | VLESS | @tanhanet #1 [fast]'
@@ -413,6 +415,7 @@ proxy-groups:
       - '🇽🇽 XX | VLESS | @free4allvpn #2 [fast]'
       - '🇺🇸 US | VLESS | @free4allvpn #1 [fast]'
       - '🇩🇪 DE | VLESS | @mtproxy22_v2ray #1 [fast]'
+      - '🇺🇸 US | VLESS | @mtproxy22_v2ray #1 [fast]'
       - '🇸🇪 SE | VLESS | @Proxymelimon #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #1 [fast]'
       - '🇬🇧 GB | VLESS | @privatevpns #2 [fast]'
@@ -420,6 +423,12 @@ proxy-groups:
       - '🇫🇷 FR | VLESS | @privatevpns #2 [fast]'
       - '🇺🇸 US | VLESS | @msv2raynp #1 [fast]'
       - '🇺🇸 US | VLESS | @msv2raynp #2 [fast]'
+      - '🇩🇪 DE | VLESS | @red2ray #1 [fast]'
+      - '🇳🇱 NL | VLESS | @red2ray #1 [fast]'
+      - '🇳🇱 NL | VLESS | @red2ray #2 [fast]'
+      - '🇳🇴 NO | VLESS | @red2ray #1 [fast]'
+      - '🇺🇸 US | VLESS | @red2ray #1 [fast]'
+      - '🇵🇱 PL | VLESS | @red2ray #1 [fast]'
       - '🇪🇸 ES | VLESS | @NamiraConfigs #1 [fast]'
       - '🇨🇦 CA | VLESS | @jokerv2ray #1 [fast]'
       - '🇨🇦 CA | VLESS | @jokerv2ray #2 [fast]'
@@ -440,12 +449,6 @@ proxy-groups:
       - '🇽🇽 XX | VLESS | @iran_access #4 [fast]'
       - '🇽🇽 XX | VLESS | @iran_access #5 [fast]'
       - '🇽🇽 XX | VLESS | @grizzlyvpn #1 [fast]'
-      - '🇩🇪 DE | VLESS | @red2ray #1 [fast]'
-      - '🇳🇱 NL | VLESS | @red2ray #1 [fast]'
-      - '🇳🇱 NL | VLESS | @red2ray #2 [fast]'
-      - '🇳🇴 NO | VLESS | @red2ray #1 [fast]'
-      - '🇺🇸 US | VLESS | @red2ray #1 [fast]'
-      - '🇵🇱 PL | VLESS | @red2ray #1 [fast]'
       - '🇽🇽 XX | VLESS | @customizev2ray #1 [fast]'
       - '🇽🇽 XX | VLESS | @customizev2ray #2 [fast]'
       - '🇽🇽 XX | VLESS | @customizev2ray #3 [fast]'
