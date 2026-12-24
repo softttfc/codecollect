@@ -5,8 +5,14 @@ proxies:
   port: 19999
   server: 151.247.44.9
   type: ss
-- cipher: aes-256-gcm
+- cipher: chacha20-ietf-poly1305
   name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   port: 10612
   server: 47.242.116.137
@@ -18,13 +24,5 @@ proxies:
   server: 177.2.20.83
   skip-cert-verify: true
   sni: www.lamer.com
-  type: trojan
-  udp: true
-- name: '🇭🇰 香港 | HKG #1'
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  port: 55619
-  server: 152.175.12.244
-  skip-cert-verify: true
-  sni: www.biliimg.com
   type: trojan
   udp: true
