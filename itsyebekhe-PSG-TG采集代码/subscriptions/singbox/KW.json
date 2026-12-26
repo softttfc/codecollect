@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgSUU=
+//profile-title: base64:UFNHIHwgS1c=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://telegram.me/yebekhe
@@ -50,8 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 IE | SS | @orange_vpns #1 [fast]",
-        "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
+        "🇰🇼 KW | VLESS | @mehrosaboran #1 [medium]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 IE | SS | @orange_vpns #1 [fast]",
-        "🇮🇪 IE | SS | @bored_vpn #1 [fast]"
+        "🇰🇼 KW | VLESS | @mehrosaboran #1 [medium]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -69,27 +67,25 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇪 IE | SS | @orange_vpns #1 [fast]",
-      "server": "108.129.170.145",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "wZz7goSzOWaLvfTMtXcfkCmsXpRJA60yl6Reo8UzKMo=",
+      "type": "vless",
+      "tag": "🇰🇼 KW | VLESS | @mehrosaboran #1 [medium]",
+      "server": "kwkwkwkw.captain-na.com",
+      "server_port": 29083,
+      "uuid": "4510982e-27aa-42ec-b7b8-22e6b7d345ca",
       "network": "tcp",
+      "packet_encoding": "xudp",
       "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
-      "server": "34.240.116.173",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "rHj7jjvR9W20WRbKwzi2Bv0mk7yk2Dsj07lmCUIGM6M=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
+        "enabled": true,
+        "server_name": "www.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU",
+          "short_id": "e38d74e1"
+        }
       }
     },
     {
