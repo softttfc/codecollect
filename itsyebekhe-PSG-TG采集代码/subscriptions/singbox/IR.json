@@ -50,15 +50,13 @@
       "tag": "select",
       "outbounds": [
         "auto",
+        "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
         "🇮🇷 IR | VLESS | @config_proxy #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #2 [fast]",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #2 [medium]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #3 [medium]",
-        "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
+        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
         "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]",
+        "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
         "🇮🇷 IR | VLESS | @netmellianti #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
         "🇮🇷 IR | SS | @tanhanet #1 [medium]",
@@ -78,15 +76,13 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
+        "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
         "🇮🇷 IR | VLESS | @config_proxy #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #2 [fast]",
-        "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #2 [medium]",
-        "🇮🇷 IR | VLESS | @nofiltering2 #3 [medium]",
-        "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
+        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
         "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]",
+        "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
         "🇮🇷 IR | VLESS | @netmellianti #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
         "🇮🇷 IR | SS | @tanhanet #1 [medium]",
@@ -103,6 +99,24 @@
       "interval": "3m",
       "tolerance": 50,
       "idle_timeout": "30m"
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
+      "server": "trt2.mobileemdad.top",
+      "server_port": 443,
+      "uuid": "9174f6d0-1ff8-48c4-9bf7-e3c9bbc56692",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "trt2.mobileemdad.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
     },
     {
       "type": "vless",
@@ -131,72 +145,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
-      "server": "trt2.mobileemdad.top",
-      "server_port": 443,
-      "uuid": "9174f6d0-1ff8-48c4-9bf7-e3c9bbc56692",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "trt2.mobileemdad.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #1 [medium]",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "sos.zompen.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #2 [medium]",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "sos.zompen.ir"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofiltering2 #3 [medium]",
-      "server": "sos.zompen.ir",
-      "server_port": 2087,
-      "uuid": "3c100886-f0c3-49da-9b0d-626201511d35",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "sos.zompen.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
       "server": "snapp.ir",
       "server_port": 2052,
       "uuid": "7b81a350-89c3-47da-a3a9-5f2b65313d03",
@@ -231,6 +180,28 @@
           "enabled": true,
           "public_key": "jCH8yA-BR2U2J00yJHsZ5M68rBhiBUfCF4Y3Ut-cV3s",
           "short_id": "1208b05f4390f91c"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
+      "server": "dl.tak2.uploadeliasiran03.ir",
+      "server_port": 8443,
+      "uuid": "e0d32158-891e-41b0-9320-42ef9d51092d",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "play.google.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ",
+          "short_id": "39b301abbc615e74"
         }
       }
     },
