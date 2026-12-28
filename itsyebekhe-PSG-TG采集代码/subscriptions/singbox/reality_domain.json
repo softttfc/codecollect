@@ -56,11 +56,10 @@
         "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
         "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]",
+        "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
         "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-        "🇰🇼 KW | VLESS | @mehrosaboran #1 [medium]",
         "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
-        "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]",
-        "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
+        "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
         "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]",
         "direct"
       ],
@@ -76,11 +75,10 @@
         "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
         "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]",
+        "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
         "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-        "🇰🇼 KW | VLESS | @mehrosaboran #1 [medium]",
         "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
-        "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]",
-        "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
+        "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
         "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -196,6 +194,29 @@
     },
     {
       "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
+      "server": "c739cet.pl6.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "c739cet.pl6.hopnode.icu",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
+          "short_id": "4fe1be6dc5eb3a59"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
       "server": "2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org",
       "server_port": 8080,
@@ -213,28 +234,6 @@
           "enabled": true,
           "public_key": "ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA",
           "short_id": "4cc7250e6e133f94"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇼 KW | VLESS | @mehrosaboran #1 [medium]",
-      "server": "kwkwkwkw.captain-na.com",
-      "server_port": 29083,
-      "uuid": "4510982e-27aa-42ec-b7b8-22e6b7d345ca",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "TrnSMg47FIMQKQ7AVaOVePKY6ATRIpcwilqO91Z9kmU",
-          "short_id": "e38d74e1"
         }
       }
     },
@@ -263,29 +262,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]",
-      "server": "apex.nexulio.ir",
-      "server_port": 52366,
-      "uuid": "8f50a6b9-1123-4da9-8b34-fce0cb3af464",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "aparat.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jCH8yA-BR2U2J00yJHsZ5M68rBhiBUfCF4Y3Ut-cV3s",
-          "short_id": "1208b05f4390f91c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
       "server": "dl.tak2.uploadeliasiran03.ir",
       "server_port": 8443,
       "uuid": "e0d32158-891e-41b0-9320-42ef9d51092d",

@@ -53,13 +53,12 @@
         "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
         "🇮🇷 IR | VLESS | @config_proxy #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #2 [fast]",
-        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
+        "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
         "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
-        "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]",
-        "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
+        "🇮🇷 IR | VMESS | @bored_vpn #1 [medium]",
         "🇮🇷 IR | VLESS | @netmellianti #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
-        "🇮🇷 IR | SS | @tanhanet #1 [medium]",
+        "🇮🇷 IR | SS | @ai_duet #1 [medium]",
         "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇮🇷 IR | VLESS | @Proxymelimon #1 [medium]",
@@ -79,13 +78,12 @@
         "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
         "🇮🇷 IR | VLESS | @config_proxy #1 [fast]",
         "🇮🇷 IR | VLESS | @config_proxy #2 [fast]",
-        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
+        "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
         "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
-        "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]",
-        "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
+        "🇮🇷 IR | VMESS | @bored_vpn #1 [medium]",
         "🇮🇷 IR | VLESS | @netmellianti #1 [fast]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
-        "🇮🇷 IR | SS | @tanhanet #1 [medium]",
+        "🇮🇷 IR | SS | @ai_duet #1 [medium]",
         "🇮🇷 IR | VLESS | @miov2ray #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇮🇷 IR | VLESS | @Proxymelimon #1 [medium]",
@@ -145,7 +143,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
+      "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
       "server": "snapp.ir",
       "server_port": 2052,
       "uuid": "7b81a350-89c3-47da-a3a9-5f2b65313d03",
@@ -155,37 +153,6 @@
     {
       "type": "vless",
       "tag": "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
-      "server": "fstg.apziin.ir",
-      "server_port": 8014,
-      "uuid": "1d908702-d0ad-45a2-b18e-b58adaa6ec79",
-      "network": "xhttp",
-      "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #2 [medium]",
-      "server": "apex.nexulio.ir",
-      "server_port": 52366,
-      "uuid": "8f50a6b9-1123-4da9-8b34-fce0cb3af464",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "aparat.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "jCH8yA-BR2U2J00yJHsZ5M68rBhiBUfCF4Y3Ut-cV3s",
-          "short_id": "1208b05f4390f91c"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #3 [medium]",
       "server": "dl.tak2.uploadeliasiran03.ir",
       "server_port": 8443,
       "uuid": "e0d32158-891e-41b0-9320-42ef9d51092d",
@@ -204,6 +171,19 @@
           "short_id": "39b301abbc615e74"
         }
       }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇷 IR | VMESS | @bored_vpn #1 [medium]",
+      "server": "178.239.157.4",
+      "server_port": 19946,
+      "uuid": "c709949e-3e8e-45e8-8f21-b69579c22a63",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": ""
     },
     {
       "type": "vless",
@@ -239,7 +219,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇷 IR | SS | @tanhanet #1 [medium]",
+      "tag": "🇮🇷 IR | SS | @ai_duet #1 [medium]",
       "server": "109.122.251.86",
       "server_port": 20700,
       "method": "chacha20-ietf-poly1305",
