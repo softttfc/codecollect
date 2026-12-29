@@ -50,8 +50,9 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 TR | VLESS | @outline_ir #1 [medium]",
+        "🇹🇷 TR | VLESS | @outline_ir #1 [fast]",
         "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]",
+        "🇹🇷 TR | VLESS | @netmellianti #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +61,9 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 TR | VLESS | @outline_ir #1 [medium]",
-        "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]"
+        "🇹🇷 TR | VLESS | @outline_ir #1 [fast]",
+        "🇹🇷 TR | VLESS | @NamiraConfigs #1 [fast]",
+        "🇹🇷 TR | VLESS | @netmellianti #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -70,7 +72,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @outline_ir #1 [medium]",
+      "tag": "🇹🇷 TR | VLESS | @outline_ir #1 [fast]",
       "server": "168.222.66.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -102,6 +104,29 @@
       "tls": {
         "enabled": true,
         "server_name": "play.googleapis.com/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 TR | VLESS | @netmellianti #1 [fast]",
+      "server": "213.156.152.124",
+      "server_port": 443,
+      "uuid": "7c393e48-7104-4d4c-98b4-c1640d80d509",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "Miro.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "MQwKv7mfS-Rd1h3cDtteSq5r8buY-EskhxLb2OA-LCE",
+          "short_id": "3149ce78f70b78fe"
+        }
       }
     },
     {

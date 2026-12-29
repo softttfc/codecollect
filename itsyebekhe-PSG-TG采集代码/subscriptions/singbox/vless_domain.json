@@ -56,16 +56,16 @@
         "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]",
         "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
         "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
+        "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #6 [fast]",
         "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
+        "🇽🇽 XX | VLESS | @nofiltering2 #1 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
-        "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
+        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @father_vpn #2 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #2 [fast]",
@@ -73,7 +73,6 @@
         "🇽🇽 XX | VLESS | @lockey_vpn #4 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #5 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #6 [fast]",
-        "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
@@ -148,16 +147,16 @@
         "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]",
         "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
         "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
+        "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
         "🇽🇽 XX | VLESS | @mester_v2ray #6 [fast]",
         "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
+        "🇽🇽 XX | VLESS | @nofiltering2 #1 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #1 [fast]",
         "🇽🇽 XX | VLESS | @kurdvpn1 #2 [fast]",
-        "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
+        "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @father_vpn #2 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #1 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #2 [fast]",
@@ -165,7 +164,6 @@
         "🇽🇽 XX | VLESS | @lockey_vpn #4 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #5 [fast]",
         "🇽🇽 XX | VLESS | @lockey_vpn #6 [fast]",
-        "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
         "🇮🇷 IR | VLESS | @mpproxy #1 [fast]",
         "🇽🇽 XX | VLESS | @kilid_stor #1 [fast]",
         "🇽🇽 XX | VLESS | @f_nirevil #1 [fast]",
@@ -334,29 +332,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]",
-      "server": "cdn-usa.peregrine-sub.net",
-      "server_port": 25323,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn-usa.peregrine-sub.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4",
-          "short_id": "9b4f3c3936a17085"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
       "server": "c739cet.pl6.hopnode.icu",
       "server_port": 443,
@@ -380,28 +355,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-      "server": "2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org",
-      "server_port": 8080,
-      "uuid": "f22caf15-29f0-48d6-8e2e-f46bec47f682",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "telewebion.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA",
-          "short_id": "4cc7250e6e133f94"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇮🇷 IR | VLESS | @mehrosaboran #1 [medium]",
       "server": "trt2.mobileemdad.top",
       "server_port": 443,
@@ -412,6 +365,26 @@
       "tls": {
         "enabled": true,
         "server_name": "trt2.mobileemdad.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
+      "server": "ipv44.zedmodeonfu.cyou",
+      "server_port": 443,
+      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "grok.com",
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -467,6 +440,15 @@
     },
     {
       "type": "vless",
+      "tag": "🇽🇽 XX | VLESS | @nofiltering2 #1 [fast]",
+      "server": "hozix.ge.takrah.xyz",
+      "server_port": 22,
+      "uuid": "4bc774b9-d313-4db1-badf-8c11fca077ac",
+      "network": "tcp",
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
       "tag": "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
       "server": "freeiran.lookanet.app",
       "server_port": 443,
@@ -509,7 +491,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [medium]",
+      "tag": "🇮🇷 IR | VLESS | @father_vpn #1 [fast]",
       "server": "snapp.ir",
       "server_port": 2052,
       "uuid": "7b81a350-89c3-47da-a3a9-5f2b65313d03",
@@ -585,28 +567,6 @@
       "uuid": "7be30ab7-2077-4115-f6cb-125226afd3c9",
       "network": "httpupgrade",
       "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
-      "server": "dl.tak2.uploadeliasiran03.ir",
-      "server_port": 8443,
-      "uuid": "e0d32158-891e-41b0-9320-42ef9d51092d",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ",
-          "short_id": "39b301abbc615e74"
-        }
-      }
     },
     {
       "type": "vless",

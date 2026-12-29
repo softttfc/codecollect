@@ -52,15 +52,15 @@
         "auto",
         "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @outline_ir #2 [fast]",
-        "🇺🇸 US | SS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
+        "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VMESS | @nofiltering2 #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
-        "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
-        "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
         "🇺🇸 US | VLESS | @novinology #1 [fast]",
+        "🇺🇸 US | SS | @mtproxy22_v2ray #1 [fast]",
+        "🇺🇸 US | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #2 [fast]",
@@ -68,6 +68,8 @@
         "🇺🇸 US | VLESS | @jokerv2ray #1 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #2 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #3 [fast]",
+        "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
+        "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
         "🇺🇸 US | SS | @netfreedom0 #1 [fast]",
         "🇺🇸 US | SS | @netfreedom0 #2 [fast]",
@@ -108,15 +110,15 @@
       "outbounds": [
         "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @outline_ir #2 [fast]",
-        "🇺🇸 US | SS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
+        "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
         "🇺🇸 US | VLESS | @ehsawn8 #1 [fast]",
         "🇺🇸 US | VMESS | @nofiltering2 #1 [fast]",
         "🇺🇸 US | VMESS | @freev2rays #1 [fast]",
-        "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
-        "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
         "🇺🇸 US | VLESS | @novinology #1 [fast]",
+        "🇺🇸 US | SS | @mtproxy22_v2ray #1 [fast]",
+        "🇺🇸 US | VLESS | @mtproxy22_v2ray #1 [fast]",
         "🇺🇸 US | VLESS | @Proxymelimon #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #1 [fast]",
         "🇺🇸 US | VLESS | @msv2raynp #2 [fast]",
@@ -124,6 +126,8 @@
         "🇺🇸 US | VLESS | @jokerv2ray #1 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #2 [fast]",
         "🇺🇸 US | VLESS | @jokerv2ray #3 [fast]",
+        "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
+        "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
         "🇺🇸 US | VLESS | @free4allvpn #1 [fast]",
         "🇺🇸 US | SS | @netfreedom0 #1 [fast]",
         "🇺🇸 US | SS | @netfreedom0 #2 [fast]",
@@ -196,18 +200,6 @@
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇺🇸 US | SS | @orange_vpns #1 [fast]",
-      "server": "198.98.53.130",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "eDfN7SODQceIOmIAbtJJtK",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
       "server": "185.121.179.122",
@@ -250,6 +242,26 @@
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
+      "server": "ipv44.zedmodeonfu.cyou",
+      "server_port": 443,
+      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "grok.com",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
         }
       }
     },
@@ -319,38 +331,6 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
-      "server": "23.235.33.98",
-      "server_port": 80,
-      "uuid": "b742d8e7-ed7d-4f7d-bb16-bf49bdb4cb44",
-      "network": "xhttp",
-      "packet_encoding": "xudp"
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
-      "server": "5.78.28.48",
-      "server_port": 80,
-      "uuid": "2be98d5e-6eed-445d-aef4-9c776fdd03af",
-      "flow": "xtls-rprx-vision",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "5.78.159.97",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "u42o3SnK9nE0nEUNd1JREM03dsT7N_c-m2rECXFCCHg",
-          "short_id": "ed87fb8386bbbbe5"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇺🇸 US | VLESS | @novinology #1 [fast]",
       "server": "104.31.16.65",
       "server_port": 2095,
@@ -362,6 +342,45 @@
         "path": "/?ed=2048",
         "headers": {
           "Host": "de1.vlessx.xyz"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇸 US | SS | @mtproxy22_v2ray #1 [fast]",
+      "server": "49.51.39.148",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "LCvps-199-168-136-193-bak8443",
+      "network": "tcp",
+      "tls": {
+        "enabled": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @mtproxy22_v2ray #1 [fast]",
+      "server": "141.193.213.21",
+      "server_port": 2096,
+      "uuid": "76fbf097-5e11-4d39-9cb5-838960308c98",
+      "network": "ws",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "specialforces.asia",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560",
+        "headers": {
+          "Host": "specialforces.asia"
         }
       }
     },
@@ -517,6 +536,38 @@
       "transport": {
         "type": "grpc",
         "service_name": "jkrv2ry"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @netmellianti #1 [fast]",
+      "server": "23.235.33.98",
+      "server_port": 80,
+      "uuid": "b742d8e7-ed7d-4f7d-bb16-bf49bdb4cb44",
+      "network": "xhttp",
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @netmellianti #2 [fast]",
+      "server": "5.78.28.48",
+      "server_port": 80,
+      "uuid": "2be98d5e-6eed-445d-aef4-9c776fdd03af",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "5.78.159.97",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "u42o3SnK9nE0nEUNd1JREM03dsT7N_c-m2rECXFCCHg",
+          "short_id": "ed87fb8386bbbbe5"
+        }
       }
     },
     {

@@ -53,10 +53,11 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇫🇷 FR | VMESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VMESS | @nofiltering2 #1 [fast]",
         "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]",
-        "🇮🇷 IR | VMESS | @bored_vpn #1 [medium]",
+        "🇳🇱 NL | VMESS | @outlinereleasedkey #1 [fast]",
+        "🇨🇴 CO | VMESS | @beshkan #1 [fast]",
+        "🇪🇸 ES | VMESS | @beshkan #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #3 [fast]",
@@ -72,10 +73,11 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇫🇷 FR | VMESS | @orange_vpns #1 [fast]",
         "🇺🇸 US | VMESS | @nofiltering2 #1 [fast]",
         "🇬🇧 GB | VMESS | @outlinereleasedkey #1 [fast]",
-        "🇮🇷 IR | VMESS | @bored_vpn #1 [medium]",
+        "🇳🇱 NL | VMESS | @outlinereleasedkey #1 [fast]",
+        "🇨🇴 CO | VMESS | @beshkan #1 [fast]",
+        "🇪🇸 ES | VMESS | @beshkan #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #1 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #2 [fast]",
         "🇩🇪 DE | VMESS | @khoneproxy #3 [fast]",
@@ -127,19 +129,6 @@
     },
     {
       "type": "vmess",
-      "tag": "🇫🇷 FR | VMESS | @orange_vpns #1 [fast]",
-      "server": "57.131.151.126",
-      "server_port": 4443,
-      "uuid": "34542a7b-a4a1-424b-a201-f1a442ebb903",
-      "security": "auto",
-      "alter_id": 0,
-      "global_padding": false,
-      "authenticated_length": true,
-      "network": "tcp",
-      "packet_encoding": ""
-    },
-    {
-      "type": "vmess",
       "tag": "🇺🇸 US | VMESS | @nofiltering2 #1 [fast]",
       "server": "38.91.107.49",
       "server_port": 18000,
@@ -170,16 +159,54 @@
     },
     {
       "type": "vmess",
-      "tag": "🇮🇷 IR | VMESS | @bored_vpn #1 [medium]",
-      "server": "178.239.157.4",
-      "server_port": 19946,
-      "uuid": "c709949e-3e8e-45e8-8f21-b69579c22a63",
+      "tag": "🇳🇱 NL | VMESS | @outlinereleasedkey #1 [fast]",
+      "server": "95.155.131.114",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "alter_id": 0,
       "global_padding": false,
       "authenticated_length": true,
       "network": "tcp",
-      "packet_encoding": ""
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇨🇴 CO | VMESS | @beshkan #1 [fast]",
+      "server": "78.105.114.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇪🇸 ES | VMESS | @beshkan #1 [fast]",
+      "server": "80.174.120.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "alter_id": 0,
+      "global_padding": false,
+      "authenticated_length": true,
+      "network": "tcp",
+      "packet_encoding": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com"
+      }
     },
     {
       "type": "vmess",

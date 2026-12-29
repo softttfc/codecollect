@@ -1,9 +1,8 @@
 proxies:
-- name: '🇰🇷 韩国 | KOR #1'
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  port: 443
-  server: 3.38.185.207
-  skip-cert-verify: true
-  sni: 3.38.185.207
-  type: trojan
+- cipher: chacha20-ietf-poly1305
+  name: 🇰🇷KR_1|1017KB/s
+  password: NGmZZD-VDMrdpAkaML3pxBfL
+  port: 2056
+  server: 177.2.185.199
+  type: ss
   udp: true

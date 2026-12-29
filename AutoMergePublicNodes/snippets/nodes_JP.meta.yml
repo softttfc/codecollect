@@ -123,28 +123,61 @@ proxies:
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #20'
   password: '!!str 123456'
   port: 5555
-  server: 8.209.221.90
+  server: 8.209.249.190
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #21'
   password: '!!str 123456'
   port: 5555
-  server: 8.216.17.189
+  server: 8.209.221.90
   type: ss
 - cipher: aes-256-gcm
   name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #22'
   password: '!!str 123456'
   port: 5555
+  server: 8.216.17.189
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #23'
+  password: '!!str 123456'
+  port: 5555
   server: 8.209.253.213
   type: ss
-- name: 🇯🇵 日本 | JPN
-  password: 7435d9dc-af4e-4e81-a3d8-97750a428fa7
-  port: 56777
-  server: 177.0.139.170
+- client-fingerprint: chrome
+  name: 🇯🇵 日本5|@ripaojiedian
+  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+  port: 24160
+  server: jp-1.fzvip1.com
   skip-cert-verify: true
-  sni: www.lamer.com.jp
+  sni: www.mihoyo.com
   type: anytls
   udp: true
+- name: 🇯🇵JP_1|4.8MB/s
+  port: 443
+  server: 18.182.134.122
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: 🇯🇵JP_2|1.4MB/s
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 443
+  server: jpgmo101-cdn-route.couldflare-cdn.com
+  tls: true
+  type: http
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
+- name: 🇯🇵JP_4|1.4MB/s
+  port: 443
+  server: fan.571589.xyz
+  skip-cert-verify: true
+  sni: fan.571589.xyz
+  tls: true
+  type: http
+- name: 🇯🇵JP_5|1.2MB/s
+  port: 443
+  server: 14.137.237.91
+  skip-cert-verify: true
+  tls: true
+  type: http
 - name: JP_speednode_0046
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003

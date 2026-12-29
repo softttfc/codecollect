@@ -53,10 +53,12 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇹🇷 TR | VLESS | @outline_ir #1 [medium]",
+        "🇹🇷 TR | VLESS | @outline_ir #1 [fast]",
         "🇷🇺 RU | VLESS | @outline_ir #1 [medium]",
-        "🇩🇪 DE | VLESS | @flyv2ray #1 [fast]",
-        "🇨🇭 CH | VLESS | @flyv2ray #1 [medium]",
+        "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
+        "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]",
+        "🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇨🇭 CH | VLESS | @flyv2ray #1 [fast]",
         "🇩🇪 DE | VLESS | @selinc #1 [fast]",
         "🇩🇪 DE | VLESS | @Fr33C0nfig #1 [fast]",
         "🇭🇺 HU | VLESS | @Fr33C0nfig #1 [fast]",
@@ -64,10 +66,9 @@
         "🇳🇱 NL | VLESS | @red2ray #1 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]",
-        "🇩🇪 DE | VLESS | @nepo_v2ray #1 [medium]",
-        "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-        "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
+        "🇩🇪 DE | VLESS | @nepo_v2ray #1 [fast]",
+        "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
+        "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
         "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]",
         "direct"
       ],
@@ -80,10 +81,12 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇹🇷 TR | VLESS | @outline_ir #1 [medium]",
+        "🇹🇷 TR | VLESS | @outline_ir #1 [fast]",
         "🇷🇺 RU | VLESS | @outline_ir #1 [medium]",
-        "🇩🇪 DE | VLESS | @flyv2ray #1 [fast]",
-        "🇨🇭 CH | VLESS | @flyv2ray #1 [medium]",
+        "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
+        "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]",
+        "🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]",
+        "🇨🇭 CH | VLESS | @flyv2ray #1 [fast]",
         "🇩🇪 DE | VLESS | @selinc #1 [fast]",
         "🇩🇪 DE | VLESS | @Fr33C0nfig #1 [fast]",
         "🇭🇺 HU | VLESS | @Fr33C0nfig #1 [fast]",
@@ -91,10 +94,9 @@
         "🇳🇱 NL | VLESS | @red2ray #1 [fast]",
         "🇺🇸 US | VLESS | @proxygrizzly #1 [fast]",
         "🇳🇱 NL | VLESS | @qeshmserver #1 [fast]",
-        "🇩🇪 DE | VLESS | @nepo_v2ray #1 [medium]",
-        "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]",
-        "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-        "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
+        "🇩🇪 DE | VLESS | @nepo_v2ray #1 [fast]",
+        "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
+        "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
         "🇳🇱 NL | VLESS | @mtproxy22_v2ray #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -143,7 +145,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇷 TR | VLESS | @outline_ir #1 [medium]",
+      "tag": "🇹🇷 TR | VLESS | @outline_ir #1 [fast]",
       "server": "168.222.66.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -189,8 +191,54 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @flyv2ray #1 [fast]",
-      "server": "178.208.186.7",
+      "tag": "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
+      "server": "51.158.206.34",
+      "server_port": 23576,
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s",
+          "short_id": "01"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇳🇱 NL | VLESS | @mehrosaboran #1 [fast]",
+      "server": "162.208.127.102",
+      "server_port": 443,
+      "uuid": "4b0f681b-16c7-449e-a9f3-e2fda6690633",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "addons.mozilla.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "7yQK1JaLgbVQN0SK9RsE_nlawfYE3L3NPjGqJMTZBRQ",
+          "short_id": "f8f4b284"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇪 SE | VLESS | @outlinereleasedkey #1 [fast]",
+      "server": "62.93.166.132",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -199,6 +247,10 @@
       "tls": {
         "enabled": true,
         "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
@@ -208,7 +260,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇨🇭 CH | VLESS | @flyv2ray #1 [medium]",
+      "tag": "🇨🇭 CH | VLESS | @flyv2ray #1 [fast]",
       "server": "149.50.214.5",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -378,7 +430,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @nepo_v2ray #1 [medium]",
+      "tag": "🇩🇪 DE | VLESS | @nepo_v2ray #1 [fast]",
       "server": "49.13.27.100",
       "server_port": 443,
       "uuid": "5f8c9ef2-d6a5-4ef2-bc68-eeef97f6b6af",
@@ -407,68 +459,47 @@
     },
     {
       "type": "vless",
-      "tag": "🇪🇪 EE | VLESS | @orange_vpns #1 [medium]",
-      "server": "cdn-usa.peregrine-sub.net",
-      "server_port": 25323,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "tag": "🇳🇱 NL | VLESS | @orange_vpns #2 [fast]",
+      "server": "c739cet.pl6.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "cdn-usa.peregrine-sub.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4",
-          "short_id": "9b4f3c3936a17085"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @mehrosaboran #1 [fast]",
-      "server": "2ae917b933af21922ae917b933af21922ae917b933af2192.ssdhdd.org",
-      "server_port": 8080,
-      "uuid": "f22caf15-29f0-48d6-8e2e-f46bec47f682",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "telewebion.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ZrRUiPYpM3K35z4cTmMoDSBcQu_lk5k5NU4TrftiSEA",
-          "short_id": "4cc7250e6e133f94"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @bored_vpn #1 [medium]",
-      "server": "dl.tak2.uploadeliasiran03.ir",
-      "server_port": 8443,
-      "uuid": "e0d32158-891e-41b0-9320-42ef9d51092d",
-      "network": "tcp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "play.google.com",
+        "server_name": "c739cet.pl6.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "9UpuSUEgust4Chto6fjXmOSdMDWf_adp3Ps3_deyHTQ",
-          "short_id": "39b301abbc615e74"
+          "public_key": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
+          "short_id": "4fe1be6dc5eb3a59"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
+      "server": "zibanabz.jonsonvip.ir",
+      "server_port": 3939,
+      "uuid": "28148d85-ca5a-4068-b3f4-25300ef37f7a",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "ai.android",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA",
+          "short_id": "d9a2600fdecd7be2"
         }
       }
     },
