@@ -1,15 +1,4 @@
 proxies:
-- client-fingerprint: qq
-  flow: xtls-rprx-vision
-  name: 🇸🇪 瑞典 | SWE
-  network: tcp
-  port: 8443
-  server: sw3.abyssguard.online
-  servername: sw3.abyssguard.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: f4826dca-0f6a-4441-9a04-ec25b016eab5
 - client-fingerprint: firefox
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
@@ -31,6 +20,12 @@ proxies:
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
+  server: 151.247.88.63
+  type: ss
+- cipher: aes-256-gcm
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
   server: 151.247.88.27
   type: ss
 - cipher: aes-256-gcm
@@ -45,6 +40,22 @@ proxies:
   port: 19999
   server: 138.199.55.243
   type: ss
+- client-fingerprint: chrome
+  encryption: none
+  name: 🇸🇪SE_1|3.4MB/s
+  network: xhttp
+  port: 443
+  server: 52.84.150.167
+  servername: sh.zyrpaketsalam.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 65e817bd-d972-489d-865c-1a165dee79df
+  xhttp-opts:
+    host: sh.zyrpaketsalam.online
+    mode: packet-up
+    path: /api/sync/v3
+  xudp: true
 - name: SE_speednode_0124
   port: 8443
   server: 77.221.136.60
