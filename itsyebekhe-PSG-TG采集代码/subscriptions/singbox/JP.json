@@ -1,4 +1,4 @@
-//profile-title: base64:UFNHIHwgSUU=
+//profile-title: base64:UFNHIHwgSlA=
 //profile-update-interval: 1
 //subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 //support-url: https://telegram.me/yebekhe
@@ -50,8 +50,7 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
-        "🇮🇪 IE | SS | @bored_vpn #2 [fast]",
+        "🇯🇵 JP | VLESS | @jiedianf #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -60,8 +59,7 @@
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
-        "🇮🇪 IE | SS | @bored_vpn #2 [fast]"
+        "🇯🇵 JP | VLESS | @jiedianf #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -69,27 +67,32 @@
       "idle_timeout": "30m"
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇮🇪 IE | SS | @bored_vpn #1 [fast]",
-      "server": "34.245.63.105",
+      "type": "vless",
+      "tag": "🇯🇵 JP | VLESS | @jiedianf #1 [fast]",
+      "server": "45.76.100.165",
       "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "pdcY5xUeRbF7hKHtjqZFLrSrT6gNauY3th5y2xL2jIo=",
-      "network": "tcp",
+      "uuid": "53427844-5ef5-4030-abbf-ec359c61e81d",
+      "network": "ws",
+      "packet_encoding": "xudp",
       "tls": {
-        "enabled": true
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇪 IE | SS | @bored_vpn #2 [fast]",
-      "server": "3.250.50.250",
-      "server_port": 443,
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "2hELmT/PXrr88mdGmQfocozeGhNeHCmM2X0Jpx5o83Q=",
-      "network": "tcp",
-      "tls": {
-        "enabled": true
+        "enabled": true,
+        "server_name": "itunes.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A",
+          "short_id": "9dde1fdb"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
       }
     },
     {

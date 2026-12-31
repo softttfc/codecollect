@@ -56,8 +56,8 @@
         "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
+        "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
         "direct"
@@ -74,8 +74,8 @@
         "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
         "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
         "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
+        "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
         "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]"
       ],
@@ -143,26 +143,6 @@
     {
       "type": "vless",
       "tag": "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
-      "server": "ipv44.zedmodeonfu.cyou",
-      "server_port": 443,
-      "uuid": "4abc0bd1-3eac-4715-b248-c77418a0c8a1",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "grok.com",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
       "server": "ip-f2.bntabriz.ir",
       "server_port": 443,
       "uuid": "4b013134-9a9d-4116-80f4-56356019b267",
@@ -182,7 +162,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @mehrosaboran #3 [fast]",
+      "tag": "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
       "server": "ip-f2.bntabriz.ir",
       "server_port": 443,
       "uuid": "cd3a01d1-a964-4ac2-b3bf-0ed17e3e1b43",
@@ -214,6 +194,26 @@
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
+      "server": "vip.azki.lifestyle",
+      "server_port": 443,
+      "uuid": "4edaca83-fb12-4428-9f24-f04a46e2b248",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "static.zeduium.com",
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
         }
       }
     },

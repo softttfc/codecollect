@@ -55,8 +55,11 @@
         "KingRezaPahlavi",
         "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+        "🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]",
         "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
-        "🇮🇷 IR | VLESS | @Proxymelimon #2 [fast]",
+        "🇮🇹 IT | VLESS | @flyv2ray #1 [fast]",
+        "🇷🇺 RU | VLESS | @mtproxy22_v2ray #1 [fast]",
+        "🇮🇷 IR | VLESS | @Proxymelimon #2 [medium]",
         "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]",
         "direct"
       ],
@@ -71,8 +74,11 @@
         "KingRezaPahlavi",
         "🇩🇪 DE | VLESS | @outline_ir #1 [fast]",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
+        "🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]",
         "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
-        "🇮🇷 IR | VLESS | @Proxymelimon #2 [fast]",
+        "🇮🇹 IT | VLESS | @flyv2ray #1 [fast]",
+        "🇷🇺 RU | VLESS | @mtproxy22_v2ray #1 [fast]",
+        "🇮🇷 IR | VLESS | @Proxymelimon #2 [medium]",
         "🇳🇱 NL | VLESS | @orange_vpns #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -165,6 +171,28 @@
     },
     {
       "type": "vless",
+      "tag": "🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]",
+      "server": "gdd-uk.ok-habits.xyz",
+      "server_port": 443,
+      "uuid": "f1dbff03-6b63-47aa-b7e9-9722beb5d9c6",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "1.1.1.1",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "hellofirefox_120"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "fNfokzklCF4l_c8k8PciOCjm5ecNoF_sNLjEtaO-xzI",
+          "short_id": "db04ce8bdb8900f1"
+        }
+      }
+    },
+    {
+      "type": "vless",
       "tag": "🇩🇪 DE | VLESS | @nofiltering2 #1 [fast]",
       "server": "zibanabz.jonsonvip.ir",
       "server_port": 3939,
@@ -188,7 +216,53 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @Proxymelimon #2 [fast]",
+      "tag": "🇮🇹 IT | VLESS | @flyv2ray #1 [fast]",
+      "server": "bl2-mwscloud.msemse.ru",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "bl2-mwscloud.msemse.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "0HXcSRZOjOMH10dPQu6G3ur1BGE3eOrCBeldf3LIym4",
+          "short_id": "165392389d994467"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 RU | VLESS | @mtproxy22_v2ray #1 [fast]",
+      "server": "de2.lalibobi.online",
+      "server_port": 443,
+      "uuid": "7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa",
+      "flow": "xtls-rprx-vision",
+      "network": "tcp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "rheinmode.rtxownerez.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE",
+          "short_id": "569eb4ca6edbd45f"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇷 IR | VLESS | @Proxymelimon #2 [medium]",
       "server": "can01.napsternetx.ir",
       "server_port": 1016,
       "uuid": "0e9eece6-9b0d-4e3d-a358-b923d85e043f",

@@ -34,28 +34,6 @@ proxies:
   port: 19999
   server: 45.159.13.9
   type: ss
-- cipher: aes-256-gcm
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 138.199.55.243
-  type: ss
-- client-fingerprint: chrome
-  encryption: none
-  name: 🇸🇪SE_1|3.4MB/s
-  network: xhttp
-  port: 443
-  server: 52.84.150.167
-  servername: sh.zyrpaketsalam.online
-  tls: true
-  type: vless
-  udp: true
-  uuid: 65e817bd-d972-489d-865c-1a165dee79df
-  xhttp-opts:
-    host: sh.zyrpaketsalam.online
-    mode: packet-up
-    path: /api/sync/v3
-  xudp: true
 - name: SE_speednode_0124
   port: 8443
   server: 77.221.136.60
