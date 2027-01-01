@@ -1,9 +1,3 @@
-//profile-title: base64:UFNHIHwgWEhUVFBfRE9NQUlO
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
-//support-url: https://telegram.me/yebekhe
-//profile-web-page-url: https://github.com/itsyebekhe/PSG
-
 {
   "log": {
     "level": "info",
@@ -12,22 +6,16 @@
   "dns": {
     "servers": [
       {
+        "type": "tls",
         "tag": "google",
-        "address": "tls://8.8.8.8",
+        "server": "8.8.8.8",
         "detour": "select"
       },
       {
+        "type": "udp",
         "tag": "local",
-        "address": "223.5.5.5",
+        "server": "223.5.5.5",
         "detour": "direct"
-      }
-    ],
-    "rules": [
-      {
-        "outbound": [
-          "any"
-        ],
-        "server": "local"
       }
     ],
     "final": "google",
@@ -200,14 +188,14 @@
     {
       "type": "vless",
       "tag": "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-      "server": "vip.azki.lifestyle",
+      "server": "psf-2.weedly.top",
       "server_port": 443,
-      "uuid": "4edaca83-fb12-4428-9f24-f04a46e2b248",
+      "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "static.zeduium.com",
+        "server_name": "google.com",
         "alpn": [
           "h2"
         ],
@@ -262,14 +250,6 @@
     {
       "type": "direct",
       "tag": "direct"
-    },
-    {
-      "type": "block",
-      "tag": "block"
-    },
-    {
-      "type": "dns",
-      "tag": "dns-out"
     }
   ],
   "route": {
@@ -288,7 +268,8 @@
       }
     ],
     "final": "select",
-    "auto_detect_interface": true
+    "auto_detect_interface": true,
+    "default_domain_resolver": "local"
   },
   "experimental": {
     "cache_file": {

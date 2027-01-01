@@ -1,9 +1,3 @@
-//profile-title: base64:UFNHIHwgRkk=
-//profile-update-interval: 1
-//subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
-//support-url: https://telegram.me/yebekhe
-//profile-web-page-url: https://github.com/itsyebekhe/PSG
-
 {
   "log": {
     "level": "info",
@@ -12,22 +6,16 @@
   "dns": {
     "servers": [
       {
+        "type": "tls",
         "tag": "google",
-        "address": "tls://8.8.8.8",
+        "server": "8.8.8.8",
         "detour": "select"
       },
       {
+        "type": "udp",
         "tag": "local",
-        "address": "223.5.5.5",
+        "server": "223.5.5.5",
         "detour": "direct"
-      }
-    ],
-    "rules": [
-      {
-        "outbound": [
-          "any"
-        ],
-        "server": "local"
       }
     ],
     "final": "google",
@@ -51,7 +39,7 @@
       "outbounds": [
         "auto",
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
-        "🇫🇮 FI | VLESS | @orange_vpns #1 [fast]",
+        "🇫🇮 FI | VLESS | @bored_vpn #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -61,7 +49,7 @@
       "tag": "auto",
       "outbounds": [
         "🇫🇮 FI | VLESS | @outline_ir #1 [fast]",
-        "🇫🇮 FI | VLESS | @orange_vpns #1 [fast]"
+        "🇫🇮 FI | VLESS | @bored_vpn #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -92,38 +80,30 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 FI | VLESS | @orange_vpns #1 [fast]",
-      "server": "177.3.214.49",
+      "tag": "🇫🇮 FI | VLESS | @bored_vpn #1 [fast]",
+      "server": "fi-outgress.cdn.msemse.ru",
       "server_port": 443,
-      "uuid": "eb61cd28-3131-412d-9948-68c79f178815",
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "idjb.pashalloh.org",
+        "server_name": "fi-outgress.cdn.msemse.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "2LwLDscq3fVaACeFETnFOhK7sg8vt0LMOVWy17mw6VY",
-          "short_id": "da4d87fa"
+          "public_key": "9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww",
+          "short_id": "56cf3d9448b626bf"
         }
       }
     },
     {
       "type": "direct",
       "tag": "direct"
-    },
-    {
-      "type": "block",
-      "tag": "block"
-    },
-    {
-      "type": "dns",
-      "tag": "dns-out"
     }
   ],
   "route": {
@@ -142,7 +122,8 @@
       }
     ],
     "final": "select",
-    "auto_detect_interface": true
+    "auto_detect_interface": true,
+    "default_domain_resolver": "local"
   },
   "experimental": {
     "cache_file": {
