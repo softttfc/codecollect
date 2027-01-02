@@ -41,12 +41,11 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
-        "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
-        "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
+        "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
+        "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
+        "🇺🇸 US | VLESS | @prrofile_purple #3 [fast]",
+        "🇺🇸 US | VLESS | @prrofile_purple #4 [fast]",
+        "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]",
         "direct"
       ],
@@ -59,12 +58,11 @@
         "همکاری_ملی",
         "جاویدشاه",
         "KingRezaPahlavi",
-        "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
-        "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
-        "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
-        "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-        "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
+        "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
+        "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
+        "🇺🇸 US | VLESS | @prrofile_purple #3 [fast]",
+        "🇺🇸 US | VLESS | @prrofile_purple #4 [fast]",
+        "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
         "🇽🇽 XX | VLESS | @proxy_confiingir #2 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
@@ -113,10 +111,27 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @outline_ir #1 [fast]",
-      "server": "54a2930ba989.salzivo.ir",
+      "tag": "🇺🇸 US | VLESS | @prrofile_purple #1 [fast]",
+      "server": "render.com",
       "server_port": 443,
-      "uuid": "73b6b7ac-e4e7-46c2-9361-6b0dd108ce1b",
+      "uuid": "e328b4a8-ccb7-49f0-a471-f0bd0502c04d",
+      "network": "xhttp",
+      "packet_encoding": "xudp",
+      "tls": {
+        "enabled": true,
+        "server_name": "us-cdn.nexavps.com.tr",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 US | VLESS | @prrofile_purple #2 [fast]",
+      "server": "ipfaast5.kingmna.com",
+      "server_port": 443,
+      "uuid": "3921ead0-84a9-4ea6-8e1c-e15510bd67e5",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
@@ -130,18 +145,15 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @mehrosaboran #1 [fast]",
-      "server": "ip-f2.bntabriz.ir",
+      "tag": "🇺🇸 US | VLESS | @prrofile_purple #3 [fast]",
+      "server": "ipfaast1.kingmna.com",
       "server_port": 443,
-      "uuid": "4b013134-9a9d-4116-80f4-56356019b267",
+      "uuid": "3921ead0-84a9-4ea6-8e1c-e15510bd67e5",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "www.office.net",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "office.net",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -150,18 +162,15 @@
     },
     {
       "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @mehrosaboran #2 [fast]",
-      "server": "ip-f2.bntabriz.ir",
+      "tag": "🇺🇸 US | VLESS | @prrofile_purple #4 [fast]",
+      "server": "ipfaast2.kingmna.com",
       "server_port": 443,
-      "uuid": "cd3a01d1-a964-4ac2-b3bf-0ed17e3e1b43",
+      "uuid": "3921ead0-84a9-4ea6-8e1c-e15510bd67e5",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "www.office.net",
-        "alpn": [
-          "h2"
-        ],
+        "server_name": "office.net",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
@@ -170,59 +179,23 @@
     },
     {
       "type": "vless",
-      "tag": "🇩🇪 DE | VLESS | @kafing_2 #1 [fast]",
-      "server": "freeiran.lookanet.app",
-      "server_port": 443,
-      "uuid": "ddb4b81b-3c9d-43b9-b854-372cfb5f2bd3",
+      "tag": "🇸🇪 SE | VLESS | @NamiraConfigs #1 [fast]",
+      "server": "node1.piproot.gv.uy",
+      "server_port": 49283,
+      "uuid": "a1d2538b-b771-5cb4-645c-2d4b09e397ab",
       "network": "xhttp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "ssd-hardcore.esportplusnews.top",
+        "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 US | VLESS | @bored_vpn #1 [fast]",
-      "server": "psf-2.weedly.top",
-      "server_port": 443,
-      "uuid": "f45a9021-3ce4-419b-9c43-c1f1703ee168",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "google.com",
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
+        },
+        "reality": {
           "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇷 IR | VLESS | @nofilter_v2rayng #1 [medium]",
-      "server": "op.morafest.com",
-      "server_port": 2087,
-      "uuid": "4f8a3ed8-7760-4d3c-82dd-861638783579",
-      "network": "xhttp",
-      "packet_encoding": "xudp",
-      "tls": {
-        "enabled": true,
-        "server_name": "op.morafest.com",
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
+          "public_key": "O1AbomeUWSqQAAcCdlQ9Sx6eAcE9m7JzW7yaSwy2Ig8",
+          "short_id": "2e33fbe98f9bf19d"
         }
       }
     },

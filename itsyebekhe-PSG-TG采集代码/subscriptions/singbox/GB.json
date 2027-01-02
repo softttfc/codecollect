@@ -41,17 +41,14 @@
         "🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]",
         "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-        "🇬🇧 GB | SS | @outlinereleasedkey #1 [fast]",
         "🇬🇧 GB | SS | @flyv2ray #1 [fast]",
-        "🇬🇧 GB | SS | @father_vpn #1 [fast]",
-        "🇬🇧 GB | SS | @beshkan #1 [fast]",
-        "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]",
-        "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-        "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]",
-        "🇬🇧 GB | SS | @orange_vpns #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
-        "🇬🇧 GB | SS | @free1_vpn #3 [fast]",
+        "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]",
+        "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
+        "🇬🇧 GB | VLESS | @privatevpns #2 [fast]",
+        "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]",
+        "🇬🇧 GB | SS | @orange_vpns #1 [fast]",
         "direct"
       ],
       "default": "auto"
@@ -63,17 +60,14 @@
         "🇬🇧 GB | VLESS | @mehrosaboran #1 [fast]",
         "🇬🇧 GB | VLESS | @ehsawn8 #1 [fast]",
         "🇬🇧 GB | SS | @nofiltering2 #1 [fast]",
-        "🇬🇧 GB | SS | @outlinereleasedkey #1 [fast]",
         "🇬🇧 GB | SS | @flyv2ray #1 [fast]",
-        "🇬🇧 GB | SS | @father_vpn #1 [fast]",
-        "🇬🇧 GB | SS | @beshkan #1 [fast]",
-        "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]",
-        "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-        "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]",
-        "🇬🇧 GB | SS | @orange_vpns #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
         "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
-        "🇬🇧 GB | SS | @free1_vpn #3 [fast]"
+        "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]",
+        "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
+        "🇬🇧 GB | VLESS | @privatevpns #2 [fast]",
+        "🇬🇧 GB | VLESS | @NamiraConfigs #1 [fast]",
+        "🇬🇧 GB | SS | @orange_vpns #1 [fast]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "3m",
@@ -129,15 +123,6 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @outlinereleasedkey #1 [fast]",
-      "server": "82.153.62.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "network": "tcp"
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇬🇧 GB | SS | @flyv2ray #1 [fast]",
       "server": "82.38.31.187",
       "server_port": 8080,
@@ -147,8 +132,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @father_vpn #1 [fast]",
-      "server": "82.38.31.176",
+      "tag": "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
+      "server": "82.38.31.204",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
@@ -156,8 +141,8 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @beshkan #1 [fast]",
-      "server": "82.38.31.182",
+      "tag": "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
+      "server": "82.38.31.214",
       "server_port": 8080,
       "method": "chacha20-ietf-poly1305",
       "password": "k1dBOmOB4oqi7Ump37a1bQ",
@@ -166,26 +151,39 @@
     {
       "type": "vless",
       "tag": "🇬🇧 GB | VLESS | @mtproxy22_v2ray #1 [fast]",
-      "server": "194.164.31.175",
+      "server": "89.125.124.52",
       "server_port": 443,
-      "uuid": "3c82bbe9-ad4c-4c13-a0d7-da693881b02f",
+      "uuid": "755fc463-e20f-0004-88c6-2783f85da778",
       "flow": "xtls-rprx-vision",
       "network": "tcp",
       "packet_encoding": "xudp",
       "tls": {
         "enabled": true,
-        "server_name": "apple.com",
+        "server_name": "uk.bunakov-dev.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
         "reality": {
           "enabled": true,
-          "public_key": "Vihf0PrVFBwFQKhh5j25gjHFrU9OPjJAuvVcxPSmZ3E",
-          "short_id": "a8f46df4"
+          "public_key": "eDY1YyoxhNWwBG3upVuAGL0XbaJTrRId_ZVktZDDfT4",
+          "short_id": "a1b2c3d4e5f6"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇬🇧 GB | VLESS | @privatevpns #1 [fast]",
-      "server": "51.24.216.74",
+      "server": "16.60.2.144",
+      "server_port": 22222,
+      "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
+      "network": "tcp",
+      "packet_encoding": "xudp"
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 GB | VLESS | @privatevpns #2 [fast]",
+      "server": "13.134.135.225",
       "server_port": 22222,
       "uuid": "e4514801-0d5a-42ba-869f-39bd605aef9e",
       "network": "tcp",
@@ -221,33 +219,6 @@
       "server_port": 443,
       "method": "aes-128-gcm",
       "password": "shadowsocks",
-      "network": "tcp"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @free1_vpn #1 [fast]",
-      "server": "82.38.31.46",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-      "network": "tcp"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @free1_vpn #2 [fast]",
-      "server": "82.38.31.204",
-      "server_port": 8080,
-      "method": "chacha20-ietf-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ",
-      "network": "tcp"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 GB | SS | @free1_vpn #3 [fast]",
-      "server": "82.38.31.189",
-      "server_port": 8080,
-      "method": "chacha20-poly1305",
-      "password": "k1dBOmOB4oqi7Ump37a1bQ",
       "network": "tcp"
     },
     {
